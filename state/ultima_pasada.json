@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T16:52+00:00",
- "clips_ultima_hora": 49,
+ "hora": "2026-11-28T16:57+00:00",
+ "clips_ultima_hora": 54,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,6 +12,12 @@
   ],
   [
    "kick:westcol",
+   6,
+   "16:46",
+   "salsa"
+  ],
+  [
+   "kick:westcol",
    4,
    "16:46",
    "westcol reacion rapida"
@@ -19,20 +25,14 @@
   [
    "kick:westcol",
    3,
-   "16:31",
-   "mi plata"
-  ],
-  [
-   "kick:westcol",
-   2,
    "16:48",
    "o"
   ],
   [
    "kick:westcol",
-   2,
-   "16:46",
-   "salsa"
+   3,
+   "16:31",
+   "mi plata"
   ]
  ]
 }
