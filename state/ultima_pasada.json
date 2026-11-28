@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T23:00+00:00",
- "clips_ultima_hora": 109,
+ "hora": "2026-11-28T23:05+00:00",
+ "clips_ultima_hora": 114,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    167,
    "22:38",
    "MI LIBRO FAVORITO"
+  ],
+  [
+   "rubius",
+   62,
+   "22:50",
+   "RUBIUS??? XD"
   ],
   [
    "rubius",
@@ -27,12 +33,6 @@
    21,
    "22:38",
    "UN POCO NERVIOSO"
-  ],
-  [
-   "peereira7",
-   16,
-   "22:37",
-   "la pizza lleva jamon"
   ]
  ]
 }
