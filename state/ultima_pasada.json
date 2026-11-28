@@ -1,38 +1,38 @@
 {
- "hora": "2026-11-28T20:50+00:00",
- "clips_ultima_hora": 100,
+ "hora": "2026-11-28T20:55+00:00",
+ "clips_ultima_hora": 104,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "paache_",
-   526,
+   545,
    "20:30",
    "el mejor migajero"
   ],
   [
    "paache_",
-   12,
+   35,
+   "20:37",
+   "pache??"
+  ],
+  [
+   "knekro",
+   13,
+   "20:41",
+   "hasta p.olla de la ocarina"
+  ],
+  [
+   "paache_",
+   13,
    "20:34",
    "FACTO CATEDRAL"
   ],
   [
    "thegrefg",
-   10,
+   11,
    "20:38",
    "jajajaja"
-  ],
-  [
-   "knekro",
-   4,
-   "20:40",
-   "Llorandisimo"
-  ],
-  [
-   "nissaxter",
-   3,
-   "20:35",
-   "slavada por la pausa"
   ]
  ]
 }
