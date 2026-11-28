@@ -1,14 +1,26 @@
 {
- "hora": "2026-11-28T19:39+00:00",
- "clips_ultima_hora": 123,
+ "hora": "2026-11-28T19:44+00:00",
+ "clips_ultima_hora": 107,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "juansguarnizo",
+   "kick:brunenger",
+   10,
+   "19:38",
+   "d"
+  ],
+  [
+   "baitybait",
+   6,
+   "19:31",
+   "REC vs Shrek"
+  ],
+  [
+   "peereira7",
    4,
-   "19:09",
-   "no me dejan entrar a mi casa"
+   "19:32",
+   "cALVO PRACTICANDO PARA LAS CITAS CON ARC"
   ],
   [
    "rubius",
@@ -21,18 +33,6 @@
    2,
    "19:21",
    "(!drops) CONSIGUIENDO EL FINAL BUENO DE "
-  ],
-  [
-   "peereira7",
-   2,
-   "19:06",
-   "guat"
-  ],
-  [
-   "vegetta777",
-   2,
-   "19:26",
-   "Tip para salvar al npc inutil"
   ]
  ]
 }
