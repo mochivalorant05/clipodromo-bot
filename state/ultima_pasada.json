@@ -1,20 +1,14 @@
 {
- "hora": "2026-11-28T21:20+00:00",
- "clips_ultima_hora": 89,
+ "hora": "2026-11-28T21:25+00:00",
+ "clips_ultima_hora": 96,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   26,
+   28,
    "20:53",
    "Momento abduzcan"
-  ],
-  [
-   "kick:brunenger",
-   23,
-   "20:54",
-   "CCC"
   ],
   [
    "rubius",
@@ -23,16 +17,22 @@
    "moooooooo"
   ],
   [
+   "kick:brunenger",
+   20,
+   "21:00",
+   "cuando le juras a la 10/10 qué no eres l"
+  ],
+  [
    "paache_",
    18,
    "20:50",
    "yo y mi primo en la cena de navidad"
   ],
   [
-   "kick:brunenger",
-   16,
-   "21:00",
-   "cuando le juras a la 10/10 qué no eres l"
+   "paache_",
+   13,
+   "20:55",
+   "Pache se pone nervioso"
   ]
  ]
 }
