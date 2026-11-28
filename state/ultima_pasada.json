@@ -1,26 +1,26 @@
 {
- "hora": "2026-11-28T19:24+00:00",
- "clips_ultima_hora": 93,
+ "hora": "2026-11-28T19:29+00:00",
+ "clips_ultima_hora": 109,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   14,
+   21,
    "19:00",
    ".."
   ],
   [
-   "kick:brunenger",
-   14,
-   "18:57",
-   "bbb"
-  ],
-  [
    "rubius",
-   11,
+   12,
    "18:52",
    "Juego del año"
+  ],
+  [
+   "juansguarnizo",
+   4,
+   "19:09",
+   "no me dejan entrar a mi casa"
   ],
   [
    "rubius",
@@ -29,10 +29,10 @@
    "parte 1"
   ],
   [
-   "kick:westcol",
-   3,
-   "18:56",
-   "aaaa"
+   "peereira7",
+   2,
+   "19:06",
+   "guat"
   ]
  ]
 }
