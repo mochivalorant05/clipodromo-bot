@@ -1,27 +1,9 @@
 {
- "hora": "2026-11-28T15:57+00:00",
- "clips_ultima_hora": 59,
+ "hora": "2026-11-28T16:02+00:00",
+ "clips_ultima_hora": 54,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   6,
-   "15:26",
-   "el jura"
-  ],
-  [
-   "zeling",
-   5,
-   "15:24",
-   "Delfin"
-  ],
-  [
-   "peereira7",
-   2,
-   "15:23",
-   "yuh"
-  ],
   [
    "peereira7",
    2,
@@ -29,10 +11,28 @@
    "ja"
   ],
   [
-   "peereira7",
+   "kick:westcol",
    2,
-   "15:24",
-   "Codo"
+   "15:51",
+   "cansado"
+  ],
+  [
+   "kick:bananirou",
+   2,
+   "15:32",
+   "."
+  ],
+  [
+   "illojuan",
+   1,
+   "15:40",
+   "clip 1"
+  ],
+  [
+   "illojuan",
+   1,
+   "15:32",
+   "sgfhsf"
   ]
  ]
 }
