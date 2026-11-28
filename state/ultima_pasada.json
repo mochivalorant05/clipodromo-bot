@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T16:37+00:00",
- "clips_ultima_hora": 48,
+ "hora": "2026-11-28T16:42+00:00",
+ "clips_ultima_hora": 40,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,12 +17,6 @@
    "ELOY"
   ],
   [
-   "peereira7",
-   3,
-   "16:07",
-   "tato?"
-  ],
-  [
    "kick:westcol",
    3,
    "16:18",
@@ -33,6 +27,12 @@
    2,
    "16:10",
    "(!drops) CONSIGUIENDO EL FINAL BUENO DE "
+  ],
+  [
+   "kick:westcol",
+   2,
+   "16:23",
+   "."
   ]
  ]
 }
