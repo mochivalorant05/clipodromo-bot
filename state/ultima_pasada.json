@@ -1,14 +1,20 @@
 {
- "hora": "2026-11-28T20:40+00:00",
- "clips_ultima_hora": 92,
- "virales_nuevos": 1,
+ "hora": "2026-11-28T20:45+00:00",
+ "clips_ultima_hora": 117,
+ "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "paache_",
-   471,
+   522,
    "20:30",
    "el mejor migajero"
+  ],
+  [
+   "paache_",
+   6,
+   "20:34",
+   "FACTO CATEDRAL"
   ],
   [
    "kick:lacobraaa",
@@ -27,12 +33,6 @@
    2,
    "20:26",
    "xd"
-  ],
-  [
-   "rubius",
-   2,
-   "20:21",
-   "El Rubius encuentra a alguien peleando c"
   ]
  ]
 }
