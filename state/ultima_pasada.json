@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T19:09+00:00",
- "clips_ultima_hora": 113,
+ "hora": "2026-11-28T19:14+00:00",
+ "clips_ultima_hora": 106,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -18,21 +18,21 @@
   ],
   [
    "kick:brunenger",
-   6,
+   7,
    "18:57",
    "bbb"
   ],
   [
-   "rubius",
-   3,
-   "18:34",
-   "Rubius sabe demasiado 🤫"
-  ],
-  [
    "knekro",
-   3,
+   4,
    "18:45",
    "No sé por qué no me lo pilla"
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "19:00",
+   ".."
   ]
  ]
 }
