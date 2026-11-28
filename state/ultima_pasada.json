@@ -1,14 +1,26 @@
 {
- "hora": "2026-11-28T16:02+00:00",
- "clips_ultima_hora": 54,
+ "hora": "2026-11-28T16:07+00:00",
+ "clips_ultima_hora": 61,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
    2,
-   "15:30",
-   "ja"
+   "15:31",
+   "kakakak"
+  ],
+  [
+   "vegetta777",
+   2,
+   "15:47",
+   "Cancion777"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "16:02",
+   "mood"
   ],
   [
    "kick:westcol",
@@ -17,22 +29,10 @@
    "cansado"
   ],
   [
-   "kick:bananirou",
-   2,
-   "15:32",
-   "."
-  ],
-  [
    "illojuan",
    1,
    "15:40",
    "clip 1"
-  ],
-  [
-   "illojuan",
-   1,
-   "15:32",
-   "sgfhsf"
   ]
  ]
 }
