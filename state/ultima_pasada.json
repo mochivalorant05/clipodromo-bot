@@ -1,24 +1,12 @@
 {
- "hora": "2026-11-28T21:05+00:00",
- "clips_ultima_hora": 109,
+ "hora": "2026-11-28T21:10+00:00",
+ "clips_ultima_hora": 90,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "paache_",
-   549,
-   "20:30",
-   "el mejor migajero"
-  ],
-  [
-   "paache_",
-   37,
-   "20:37",
-   "pache??"
-  ],
-  [
    "rubius",
-   20,
+   26,
    "20:53",
    "Momento abduzcan"
   ],
@@ -33,6 +21,18 @@
    16,
    "20:41",
    "hasta p.olla de la ocarina"
+  ],
+  [
+   "kick:brunenger",
+   14,
+   "20:54",
+   "CCC"
+  ],
+  [
+   "paache_",
+   13,
+   "20:55",
+   "Pache se pone nervioso"
   ]
  ]
 }
