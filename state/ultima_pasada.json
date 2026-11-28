@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T17:44+00:00",
- "clips_ultima_hora": 83,
+ "hora": "2026-11-28T17:49+00:00",
+ "clips_ultima_hora": 92,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -18,12 +18,6 @@
   ],
   [
    "kick:westcol",
-   6,
-   "17:14",
-   "westcol el #1"
-  ],
-  [
-   "kick:westcol",
    5,
    "17:27",
    "west"
@@ -33,6 +27,12 @@
    5,
    "17:36",
    "XD"
+  ],
+  [
+   "kick:coscu",
+   5,
+   "17:30",
+   "matera"
   ]
  ]
 }
