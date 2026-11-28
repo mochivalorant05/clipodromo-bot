@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T21:30+00:00",
- "clips_ultima_hora": 90,
+ "hora": "2026-11-28T21:35+00:00",
+ "clips_ultima_hora": 99,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,13 +12,7 @@
   ],
   [
    "kick:brunenger",
-   20,
-   "21:00",
-   "cuando le juras a la 10/10 qué no eres l"
-  ],
-  [
-   "kick:brunenger",
-   13,
+   15,
    "21:13",
    ".."
   ],
@@ -33,6 +27,12 @@
    4,
    "21:20",
    "gool"
+  ],
+  [
+   "kick:coscu",
+   4,
+   "21:17",
+   "otp hecarim de mierda jajaja"
   ]
  ]
 }
