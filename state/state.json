@@ -2,7 +2,8 @@
  "publicados": {
   "90075649:novod:311": "2026-11-26T00:06:57.341376+00:00",
   "182714869:novod:241": "2026-11-26T15:12:33.227030+00:00",
-  "90075649:novod:105": "2026-11-26T21:18:10.971690+00:00"
+  "90075649:novod:105": "2026-11-26T21:18:10.971690+00:00",
+  "617021724:novod:220": "2026-11-28T20:40:26.151157+00:00"
  },
  "ids": {
   "agustin51": {
@@ -187,7 +188,21 @@
   }
  },
  "aprobados": 0,
- "cola": [],
+ "cola": [
+  {
+   "id": "QuaintHyperSandwichThisIsSparta-gCKWcFse7py1V8Ih",
+   "titulo": "el mejor migajero",
+   "streamer": "paache_",
+   "login": "paache_",
+   "juego": "Just Chatting",
+   "vistas": 471,
+   "edad_min": 10,
+   "cluster": 1,
+   "url_clip": "https://www.twitch.tv/paache_/clip/QuaintHyperSandwichThisIsSparta-gCKWcFse7py1V8Ih",
+   "creado": "2026-11-28T20:40:26.151157+00:00",
+   "plataforma": "twitch"
+  }
+ ],
  "esperando": {},
  "por_red": {
   "instagram": [
@@ -208,19 +223,9 @@
  },
  "subidos": [
   {
-   "t": "2026-11-26T00:06:57.341376+00:00",
-   "login": "illojuan",
-   "vistas": 211
-  },
-  {
-   "t": "2026-11-26T15:12:33.227030+00:00",
-   "login": "peereira7",
-   "vistas": 286
-  },
-  {
-   "t": "2026-11-26T21:18:10.971690+00:00",
-   "login": "illojuan",
-   "vistas": 511
+   "t": "2026-11-28T20:40:26.151157+00:00",
+   "login": "paache_",
+   "vistas": 471
   }
  ]
 }
