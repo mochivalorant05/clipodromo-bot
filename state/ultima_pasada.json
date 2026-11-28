@@ -1,18 +1,24 @@
 {
- "hora": "2026-11-28T22:00+00:00",
- "clips_ultima_hora": 82,
+ "hora": "2026-11-28T22:05+00:00",
+ "clips_ultima_hora": 91,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   100,
+   112,
    "21:34",
    "salvandole la vida a un Alien owo"
   ],
   [
+   "peereira7",
+   78,
+   "21:50",
+   "GORDO"
+  ],
+  [
    "rubius",
-   27,
+   28,
    "21:34",
    "Goty"
   ],
@@ -24,15 +30,9 @@
   ],
   [
    "kick:brunenger",
-   12,
+   13,
    "21:39",
    "bxean ono"
-  ],
-  [
-   "kick:brunenger",
-   4,
-   "21:43",
-   "FSFS"
   ]
  ]
 }
