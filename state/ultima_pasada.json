@@ -1,38 +1,38 @@
 {
- "hora": "2026-11-28T19:19+00:00",
- "clips_ultima_hora": 119,
+ "hora": "2026-11-28T19:24+00:00",
+ "clips_ultima_hora": 93,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "djmariio",
-   19,
-   "18:40",
-   "broma"
-  ],
-  [
    "kick:brunenger",
-   10,
+   14,
    "19:00",
    ".."
   ],
   [
-   "rubius",
-   9,
-   "18:52",
-   "Juego del año"
-  ],
-  [
    "kick:brunenger",
-   9,
+   14,
    "18:57",
    "bbb"
   ],
   [
-   "knekro",
-   4,
-   "18:45",
-   "No sé por qué no me lo pilla"
+   "rubius",
+   11,
+   "18:52",
+   "Juego del año"
+  ],
+  [
+   "rubius",
+   3,
+   "18:54",
+   "parte 1"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "18:56",
+   "aaaa"
   ]
  ]
 }
