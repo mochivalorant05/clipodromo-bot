@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T21:15+00:00",
- "clips_ultima_hora": 92,
+ "hora": "2026-11-28T21:20+00:00",
+ "clips_ultima_hora": 89,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,9 +12,15 @@
   ],
   [
    "kick:brunenger",
-   21,
+   23,
    "20:54",
    "CCC"
+  ],
+  [
+   "rubius",
+   20,
+   "21:06",
+   "moooooooo"
   ],
   [
    "paache_",
@@ -23,16 +29,10 @@
    "yo y mi primo en la cena de navidad"
   ],
   [
-   "knekro",
+   "kick:brunenger",
    16,
-   "20:41",
-   "hasta p.olla de la ocarina"
-  ],
-  [
-   "paache_",
-   13,
-   "20:55",
-   "Pache se pone nervioso"
+   "21:00",
+   "cuando le juras a la 10/10 qué no eres l"
   ]
  ]
 }
