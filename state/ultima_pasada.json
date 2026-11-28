@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T20:14+00:00",
- "clips_ultima_hora": 97,
+ "hora": "2026-11-28T20:19+00:00",
+ "clips_ultima_hora": 98,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,12 +9,6 @@
    74,
    "19:44",
    "presentar a rosito"
-  ],
-  [
-   "kick:brunenger",
-   42,
-   "19:48",
-   "Uff"
   ],
   [
    "knekro",
@@ -33,6 +27,12 @@
    3,
    "19:40",
    "clip"
+  ],
+  [
+   "juansguarnizo",
+   3,
+   "19:48",
+   "."
   ]
  ]
 }
