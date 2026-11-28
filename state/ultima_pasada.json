@@ -1,14 +1,20 @@
 {
- "hora": "2026-11-28T16:57+00:00",
- "clips_ultima_hora": 54,
+ "hora": "2026-11-28T17:02+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   9,
-   "16:24",
-   "ELOY"
+   25,
+   "16:50",
+   "cara a pecho"
+  ],
+  [
+   "kick:westcol",
+   7,
+   "16:48",
+   "o"
   ],
   [
    "kick:westcol",
@@ -18,21 +24,15 @@
   ],
   [
    "kick:westcol",
-   4,
+   6,
    "16:46",
    "westcol reacion rapida"
   ],
   [
-   "kick:westcol",
-   3,
-   "16:48",
-   "o"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "16:31",
-   "mi plata"
+   "alexelcapo",
+   2,
+   "16:50",
+   "lmao"
   ]
  ]
 }
