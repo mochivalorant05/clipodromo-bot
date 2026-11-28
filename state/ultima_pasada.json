@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T14:32+00:00",
- "clips_ultima_hora": 23,
+ "hora": "2026-11-28T14:37+00:00",
+ "clips_ultima_hora": 24,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -29,10 +29,10 @@
    "Karaoke"
   ],
   [
-   "kick:westcol",
-   2,
-   "14:05",
-   "westcol "
+   "auronplay",
+   1,
+   "14:30",
+   "vamos lucia"
   ]
  ]
 }
