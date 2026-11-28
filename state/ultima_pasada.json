@@ -1,24 +1,18 @@
 {
- "hora": "2026-11-28T17:29+00:00",
- "clips_ultima_hora": 102,
+ "hora": "2026-11-28T17:34+00:00",
+ "clips_ultima_hora": 90,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "knekro",
-   27,
+   28,
    "17:09",
    "Racistada HISTORICA xdd"
   ],
   [
    "peereira7",
-   25,
-   "16:50",
-   "cara a pecho"
-  ],
-  [
-   "peereira7",
-   23,
+   24,
    "17:01",
    "???"
   ],
@@ -33,6 +27,12 @@
    6,
    "17:12",
    "Cátedra."
+  ],
+  [
+   "kick:westcol",
+   6,
+   "17:14",
+   "westcol el #1"
   ]
  ]
 }
