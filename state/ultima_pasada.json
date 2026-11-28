@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-28T18:29+00:00",
- "clips_ultima_hora": 91,
+ "hora": "2026-11-28T18:34+00:00",
+ "clips_ultima_hora": 70,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -19,12 +19,6 @@
   [
    "knekro",
    9,
-   "17:53",
-   "Gaming god"
-  ],
-  [
-   "knekro",
-   9,
    "18:11",
    "La ambulancia a las 3 de la mañana"
   ],
@@ -33,6 +27,12 @@
    3,
    "18:05",
    "Cuando intentas hacer una escena de pelí"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "18:14",
+   "LEANDROO SE ACCIDENTO "
   ]
  ]
 }
