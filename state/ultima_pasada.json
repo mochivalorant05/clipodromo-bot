@@ -1,15 +1,9 @@
 {
- "hora": "2026-11-28T18:39+00:00",
- "clips_ultima_hora": 81,
+ "hora": "2026-11-28T18:44+00:00",
+ "clips_ultima_hora": 80,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "rubius",
-   24,
-   "18:00",
-   "clip forzado"
-  ],
   [
    "knekro",
    14,
@@ -23,16 +17,22 @@
    "La ambulancia a las 3 de la mañana"
   ],
   [
-   "rubius",
-   4,
-   "18:05",
-   "Cuando intentas hacer una escena de pelí"
-  ],
-  [
    "kick:westcol",
    3,
    "18:14",
    "LEANDROO SE ACCIDENTO "
+  ],
+  [
+   "kick:coker",
+   3,
+   "18:36",
+   "OIHJKASDLKHJSAD"
+  ],
+  [
+   "kick:coker",
+   3,
+   "18:32",
+   "pecho frio asklhjdakshjd"
   ]
  ]
 }
