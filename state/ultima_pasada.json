@@ -1,15 +1,9 @@
 {
- "hora": "2026-11-28T14:57+00:00",
- "clips_ultima_hora": 29,
+ "hora": "2026-11-28T15:02+00:00",
+ "clips_ultima_hora": 27,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   21,
-   "14:22",
-   "ceniza en 4k"
-  ],
   [
    "peereira7",
    19,
@@ -17,14 +11,8 @@
    "L Calvo"
   ],
   [
-   "peereira7",
-   18,
-   "14:22",
-   "Crater de marte"
-  ],
-  [
    "kick:lacobraaa",
-   11,
+   12,
    "14:48",
    "Bait de #muriodriussi"
   ],
@@ -33,6 +21,18 @@
    3,
    "14:42",
    "Jason"
+  ],
+  [
+   "auronplay",
+   3,
+   "14:30",
+   "vamos lucia"
+  ],
+  [
+   "peereira7",
+   2,
+   "14:33",
+   "invent"
   ]
  ]
 }
