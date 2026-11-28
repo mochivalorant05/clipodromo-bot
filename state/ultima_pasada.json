@@ -1,20 +1,26 @@
 {
- "hora": "2026-11-28T21:40+00:00",
- "clips_ultima_hora": 97,
+ "hora": "2026-11-28T21:45+00:00",
+ "clips_ultima_hora": 99,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "rubius",
+   97,
+   "21:34",
+   "salvandole la vida a un Alien owo"
+  ],
+  [
    "knekro",
-   34,
+   38,
    "21:28",
    "Timing PERFECTO xdd"
   ],
   [
    "kick:brunenger",
-   19,
-   "21:13",
-   ".."
+   7,
+   "21:39",
+   "bxean ono"
   ],
   [
    "thegrefg",
@@ -24,15 +30,9 @@
   ],
   [
    "kick:lacobraaa",
-   4,
+   5,
    "21:20",
    "gool"
-  ],
-  [
-   "kick:coscu",
-   4,
-   "21:17",
-   "otp hecarim de mierda jajaja"
   ]
  ]
 }
