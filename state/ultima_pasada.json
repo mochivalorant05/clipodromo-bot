@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T20:03+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-11-29T20:08+00:00",
+ "clips_ultima_hora": 82,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   27,
+   28,
    "19:50",
    "chochamenta"
   ],
@@ -24,15 +24,15 @@
   ],
   [
    "elxokas",
-   4,
-   "19:32",
-   "podemos 0"
+   5,
+   "19:33",
+   "Nos bajamos a Podemos"
   ],
   [
-   "kick:coscu",
-   4,
-   "19:38",
-   "coscu elojoninja"
+   "rubius",
+   3,
+   "19:45",
+   "Rubius Llama a califax"
   ]
  ]
 }
