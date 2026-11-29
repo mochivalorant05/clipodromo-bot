@@ -1,26 +1,20 @@
 {
- "hora": "2026-11-29T04:08+00:00",
- "clips_ultima_hora": 77,
+ "hora": "2026-11-29T04:13+00:00",
+ "clips_ultima_hora": 72,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "rubius",
-   3,
-   "03:43",
-   "Injugable..."
-  ],
-  [
    "kick:bananirou",
-   3,
+   5,
    "04:05",
    "taza"
   ],
   [
    "rubius",
-   2,
-   "03:38",
-   "que le pasa a esa mujer de verdad enseri"
+   3,
+   "03:43",
+   "Injugable..."
   ],
   [
    "juansguarnizo",
@@ -29,10 +23,16 @@
    "12 HORAS DE GTA VI 😎"
   ],
   [
-   "kick:lacobraaa",
+   "juansguarnizo",
    2,
-   "04:03",
-   "MIRA, PANZON"
+   "04:00",
+   "12 HORAS DE GTA VI 😎"
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "04:04",
+   "YO"
   ]
  ]
 }
