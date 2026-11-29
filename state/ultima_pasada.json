@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T07:45+00:00",
- "clips_ultima_hora": 19,
+ "hora": "2026-11-29T07:50+00:00",
+ "clips_ultima_hora": 15,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,12 +11,6 @@
    "aifin"
   ],
   [
-   "kick:westcol",
-   2,
-   "07:19",
-   "balada brasil com da gang"
-  ],
-  [
    "auronplay",
    1,
    "07:25",
@@ -25,14 +19,20 @@
   [
    "illojuan",
    1,
-   "07:43",
-   "DOMINGOS DOMÍNGUEZ 🔥 DÍA 4/450 DE JUEGO "
+   "07:26",
+   "cancion"
   ],
   [
    "illojuan",
    1,
-   "07:26",
-   "cancion"
+   "07:22",
+   "zaza"
+  ],
+  [
+   "illojuan",
+   1,
+   "07:38",
+   "Viendo TV en GTA6"
   ]
  ]
 }
