@@ -1,9 +1,15 @@
 {
- "hora": "2026-11-29T21:55+00:00",
- "clips_ultima_hora": 77,
+ "hora": "2026-11-29T22:00+00:00",
+ "clips_ultima_hora": 85,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "elxokas",
+   56,
+   "21:44",
+   "gano la derecha"
+  ],
   [
    "elxokas",
    45,
@@ -12,7 +18,7 @@
   ],
   [
    "elxokas",
-   23,
+   25,
    "21:34",
    "xocas"
   ],
@@ -24,15 +30,9 @@
   ],
   [
    "elxokas",
-   9,
+   10,
    "21:39",
    "Vaya vaya vaya"
-  ],
-  [
-   "elxokas",
-   8,
-   "21:38",
-   "Potemos"
   ]
  ]
 }
