@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T17:16+00:00",
- "clips_ultima_hora": 62,
+ "hora": "2026-11-29T17:21+00:00",
+ "clips_ultima_hora": 52,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,6 +11,18 @@
    "parte 6"
   ],
   [
+   "auronplay",
+   5,
+   "17:06",
+   "parte 7"
+  ],
+  [
+   "kick:westcol",
+   4,
+   "17:09",
+   "el que primero se vomite en stream"
+  ],
+  [
    "peereira7",
    3,
    "16:52",
@@ -19,20 +31,8 @@
   [
    "kick:westcol",
    3,
-   "17:09",
-   "el que primero se vomite en stream"
-  ],
-  [
-   "kick:westcol",
-   3,
    "17:01",
    "westcol rapiando "
-  ],
-  [
-   "kick:coscu",
-   3,
-   "17:08",
-   "XD"
   ]
  ]
 }
