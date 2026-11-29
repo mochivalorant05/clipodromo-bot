@@ -1,14 +1,20 @@
 {
- "hora": "2026-11-29T19:43+00:00",
- "clips_ultima_hora": 96,
+ "hora": "2026-11-29T19:48+00:00",
+ "clips_ultima_hora": 105,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   57,
+   65,
    "19:21",
    "xd"
+  ],
+  [
+   "peereira7",
+   12,
+   "19:35",
+   "marrueko"
   ],
   [
    "peereira7",
@@ -27,12 +33,6 @@
    7,
    "19:22",
    "pache gay"
-  ],
-  [
-   "kick:brunenger",
-   4,
-   "19:17",
-   "Lola y valen"
   ]
  ]
 }
