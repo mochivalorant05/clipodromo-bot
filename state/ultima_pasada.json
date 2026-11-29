@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T13:05+00:00",
- "clips_ultima_hora": 15,
+ "hora": "2026-11-29T13:10+00:00",
+ "clips_ultima_hora": 14,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -23,16 +23,16 @@
    "YA LLEGO LA LIDER"
   ],
   [
-   "kick:westcol",
-   2,
-   "12:37",
-   "nue"
-  ],
-  [
    "illojuan",
    1,
    "12:42",
    "En el 5 pasaban.."
+  ],
+  [
+   "rubius",
+   1,
+   "12:44",
+   "aur"
   ]
  ]
 }
