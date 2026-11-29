@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T09:12+00:00",
- "clips_ultima_hora": 9,
+ "hora": "2026-11-29T09:17+00:00",
+ "clips_ultima_hora": 12,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -19,6 +19,12 @@
   [
    "auronplay",
    1,
+   "09:12",
+   "pqju3la"
+  ],
+  [
+   "auronplay",
+   1,
    "08:54",
    "vaya tigre maric..."
   ],
@@ -27,12 +33,6 @@
    1,
    "09:08",
    "awwww"
-  ],
-  [
-   "peereira7",
-   1,
-   "08:58",
-   "💘EL MEJOR STREAMER💘GANGATHON I💘DIA 25💘CI"
   ]
  ]
 }
