@@ -1,14 +1,26 @@
 {
- "hora": "2026-11-29T20:23+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-11-29T20:28+00:00",
+ "clips_ultima_hora": 87,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "elxokas",
-   158,
+   162,
    "20:10",
    "???"
+  ],
+  [
+   "elxokas",
+   74,
+   "20:15",
+   "XOKAS MAS VIEWERS QUE ESCAÑOS PODEMOS"
+  ],
+  [
+   "rubius",
+   60,
+   "20:07",
+   "Neumáticos especiales"
   ],
   [
    "rubius",
@@ -21,18 +33,6 @@
    38,
    "20:11",
    "coscu d0wn"
-  ],
-  [
-   "rubius",
-   29,
-   "19:50",
-   "chochamenta"
-  ],
-  [
-   "rubius",
-   17,
-   "20:07",
-   "Neumáticos especiales"
   ]
  ]
 }
