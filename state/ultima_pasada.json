@@ -1,9 +1,27 @@
 {
- "hora": "2026-11-29T04:13+00:00",
- "clips_ultima_hora": 72,
+ "hora": "2026-11-29T04:18+00:00",
+ "clips_ultima_hora": 77,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "peereira7",
+   73,
+   "04:06",
+   "robo"
+  ],
+  [
+   "peereira7",
+   16,
+   "04:06",
+   "var"
+  ],
+  [
+   "peereira7",
+   15,
+   "04:07",
+   "Quien gana?"
+  ],
   [
    "kick:bananirou",
    5,
@@ -13,26 +31,8 @@
   [
    "rubius",
    3,
-   "03:43",
-   "Injugable..."
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "03:49",
-   "12 HORAS DE GTA VI 😎"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "04:00",
-   "12 HORAS DE GTA VI 😎"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
    "04:04",
-   "YO"
+   "lol"
   ]
  ]
 }
