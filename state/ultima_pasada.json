@@ -1,14 +1,20 @@
 {
- "hora": "2026-11-29T14:46+00:00",
+ "hora": "2026-11-29T14:51+00:00",
  "clips_ultima_hora": 32,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:westcol",
-   2,
+   3,
    "14:25",
    "west"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "14:34",
+   "ju"
   ],
   [
    "kick:westcol",
@@ -17,22 +23,16 @@
    "ju"
   ],
   [
-   "kick:westcol",
-   2,
-   "14:21",
-   "west"
+   "auronplay",
+   1,
+   "14:47",
+   "cocodrillo"
   ],
   [
    "auronplay",
    1,
    "14:39",
    "ambulan"
-  ],
-  [
-   "illojuan",
-   1,
-   "14:22",
-   "illojuan imitando a pedro sanchez"
   ]
  ]
 }
