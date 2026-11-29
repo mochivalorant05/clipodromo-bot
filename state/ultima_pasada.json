@@ -1,14 +1,20 @@
 {
- "hora": "2026-11-29T04:03+00:00",
- "clips_ultima_hora": 68,
+ "hora": "2026-11-29T04:08+00:00",
+ "clips_ultima_hora": 77,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   2,
+   3,
    "03:43",
    "Injugable..."
+  ],
+  [
+   "kick:bananirou",
+   3,
+   "04:05",
+   "taza"
   ],
   [
    "rubius",
@@ -23,16 +29,10 @@
    "12 HORAS DE GTA VI 😎"
   ],
   [
-   "auronplay",
-   1,
-   "03:45",
-   "CÓDIGOS PARA SUBS 🌴 GTA VI A 60 FPS Y EN"
-  ],
-  [
-   "auronplay",
-   1,
-   "03:51",
-   "estos si son gráficos"
+   "kick:lacobraaa",
+   2,
+   "04:03",
+   "MIRA, PANZON"
   ]
  ]
 }
