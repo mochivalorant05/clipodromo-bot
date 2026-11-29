@@ -1,12 +1,18 @@
 {
- "hora": "2026-11-29T02:02+00:00",
- "clips_ultima_hora": 89,
+ "hora": "2026-11-29T02:07+00:00",
+ "clips_ultima_hora": 98,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "peereira7",
+   25,
+   "01:55",
+   "elborracholol"
+  ],
+  [
    "kick:bananirou",
-   4,
+   5,
    "01:53",
    "bana rubius"
   ],
@@ -27,12 +33,6 @@
    2,
    "01:38",
    "12 HORAS DE GTA VI 😎"
-  ],
-  [
-   "thegrefg",
-   2,
-   "01:35",
-   "trato"
   ]
  ]
 }
