@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T02:17+00:00",
- "clips_ultima_hora": 93,
+ "hora": "2026-11-29T02:22+00:00",
+ "clips_ultima_hora": 83,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "paache_",
-   79,
+   81,
    "01:57",
    "hubo A ??????"
   ],
@@ -20,19 +20,19 @@
    "kick:bananirou",
    5,
    "01:53",
+   "facts"
+  ],
+  [
+   "kick:bananirou",
+   5,
+   "01:53",
    "bana rubius"
   ],
   [
-   "thegrefg",
+   "elxokas",
    3,
-   "01:48",
-   "PLATINO GTA 6"
-  ],
-  [
-   "thegrefg",
-   3,
-   "01:58",
-   "que"
+   "02:06",
+   "sad"
   ]
  ]
 }
