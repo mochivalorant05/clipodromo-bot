@@ -1,20 +1,26 @@
 {
- "hora": "2026-11-29T13:20+00:00",
- "clips_ultima_hora": 17,
+ "hora": "2026-11-29T13:25+00:00",
+ "clips_ultima_hora": 19,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:westcol",
-   2,
-   "13:14",
-   "nuevo temita "
+   3,
+   "13:11",
+   "rap"
+  ],
+  [
+   "kick:coscu",
+   3,
+   "13:19",
+   "ME LEYO COSCU"
   ],
   [
    "kick:westcol",
    2,
-   "13:11",
-   "rap"
+   "13:14",
+   "nuevo temita "
   ],
   [
    "nissaxter",
@@ -25,14 +31,8 @@
   [
    "peereira7",
    1,
-   "13:14",
+   "12:52",
    "💘EL MEJOR STREAMER💘GANGATHON I💘DIA 25💘CI"
-  ],
-  [
-   "peereira7",
-   1,
-   "13:12",
-   "aa"
   ]
  ]
 }
