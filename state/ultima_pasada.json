@@ -1,14 +1,26 @@
 {
- "hora": "2026-11-29T14:20+00:00",
- "clips_ultima_hora": 21,
+ "hora": "2026-11-29T14:25+00:00",
+ "clips_ultima_hora": 28,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:westcol",
    2,
+   "14:21",
+   "west"
+  ],
+  [
+   "kick:westcol",
+   2,
    "14:00",
    "cachos"
+  ],
+  [
+   "illojuan",
+   1,
+   "14:22",
+   "illojuan imitando a pedro sanchez"
   ],
   [
    "knekro",
@@ -17,22 +29,10 @@
    "silvenkro xd"
   ],
   [
-   "thegrefg",
+   "juansguarnizo",
    1,
-   "13:55",
-   "petardazo de Thegref"
-  ],
-  [
-   "thegrefg",
-   1,
-   "14:02",
-   "eñ cochazo que estrella thegref"
-  ],
-  [
-   "thegrefg",
-   1,
-   "13:52",
-   "petardazo"
+   "14:24",
+   "😣"
   ]
  ]
 }
