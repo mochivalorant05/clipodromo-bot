@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T06:25+00:00",
- "clips_ultima_hora": 30,
+ "hora": "2026-11-29T06:30+00:00",
+ "clips_ultima_hora": 22,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   10,
+   12,
    "06:11",
    "dss"
   ],
@@ -15,12 +15,6 @@
    3,
    "06:06",
    "ese chanty quw"
-  ],
-  [
-   "peereira7",
-   2,
-   "05:54",
-   "oye pache"
   ],
   [
    "auronplay",
@@ -33,6 +27,12 @@
    1,
    "06:01",
    "a"
+  ],
+  [
+   "illojuan",
+   1,
+   "06:24",
+   "Real Hasta La Muerte en GTA VI antes que"
   ]
  ]
 }
