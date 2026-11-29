@@ -1,9 +1,15 @@
 {
- "hora": "2026-11-29T18:43+00:00",
- "clips_ultima_hora": 68,
+ "hora": "2026-11-29T18:48+00:00",
+ "clips_ultima_hora": 79,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:brunenger",
+   5,
+   "18:34",
+   "ssa"
+  ],
   [
    "elxokas",
    4,
@@ -27,12 +33,6 @@
    3,
    "18:36",
    "La w #1"
-  ],
-  [
-   "kick:brunenger",
-   3,
-   "18:34",
-   "ssa"
   ]
  ]
 }
