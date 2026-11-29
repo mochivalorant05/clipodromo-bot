@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T01:52+00:00",
- "clips_ultima_hora": 97,
+ "hora": "2026-11-29T01:57+00:00",
+ "clips_ultima_hora": 99,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,9 +12,9 @@
   ],
   [
    "kick:westcol",
-   3,
-   "01:50",
-   "D"
+   4,
+   "01:53",
+   "k"
   ],
   [
    "juansguarnizo",
@@ -25,14 +25,14 @@
   [
    "thegrefg",
    2,
-   "01:35",
-   "trato"
+   "01:38",
+   "."
   ],
   [
    "thegrefg",
    2,
-   "01:38",
-   "."
+   "01:35",
+   "trato"
   ]
  ]
 }
