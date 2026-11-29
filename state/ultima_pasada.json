@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T03:23+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-11-29T03:28+00:00",
+ "clips_ultima_hora": 81,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   88,
+   89,
    "02:58",
    "TOOC TOC"
   ],
@@ -17,22 +17,22 @@
    "TOC TOC"
   ],
   [
+   "rubius",
+   5,
+   "03:15",
+   "un bot en el chat"
+  ],
+  [
+   "paache_",
+   3,
+   "03:00",
+   "dh"
+  ],
+  [
    "juansguarnizo",
    2,
    "02:54",
    "como??"
-  ],
-  [
-   "peereira7",
-   2,
-   "02:59",
-   "dame hombro"
-  ],
-  [
-   "peereira7",
-   2,
-   "03:07",
-   "??"
   ]
  ]
 }
