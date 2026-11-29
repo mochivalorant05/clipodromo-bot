@@ -1,15 +1,9 @@
 {
- "hora": "2026-11-29T13:00+00:00",
+ "hora": "2026-11-29T13:05+00:00",
  "clips_ultima_hora": 15,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:westcol",
-   3,
-   "12:31",
-   ",,,"
-  ],
   [
    "rubius",
    2,
@@ -33,6 +27,12 @@
    2,
    "12:37",
    "nue"
+  ],
+  [
+   "illojuan",
+   1,
+   "12:42",
+   "En el 5 pasaban.."
   ]
  ]
 }
