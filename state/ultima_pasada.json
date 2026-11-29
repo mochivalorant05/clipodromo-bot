@@ -1,14 +1,20 @@
 {
- "hora": "2026-11-29T12:35+00:00",
- "clips_ultima_hora": 11,
+ "hora": "2026-11-29T12:40+00:00",
+ "clips_ultima_hora": 12,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:westcol",
-   2,
+   3,
    "12:31",
    ",,,"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "12:37",
+   "nue"
   ],
   [
    "kick:westcol",
@@ -23,16 +29,10 @@
    "Clip Illojuan"
   ],
   [
-   "peereira7",
+   "illojuan",
    1,
-   "12:04",
-   "💘EL MEJOR STREAMER💘GANGATHON I💘DIA 25💘CI"
-  ],
-  [
-   "peereira7",
-   1,
-   "12:13",
-   "💘EL MEJOR STREAMER💘GANGATHON I💘DIA 25💘CI"
+   "12:36",
+   "tiendas de campaña"
   ]
  ]
 }
