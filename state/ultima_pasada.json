@@ -1,20 +1,14 @@
 {
- "hora": "2026-11-29T01:17+00:00",
- "clips_ultima_hora": 92,
+ "hora": "2026-11-29T01:22+00:00",
+ "clips_ultima_hora": 87,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   60,
+   62,
    "00:53",
    "w pache"
-  ],
-  [
-   "rubius",
-   21,
-   "00:46",
-   "LA SEÑORA XD"
   ],
   [
    "kick:westcol",
@@ -33,6 +27,12 @@
    4,
    "01:00",
    "segunda cita"
+  ],
+  [
+   "kick:davooxeneize",
+   4,
+   "00:57",
+   "en las malas mucho mas"
   ]
  ]
 }
