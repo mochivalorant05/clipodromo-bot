@@ -1,9 +1,21 @@
 {
- "hora": "2026-11-29T11:07+00:00",
- "clips_ultima_hora": 23,
+ "hora": "2026-11-29T11:12+00:00",
+ "clips_ultima_hora": 19,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:westcol",
+   4,
+   "10:54",
+   "llego mi lidel"
+  ],
+  [
+   "kick:westcol",
+   4,
+   "10:53",
+   "fprzo "
+  ],
   [
    "kick:westcol",
    2,
@@ -13,26 +25,14 @@
   [
    "kick:westcol",
    2,
-   "10:54",
-   "llego mi lidel"
+   "10:57",
+   "mi lidel"
   ],
   [
    "kick:westcol",
    2,
-   "10:53",
-   "fprzo "
-  ],
-  [
-   "elxokas",
-   1,
-   "11:03",
-   "."
-  ],
-  [
-   "thegrefg",
-   1,
-   "10:43",
-   "los pasos prohibidos eel lono"
+   "10:50",
+   "humildad"
   ]
  ]
 }
