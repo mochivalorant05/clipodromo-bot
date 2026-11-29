@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T04:43+00:00",
- "clips_ultima_hora": 82,
+ "hora": "2026-11-29T04:48+00:00",
+ "clips_ultima_hora": 85,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -13,26 +13,26 @@
   [
    "kick:westcol",
    7,
-   "04:34",
-   "jh"
-  ],
-  [
-   "kick:westcol",
-   5,
-   "04:36",
-   "u"
-  ],
-  [
-   "kick:westcol",
-   4,
    "04:35",
    "ff"
   ],
   [
    "kick:westcol",
-   3,
-   "04:33",
-   "nkk"
+   7,
+   "04:34",
+   "jh"
+  ],
+  [
+   "kick:westcol",
+   6,
+   "04:36",
+   "u"
+  ],
+  [
+   "kick:davooxeneize",
+   5,
+   "04:43",
+   "eeeeeeeeeee"
   ]
  ]
 }
