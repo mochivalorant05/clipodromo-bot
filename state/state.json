@@ -1,7 +1,8 @@
 {
  "publicados": {
   "617021724:novod:220": "2026-11-28T20:40:26.151157+00:00",
-  "31919607:novod:107": "2026-11-29T20:33:27.714735+00:00"
+  "31919607:novod:107": "2026-11-29T20:33:27.714735+00:00",
+  "31919607:novod:202": "2026-11-29T22:55:24.623949+00:00"
  },
  "ids": {
   "agustin51": {
@@ -186,7 +187,21 @@
   }
  },
  "aprobados": 0,
- "cola": [],
+ "cola": [
+  {
+   "id": "SucculentOpenHerringDuDudu-uyAOklDL2rlBnTyu",
+   "titulo": "captura",
+   "streamer": "elxokas",
+   "login": "elxokas",
+   "juego": "Just Chatting",
+   "vistas": 409,
+   "edad_min": 18,
+   "cluster": 3,
+   "url_clip": "https://www.twitch.tv/elxokas/clip/SucculentOpenHerringDuDudu-uyAOklDL2rlBnTyu",
+   "creado": "2026-11-29T22:55:24.623949+00:00",
+   "plataforma": "twitch"
+  }
+ ],
  "esperando": {},
  "por_red": {
   "instagram": [
@@ -207,6 +222,11 @@
    "t": "2026-11-29T20:33:27.714735+00:00",
    "login": "elxokas",
    "vistas": 208
+  },
+  {
+   "t": "2026-11-29T22:55:24.623949+00:00",
+   "login": "elxokas",
+   "vistas": 409
   }
  ]
 }
