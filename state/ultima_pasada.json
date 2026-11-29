@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T18:48+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-11-29T18:53+00:00",
+ "clips_ultima_hora": 81,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   5,
+   6,
    "18:34",
    "ssa"
   ],
@@ -17,22 +17,22 @@
    "."
   ],
   [
-   "elxokas",
-   3,
-   "18:13",
-   "Goat"
-  ],
-  [
-   "peereira7",
-   3,
-   "18:16",
-   "uff como te pille por la calle."
-  ],
-  [
    "kick:westcol",
    3,
    "18:36",
    "La w #1"
+  ],
+  [
+   "kick:coscu",
+   3,
+   "18:23",
+   "trol"
+  ],
+  [
+   "rubius",
+   2,
+   "18:37",
+   "como"
   ]
  ]
 }
