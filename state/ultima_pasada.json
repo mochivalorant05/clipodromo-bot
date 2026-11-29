@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T16:56+00:00",
- "clips_ultima_hora": 46,
+ "hora": "2026-11-29T17:01+00:00",
+ "clips_ultima_hora": 48,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,27 +12,27 @@
   ],
   [
    "kick:brunenger",
-   3,
+   4,
    "16:37",
    "dds"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "16:44",
+   "🤣"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "16:42",
+   "😅"
   ],
   [
    "rubius",
    2,
    "16:37",
    "XD la señora"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "16:44",
-   "🤣"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "16:42",
-   "😅"
   ]
  ]
 }
