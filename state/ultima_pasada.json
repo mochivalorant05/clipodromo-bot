@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T03:33+00:00",
- "clips_ultima_hora": 73,
+ "hora": "2026-11-29T03:38+00:00",
+ "clips_ultima_hora": 79,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,9 +12,15 @@
   ],
   [
    "rubius",
-   7,
+   9,
    "03:15",
    "un bot en el chat"
+  ],
+  [
+   "kick:lacobraaa",
+   5,
+   "03:34",
+   "COBRIX SE PIERDE EL GOL DE RIVER"
   ],
   [
    "paache_",
@@ -27,12 +33,6 @@
    2,
    "03:07",
    "??"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "03:29",
-   "cgbgfngfngn"
   ]
  ]
 }
