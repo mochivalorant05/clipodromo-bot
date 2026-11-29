@@ -1,9 +1,15 @@
 {
- "hora": "2026-11-29T01:02+00:00",
- "clips_ultima_hora": 100,
+ "hora": "2026-11-29T01:07+00:00",
+ "clips_ultima_hora": 104,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "peereira7",
+   48,
+   "00:53",
+   "w pache"
+  ],
   [
    "rubius",
    20,
@@ -12,7 +18,7 @@
   ],
   [
    "kick:davooxeneize",
-   6,
+   8,
    "00:59",
    "Terrible"
   ],
@@ -24,15 +30,9 @@
   ],
   [
    "kick:davooxeneize",
-   3,
+   4,
    "00:57",
    "en las malas mucho mas"
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "00:42",
-   "pará Tottenham Bolivia 🤣"
   ]
  ]
 }
