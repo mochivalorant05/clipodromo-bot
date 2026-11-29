@@ -1,14 +1,20 @@
 {
- "hora": "2026-11-29T02:53+00:00",
- "clips_ultima_hora": 100,
+ "hora": "2026-11-29T02:58+00:00",
+ "clips_ultima_hora": 95,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:westcol",
    3,
-   "02:50",
-   "re"
+   "02:56",
+   "yo parchando con mis amigos,"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "02:53",
+   "YHUI"
   ],
   [
    "rubius",
@@ -27,12 +33,6 @@
    2,
    "02:32",
    "hombro"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "02:36",
-   "UTOPIA IMPOSIBLE"
   ]
  ]
 }
