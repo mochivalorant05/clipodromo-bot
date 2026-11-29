@@ -1,15 +1,9 @@
 {
- "hora": "2026-11-29T07:05+00:00",
- "clips_ultima_hora": 16,
+ "hora": "2026-11-29T07:10+00:00",
+ "clips_ultima_hora": 15,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "thegrefg",
-   3,
-   "06:34",
-   "The grefd encuentra el ovnis en gta6"
-  ],
   [
    "thegrefg",
    2,
@@ -33,6 +27,12 @@
    1,
    "06:53",
    "PEPARDO"
+  ],
+  [
+   "kick:davooxeneize",
+   1,
+   "06:52",
+   "davo se ve fachero"
   ]
  ]
 }
