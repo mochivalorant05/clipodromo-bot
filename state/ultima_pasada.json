@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T05:18+00:00",
- "clips_ultima_hora": 80,
+ "hora": "2026-11-29T05:23+00:00",
+ "clips_ultima_hora": 75,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   31,
+   32,
    "04:59",
    "Colchon misil"
   ],
@@ -15,12 +15,6 @@
    8,
    "04:50",
    "mame y mame 😡"
-  ],
-  [
-   "peereira7",
-   8,
-   "04:44",
-   "W ROSITO"
   ],
   [
    "juansguarnizo",
@@ -33,6 +27,12 @@
    6,
    "05:15",
    "?"
+  ],
+  [
+   "kick:davooxeneize",
+   5,
+   "05:18",
+   "??"
   ]
  ]
 }
