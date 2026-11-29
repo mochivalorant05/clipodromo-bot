@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T04:23+00:00",
- "clips_ultima_hora": 89,
+ "hora": "2026-11-29T04:28+00:00",
+ "clips_ultima_hora": 94,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   73,
+   74,
    "04:06",
    "robo"
   ],
@@ -23,16 +23,16 @@
    "Quien gana?"
   ],
   [
+   "rubius",
+   5,
+   "04:04",
+   "lol"
+  ],
+  [
    "kick:bananirou",
    5,
    "04:05",
    "taza"
-  ],
-  [
-   "rubius",
-   4,
-   "04:04",
-   "lol"
   ]
  ]
 }
