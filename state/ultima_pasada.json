@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T03:13+00:00",
- "clips_ultima_hora": 99,
+ "hora": "2026-11-29T03:18+00:00",
+ "clips_ultima_hora": 87,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   75,
+   88,
    "02:58",
    "TOOC TOC"
   ],
@@ -15,12 +15,6 @@
    16,
    "03:00",
    "TOC TOC"
-  ],
-  [
-   "kick:davooxeneize",
-   15,
-   "03:02",
-   "tira beef a instituto"
   ],
   [
    "rubius",
@@ -33,6 +27,12 @@
    2,
    "02:54",
    "como??"
+  ],
+  [
+   "peereira7",
+   2,
+   "02:59",
+   "dame hombro"
   ]
  ]
 }
