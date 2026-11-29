@@ -187,31 +187,20 @@
   }
  },
  "aprobados": 0,
- "cola": [
-  {
-   "id": "PleasantSavoryKimchiBrokeBack-frDyExM00xln__4S",
-   "titulo": "XOKAS MAS VIEWERS QUE ESCAÑOS PODEMOS",
-   "streamer": "elxokas",
-   "login": "elxokas",
-   "juego": "Just Chatting",
-   "vistas": 208,
-   "edad_min": 19,
-   "cluster": 2,
-   "url_clip": "https://www.twitch.tv/elxokas/clip/PleasantSavoryKimchiBrokeBack-frDyExM00xln__4S",
-   "creado": "2026-11-29T20:33:27.714735+00:00",
-   "plataforma": "twitch"
-  }
- ],
+ "cola": [],
  "esperando": {},
  "por_red": {
   "instagram": [
-   "2026-11-28T20:43:18.037872+00:00"
+   "2026-11-28T20:43:18.037872+00:00",
+   "2026-11-29T20:35:28.557645+00:00"
   ],
   "tiktok": [
-   "2026-11-28T20:43:18.037872+00:00"
+   "2026-11-28T20:43:18.037872+00:00",
+   "2026-11-29T20:35:28.557645+00:00"
   ],
   "youtube": [
-   "2026-11-28T20:43:18.037872+00:00"
+   "2026-11-28T20:43:18.037872+00:00",
+   "2026-11-29T20:35:28.557645+00:00"
   ]
  },
  "subidos": [
