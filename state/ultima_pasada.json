@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T19:28+00:00",
- "clips_ultima_hora": 90,
+ "hora": "2026-11-29T19:33+00:00",
+ "clips_ultima_hora": 85,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   50,
+   51,
    "19:00",
    "croc9dilo"
   ],
@@ -23,16 +23,16 @@
    "Iguana"
   ],
   [
-   "rubius",
-   23,
-   "18:53",
-   "el diabl0"
-  ],
-  [
    "kick:coscu",
    16,
    "19:05",
    "el cacique modo xokas buscando la R"
+  ],
+  [
+   "rubius",
+   11,
+   "19:00",
+   "COCODRILO"
   ]
  ]
 }
