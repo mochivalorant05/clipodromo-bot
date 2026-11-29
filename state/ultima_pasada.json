@@ -1,15 +1,9 @@
 {
- "hora": "2026-11-29T07:15+00:00",
- "clips_ultima_hora": 14,
+ "hora": "2026-11-29T07:20+00:00",
+ "clips_ultima_hora": 15,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "thegrefg",
-   2,
-   "06:44",
-   "no te imaginaras lo que hay en este gara"
-  ],
   [
    "kick:westcol",
    2,
@@ -29,10 +23,16 @@
    "hahah"
   ],
   [
-   "kick:westcol",
-   2,
-   "06:48",
-   "navigan"
+   "illojuan",
+   1,
+   "07:00",
+   "ay que me caigo"
+  ],
+  [
+   "illojuan",
+   1,
+   "07:19",
+   "aaaa"
   ]
  ]
 }
