@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T11:45+00:00",
- "clips_ultima_hora": 27,
+ "hora": "2026-11-29T11:50+00:00",
+ "clips_ultima_hora": 25,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "zeling",
-   2,
+   3,
    "11:20",
    "anita"
   ],
@@ -19,6 +19,12 @@
   [
    "kick:westcol",
    2,
+   "11:45",
+   "g"
+  ],
+  [
+   "kick:westcol",
+   2,
    "11:42",
    "y"
   ],
@@ -27,12 +33,6 @@
    2,
    "11:20",
    "y"
-  ],
-  [
-   "auronplay",
-   1,
-   "11:11",
-   "paella"
   ]
  ]
 }
