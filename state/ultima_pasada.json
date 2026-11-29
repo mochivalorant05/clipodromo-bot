@@ -1,9 +1,21 @@
 {
- "hora": "2026-11-29T14:25+00:00",
- "clips_ultima_hora": 28,
+ "hora": "2026-11-29T14:30+00:00",
+ "clips_ultima_hora": 24,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:westcol",
+   2,
+   "14:25",
+   "west"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "14:24",
+   "ju"
+  ],
   [
    "kick:westcol",
    2,
@@ -21,18 +33,6 @@
    1,
    "14:22",
    "illojuan imitando a pedro sanchez"
-  ],
-  [
-   "knekro",
-   1,
-   "13:58",
-   "silvenkro xd"
-  ],
-  [
-   "juansguarnizo",
-   1,
-   "14:24",
-   "😣"
   ]
  ]
 }
