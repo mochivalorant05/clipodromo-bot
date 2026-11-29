@@ -1,38 +1,38 @@
 {
- "hora": "2026-11-29T01:27+00:00",
- "clips_ultima_hora": 103,
+ "hora": "2026-11-29T01:32+00:00",
+ "clips_ultima_hora": 99,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   64,
-   "00:53",
-   "w pache"
-  ],
-  [
    "thegrefg",
-   20,
+   21,
    "01:12",
    "100 SUBS"
   ],
   [
-   "kick:westcol",
-   10,
-   "01:10",
-   "cel"
-  ],
-  [
-   "kick:davooxeneize",
-   9,
-   "00:59",
-   "Terrible"
-  ],
-  [
    "kick:brunenger",
-   5,
+   6,
    "01:12",
    "playing game "
+  ],
+  [
+   "peereira7",
+   5,
+   "01:00",
+   "segunda cita"
+  ],
+  [
+   "kick:westcol",
+   5,
+   "01:25",
+   "H"
+  ],
+  [
+   "kick:westcol",
+   4,
+   "01:24",
+   "chanty"
   ]
  ]
 }
