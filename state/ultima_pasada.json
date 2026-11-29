@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T22:30+00:00",
- "clips_ultima_hora": 86,
+ "hora": "2026-11-29T22:35+00:00",
+ "clips_ultima_hora": 92,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,16 +11,10 @@
    "gapeado"
   ],
   [
-   "kick:brunenger",
-   5,
-   "22:05",
-   "JAJAJAJAA"
-  ],
-  [
    "elxokas",
-   4,
-   "22:03",
-   "No se podia saber"
+   5,
+   "22:22",
+   "grande"
   ],
   [
    "elxokas",
@@ -29,10 +23,16 @@
    "panas"
   ],
   [
-   "djmariio",
-   3,
-   "22:04",
-   "."
+   "elxokas",
+   4,
+   "22:03",
+   "No se podia saber"
+  ],
+  [
+   "thegrefg",
+   4,
+   "22:20",
+   "FAAAAAAAH"
   ]
  ]
 }
