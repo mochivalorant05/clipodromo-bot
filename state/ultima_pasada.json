@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-29T13:35+00:00",
- "clips_ultima_hora": 22,
+ "hora": "2026-11-29T13:40+00:00",
+ "clips_ultima_hora": 19,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -23,16 +23,16 @@
    "ME LEYO COSCU"
   ],
   [
+   "thegrefg",
+   2,
+   "13:28",
+   "PUM"
+  ],
+  [
    "kick:westcol",
    2,
    "13:14",
    "nuevo temita "
-  ],
-  [
-   "thegrefg",
-   1,
-   "13:28",
-   "PUM"
   ]
  ]
 }
