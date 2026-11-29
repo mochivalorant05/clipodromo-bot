@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-29T06:20+00:00",
- "clips_ultima_hora": 36,
+ "hora": "2026-11-29T06:25+00:00",
+ "clips_ultima_hora": 30,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   7,
+   10,
    "06:11",
    "dss"
   ],
@@ -17,22 +17,22 @@
    "ese chanty quw"
   ],
   [
-   "kick:westcol",
-   3,
-   "05:54",
-   "esochanty"
-  ],
-  [
    "peereira7",
    2,
    "05:54",
    "oye pache"
   ],
   [
-   "kick:westcol",
-   2,
-   "05:55",
-   "pecheroachanty"
+   "auronplay",
+   1,
+   "06:05",
+   "AJAJJAJAJAJAJA"
+  ],
+  [
+   "illojuan",
+   1,
+   "06:01",
+   "a"
   ]
  ]
 }
