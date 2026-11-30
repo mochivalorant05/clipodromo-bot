@@ -1,15 +1,9 @@
 {
- "hora": "2026-11-30T11:28+00:00",
- "clips_ultima_hora": 4,
+ "hora": "2026-11-30T11:33+00:00",
+ "clips_ultima_hora": 3,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "auronplay",
-   1,
-   "10:54",
-   "cuidado con GTA"
-  ],
   [
    "illojuan",
    1,
@@ -17,16 +11,16 @@
    "illojuan reacciona a cocoteo fm"
   ],
   [
+   "illojuan",
+   1,
+   "11:29",
+   "aura"
+  ],
+  [
    "elxokas",
    1,
    "11:19",
    "snoopy"
-  ],
-  [
-   "peereira7",
-   1,
-   "10:50",
-   "🟥 MEJOR STREAMER🟥GANGATHON I🟥DIA 26🟥ELEC"
   ]
  ]
 }
