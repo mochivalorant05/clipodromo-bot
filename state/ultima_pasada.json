@@ -1,9 +1,15 @@
 {
- "hora": "2026-11-30T22:16+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-11-30T22:21+00:00",
+ "clips_ultima_hora": 87,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:brunenger",
+   24,
+   "22:06",
+   "sobre momo"
+  ],
   [
    "kick:coscu",
    13,
@@ -11,28 +17,22 @@
    "ANCIANAAA"
   ],
   [
-   "kick:coscu",
-   6,
-   "21:50",
-   "big nt"
-  ],
-  [
-   "kick:coscu",
-   4,
-   "21:55",
-   "aweeela"
-  ],
-  [
-   "knekro",
-   3,
+   "peereira7",
+   5,
    "21:58",
-   "grande"
+   "t"
   ],
   [
-   "juansguarnizo",
-   3,
-   "21:55",
-   "hh"
+   "peereira7",
+   5,
+   "22:09",
+   "rst"
+  ],
+  [
+   "peereira7",
+   4,
+   "21:50",
+   "js"
   ]
  ]
 }
