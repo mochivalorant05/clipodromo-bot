@@ -1,15 +1,9 @@
 {
- "hora": "2026-11-30T02:55+00:00",
- "clips_ultima_hora": 84,
+ "hora": "2026-11-30T03:00+00:00",
+ "clips_ultima_hora": 71,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "paache_",
-   8,
-   "02:21",
-   "Chich agoi"
-  ],
   [
    "kick:brunenger",
    6,
@@ -33,6 +27,12 @@
    5,
    "02:47",
    "Ss"
+  ],
+  [
+   "kick:westcol",
+   4,
+   "02:50",
+   "ishodnik"
   ]
  ]
 }
