@@ -1,20 +1,26 @@
 {
- "hora": "2026-11-30T15:01+00:00",
- "clips_ultima_hora": 24,
+ "hora": "2026-11-30T15:06+00:00",
+ "clips_ultima_hora": 25,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:westcol",
+   2,
+   "14:51",
+   "jajaj"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "14:50",
+   "Westcol imitando el flow del Americano 4"
+  ],
   [
    "illojuan",
    1,
    "14:44",
    "rueda"
-  ],
-  [
-   "illojuan",
-   1,
-   "14:40",
-   "mi pais"
   ],
   [
    "illojuan",
@@ -25,14 +31,8 @@
   [
    "illojuan",
    1,
-   "14:33",
-   "uwu"
-  ],
-  [
-   "elxokas",
-   1,
-   "14:59",
-   "xokas"
+   "14:40",
+   "mi pais"
   ]
  ]
 }
