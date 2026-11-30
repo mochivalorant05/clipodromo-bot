@@ -1,14 +1,14 @@
 {
- "hora": "2026-11-30T04:00+00:00",
- "clips_ultima_hora": 62,
+ "hora": "2026-11-30T04:05+00:00",
+ "clips_ultima_hora": 65,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:brunenger",
-   8,
-   "03:31",
-   "Lola"
+   "kick:davooxeneize",
+   5,
+   "03:55",
+   "Rojul"
   ],
   [
    "peereira7",
@@ -17,22 +17,22 @@
    "ceniza v2"
   ],
   [
-   "kick:davooxeneize",
-   3,
-   "03:55",
-   "Rojul"
-  ],
-  [
    "rubius",
    2,
    "03:32",
    "más bugs que juego"
   ],
   [
-   "kick:davooxeneize",
+   "kick:westcol",
    2,
-   "03:50",
-   "#1"
+   "03:58",
+   "weeees"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "03:42",
+   "pobres"
   ]
  ]
 }
