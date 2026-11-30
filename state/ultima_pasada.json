@@ -1,21 +1,9 @@
 {
- "hora": "2026-11-30T04:25+00:00",
- "clips_ultima_hora": 55,
+ "hora": "2026-11-30T04:30+00:00",
+ "clips_ultima_hora": 47,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "thegrefg",
-   23,
-   "03:56",
-   "SOFI FORZANDO CLIP SUSTACO"
-  ],
-  [
-   "thegrefg",
-   22,
-   "03:57",
-   "BUEN SUSTO SOFI JAJAJA"
-  ],
   [
    "kick:davooxeneize",
    4,
@@ -23,16 +11,28 @@
    "medellin"
   ],
   [
-   "rubius",
-   3,
-   "03:59",
-   "increible juego"
-  ],
-  [
    "kick:westcol",
    3,
    "04:03",
    "g"
+  ],
+  [
+   "thegrefg",
+   2,
+   "04:00",
+   "Grito"
+  ],
+  [
+   "peereira7",
+   2,
+   "04:12",
+   "."
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "04:05",
+   "a boueee"
   ]
  ]
 }
