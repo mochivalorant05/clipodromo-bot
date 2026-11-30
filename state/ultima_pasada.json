@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-30T07:41+00:00",
- "clips_ultima_hora": 17,
+ "hora": "2026-11-30T07:46+00:00",
+ "clips_ultima_hora": 16,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,6 +17,12 @@
    "Típico de infieles"
   ],
   [
+   "illojuan",
+   1,
+   "07:45",
+   "IllojuanT3"
+  ],
+  [
    "rubius",
    1,
    "07:15",
@@ -27,12 +33,6 @@
    1,
    "07:38",
    "🟥 MEJOR STREAMER🟥GANGATHON I🟥DIA 26🟥ELEC"
-  ],
-  [
-   "kick:davooxeneize",
-   1,
-   "07:39",
-   "jajajajjajajajajaja"
   ]
  ]
 }
