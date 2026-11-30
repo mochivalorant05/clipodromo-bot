@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-30T17:26+00:00",
- "clips_ultima_hora": 82,
+ "hora": "2026-11-30T17:31+00:00",
+ "clips_ultima_hora": 75,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,27 +12,27 @@
   ],
   [
    "kick:coscu",
+   11,
+   "17:24",
+   "agarra la linterna retrasadd"
+  ],
+  [
+   "kick:coscu",
    7,
    "17:20",
    "full embobado"
+  ],
+  [
+   "paache_",
+   6,
+   "17:00",
+   "pp"
   ],
   [
    "djmariio",
    5,
    "17:10",
    "truco"
-  ],
-  [
-   "paache_",
-   5,
-   "16:56",
-   "trump"
-  ],
-  [
-   "paache_",
-   4,
-   "17:00",
-   "pp"
   ]
  ]
 }
