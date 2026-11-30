@@ -1,5 +1,5 @@
 {
- "hora": "2026-11-29T20:45:58.913950+00:00",
+ "hora": "2026-11-30T02:50:43.223373+00:00",
  "cuenta": {
   "data": {
    "account": {
@@ -16,6 +16,17 @@
   "data": {
    "posts": {
     "edges": [
+     {
+      "node": {
+       "id": "6b0cad9e29c771e720e564a5",
+       "status": "sent",
+       "createdAt": "2026-11-29T22:56:30.804Z",
+       "sentAt": "2026-11-29T22:58:14.384Z",
+       "dueAt": "2026-11-29T22:56:30.867Z",
+       "externalLink": "https://tiktok.com/@elclipodromo/video/7713731219178917159",
+       "error": null
+      }
+     },
      {
       "node": {
        "id": "6b0c8c917409e3e862ad3749",
@@ -171,17 +182,6 @@
        "externalLink": "https://www.tiktok.com/@elclipodromo/video/7710795241158102305?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
-     },
-     {
-      "node": {
-       "id": "6b01158fdd205ed779b84351",
-       "status": "sent",
-       "createdAt": "2026-11-21T03:52:47.609Z",
-       "sentAt": "2026-11-21T03:54:31.303Z",
-       "dueAt": "2026-11-21T03:52:47.653Z",
-       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7710467601834446113?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-       "error": null
-      }
      }
     ]
    }
@@ -202,6 +202,19 @@
   "data": {
    "posts": {
     "edges": [
+     {
+      "node": {
+       "id": "6b0cada929c771e720e566f0",
+       "status": "error",
+       "createdAt": "2026-11-29T22:56:41.283Z",
+       "sentAt": null,
+       "dueAt": "2026-11-29T22:56:41.344Z",
+       "externalLink": null,
+       "error": {
+        "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+       }
+      }
+     },
      {
       "node": {
        "id": "6b0c8c9b7409e3e862ad3a3a",
@@ -383,19 +396,6 @@
         "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
        }
       }
-     },
-     {
-      "node": {
-       "id": "6b01159a20a2d09a0acf7d48",
-       "status": "error",
-       "createdAt": "2026-11-21T03:52:58.068Z",
-       "sentAt": null,
-       "dueAt": "2026-11-21T03:52:58.124Z",
-       "externalLink": null,
-       "error": {
-        "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
-       }
-      }
      }
     ]
    }
@@ -416,6 +416,17 @@
   "data": {
    "posts": {
     "edges": [
+     {
+      "node": {
+       "id": "6b0cadaaf3fb62025674e3c1",
+       "status": "sent",
+       "createdAt": "2026-11-29T22:56:42.739Z",
+       "sentAt": "2026-11-29T22:56:44.132Z",
+       "dueAt": "2026-11-29T22:56:42.784Z",
+       "externalLink": "https://www.youtube.com/shorts/f4DHJ3WOOgk",
+       "error": null
+      }
+     },
      {
       "node": {
        "id": "6b0c8c9df3fb62025665bea7",
@@ -571,17 +582,6 @@
        "sentAt": "2026-11-20T21:04:32.669Z",
        "dueAt": "2026-11-20T21:04:30.774Z",
        "externalLink": "https://www.youtube.com/shorts/w6IIuESzQ4g",
-       "error": null
-      }
-     },
-     {
-      "node": {
-       "id": "6b0097ef861298c9b1450bdc",
-       "status": "sent",
-       "createdAt": "2026-11-20T18:56:47.644Z",
-       "sentAt": "2026-11-20T18:56:49.068Z",
-       "dueAt": "2026-11-20T18:56:47.689Z",
-       "externalLink": "https://www.youtube.com/shorts/gBnBFNrkNyA",
        "error": null
       }
      }
