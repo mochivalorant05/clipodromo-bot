@@ -1,5 +1,5 @@
 {
- "hora": "2026-11-30T14:56:59.236332+00:00",
+ "hora": "2026-11-30T21:01:50.746406+00:00",
  "cuenta": {
   "data": {
    "account": {
@@ -407,7 +407,7 @@
     "id": "6af4d92062b70b94b0fbf9d1",
     "name": "elclipodromo",
     "service": "instagram",
-    "isDisconnected": true,
+    "isDisconnected": false,
     "isLocked": false
    }
   }
