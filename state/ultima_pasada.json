@@ -1,26 +1,14 @@
 {
- "hora": "2026-11-30T01:27+00:00",
- "clips_ultima_hora": 64,
+ "hora": "2026-11-30T01:32+00:00",
+ "clips_ultima_hora": 59,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "nissaxter",
-   12,
-   "00:53",
-   "gapeada por platas"
-  ],
   [
    "kick:duendepablo",
    11,
    "01:25",
    "tiendanube"
-  ],
-  [
-   "nissaxter",
-   8,
-   "00:59",
-   "Irene Montero"
   ],
   [
    "thegrefg",
@@ -33,6 +21,18 @@
    4,
    "01:04",
    "Xoki"
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "01:08",
+   "Ke rico "
+  ],
+  [
+   "thegrefg",
+   2,
+   "01:13",
+   "jajajaj"
   ]
  ]
 }
