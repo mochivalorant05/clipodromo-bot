@@ -1,14 +1,26 @@
 {
- "hora": "2026-11-30T02:12+00:00",
- "clips_ultima_hora": 82,
+ "hora": "2026-11-30T02:17+00:00",
+ "clips_ultima_hora": 98,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:lacobraaa",
+   33,
+   "02:13",
+   "CARCHUCHO"
+  ],
   [
    "thegrefg",
    24,
    "02:00",
    "no conduce tan mal"
+  ],
+  [
+   "kick:lacobraaa",
+   5,
+   "02:11",
+   "La calle derrota ? "
   ],
   [
    "kick:brunenger",
@@ -21,18 +33,6 @@
    4,
    "02:08",
    "Fyuu"
-  ],
-  [
-   "kick:zeko",
-   4,
-   "01:53",
-   "la poli"
-  ],
-  [
-   "rubius",
-   3,
-   "01:45",
-   "por hablar feo de yeison"
   ]
  ]
 }
