@@ -1,5 +1,5 @@
 {
- "hora": "2026-11-30T03:20+00:00",
+ "hora": "2026-11-30T03:25+00:00",
  "clips_ultima_hora": 90,
  "virales_nuevos": 0,
  "errores": [],
@@ -12,15 +12,9 @@
   ],
   [
    "thegrefg",
-   9,
+   10,
    "03:08",
    "GOTY"
-  ],
-  [
-   "kick:brunenger",
-   9,
-   "02:50",
-   "Anuel "
   ],
   [
    "kick:bananirou",
@@ -33,6 +27,12 @@
    6,
    "03:06",
    "cobra "
+  ],
+  [
+   "kick:zeko",
+   4,
+   "03:11",
+   "pov: el gordo sacandole la pelota al fla"
   ]
  ]
 }
