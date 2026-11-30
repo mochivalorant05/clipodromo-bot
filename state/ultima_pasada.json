@@ -1,14 +1,26 @@
 {
- "hora": "2026-11-30T17:21+00:00",
- "clips_ultima_hora": 78,
+ "hora": "2026-11-30T17:26+00:00",
+ "clips_ultima_hora": 82,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   40,
+   43,
    "17:14",
    "MONJE RETRASADOOO"
+  ],
+  [
+   "kick:coscu",
+   7,
+   "17:20",
+   "full embobado"
+  ],
+  [
+   "djmariio",
+   5,
+   "17:10",
+   "truco"
   ],
   [
    "paache_",
@@ -21,18 +33,6 @@
    4,
    "17:00",
    "pp"
-  ],
-  [
-   "kick:coscu",
-   4,
-   "17:14",
-   "22"
-  ],
-  [
-   "djmariio",
-   3,
-   "17:10",
-   "truco"
   ]
  ]
 }
