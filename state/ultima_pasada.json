@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-30T00:32+00:00",
- "clips_ultima_hora": 59,
+ "hora": "2026-11-30T00:37+00:00",
+ "clips_ultima_hora": 65,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   94,
+   95,
    "00:07",
    "JASON AUTISTA"
   ],
@@ -17,6 +17,12 @@
    "var"
   ],
   [
+   "kick:duendepablo",
+   14,
+   "00:35",
+   "asdasd"
+  ],
+  [
    "thegrefg",
    8,
    "00:08",
@@ -24,15 +30,9 @@
   ],
   [
    "elxokas",
-   3,
+   4,
    "00:06",
    "🦎"
-  ],
-  [
-   "kick:bananirou",
-   3,
-   "00:22",
-   "piletaso"
   ]
  ]
 }
