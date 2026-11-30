@@ -1,20 +1,26 @@
 {
- "hora": "2026-11-30T03:05+00:00",
- "clips_ultima_hora": 84,
+ "hora": "2026-11-30T03:10+00:00",
+ "clips_ultima_hora": 87,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "thegrefg",
-   24,
+   25,
    "02:53",
    "BUEN SUSTO XD"
   ],
   [
    "kick:brunenger",
-   7,
+   8,
    "02:50",
    "Anuel "
+  ],
+  [
+   "kick:bananirou",
+   7,
+   "03:07",
+   "?"
   ],
   [
    "kick:brunenger",
@@ -25,12 +31,6 @@
   [
    "kick:brunenger",
    6,
-   "02:39",
-   "Lol4"
-  ],
-  [
-   "kick:brunenger",
-   5,
    "02:47",
    "Ss"
   ]
