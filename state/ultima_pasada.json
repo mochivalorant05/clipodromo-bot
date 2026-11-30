@@ -1,38 +1,38 @@
 {
- "hora": "2026-11-30T16:56+00:00",
- "clips_ultima_hora": 64,
+ "hora": "2026-11-30T17:01+00:00",
+ "clips_ultima_hora": 65,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   6,
+   28,
+   "16:56",
+   "LATAAAAAAAM"
+  ],
+  [
+   "kick:coscu",
+   9,
    "16:47",
    "PUM PAM PIM"
   ],
   [
    "kick:coscu",
-   6,
-   "16:30",
-   "xdddd"
+   7,
+   "16:53",
+   "JAJAJJ"
+  ],
+  [
+   "kick:coscu",
+   4,
+   "16:54",
+   "0."
   ],
   [
    "kick:coscu",
    4,
    "16:51",
    "vjhkfdbalvhkjdf"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "16:32",
-   "gta6"
-  ],
-  [
-   "kick:coscu",
-   3,
-   "16:54",
-   "0."
   ]
  ]
 }
