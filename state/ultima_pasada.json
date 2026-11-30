@@ -1,20 +1,26 @@
 {
- "hora": "2026-11-30T05:51+00:00",
+ "hora": "2026-11-30T05:56+00:00",
  "clips_ultima_hora": 33,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:lacobraaa",
-   4,
+   5,
    "05:46",
    "aaa"
   ],
   [
    "kick:brunenger",
-   3,
+   4,
    "05:34",
    "33"
+  ],
+  [
+   "kick:zeko",
+   3,
+   "05:28",
+   "una moneda"
   ],
   [
    "kick:davooxeneize",
@@ -25,14 +31,8 @@
   [
    "kick:westcol",
    2,
-   "05:41",
-   "dela"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "05:40",
-   "delarose"
+   "05:52",
+   "uli"
   ]
  ]
 }
