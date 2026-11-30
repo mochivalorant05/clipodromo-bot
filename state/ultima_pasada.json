@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-30T02:32+00:00",
- "clips_ultima_hora": 78,
+ "hora": "2026-11-30T02:37+00:00",
+ "clips_ultima_hora": 82,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:lacobraaa",
-   43,
+   46,
    "02:13",
    "CARCHUCHO"
   ],
@@ -17,22 +17,22 @@
    "no conduce tan mal"
   ],
   [
+   "paache_",
+   8,
+   "02:21",
+   "Chich agoi"
+  ],
+  [
    "kick:brunenger",
-   7,
+   8,
    "02:24",
    "Good"
   ],
   [
    "kick:brunenger",
-   5,
+   7,
    "02:20",
    "Burra"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "02:23",
-   "tt"
   ]
  ]
 }
