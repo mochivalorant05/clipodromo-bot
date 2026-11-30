@@ -1,21 +1,9 @@
 {
- "hora": "2026-11-30T05:30+00:00",
- "clips_ultima_hora": 36,
+ "hora": "2026-11-30T05:35+00:00",
+ "clips_ultima_hora": 40,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:davooxeneize",
-   7,
-   "05:13",
-   "DAVO CUERVO"
-  ],
-  [
-   "kick:bananirou",
-   4,
-   "05:01",
-   "BANA EL JUEGO NO ES VR, NO MUEVAS LA CAB"
-  ],
   [
    "kick:westcol",
    3,
@@ -23,16 +11,28 @@
    "Rey"
   ],
   [
-   "kick:davooxeneize",
+   "kick:westcol",
    2,
-   "05:12",
-   "fgghfnhgnhynhym"
+   "05:31",
+   "Bro que rico"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "05:28",
+   "l"
   ],
   [
    "kick:westcol",
    2,
    "05:25",
    "preview"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "05:10",
+   "j"
   ]
  ]
 }
