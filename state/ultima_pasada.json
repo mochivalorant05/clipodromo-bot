@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-30T19:04+00:00",
- "clips_ultima_hora": 63,
+ "hora": "2026-11-30T19:09+00:00",
+ "clips_ultima_hora": 72,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    17,
    "19:00",
    "besito?"
+  ],
+  [
+   "baitybait",
+   7,
+   "18:54",
+   "Soy vocal reserva"
   ],
   [
    "peereira7",
@@ -27,12 +33,6 @@
    3,
    "18:40",
    "bien"
-  ],
-  [
-   "rivers_gg",
-   2,
-   "18:46",
-   "my baby"
   ]
  ]
 }
