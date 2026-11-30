@@ -1,27 +1,9 @@
 {
- "hora": "2026-11-30T23:06+00:00",
- "clips_ultima_hora": 62,
+ "hora": "2026-11-30T23:11+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "baitybait",
-   12,
-   "22:30",
-   "Momento exacto en el que Baity se cagó ("
-  ],
-  [
-   "peereira7",
-   8,
-   "22:30",
-   "rr"
-  ],
-  [
-   "baitybait",
-   5,
-   "22:34",
-   "Directo de OVNIS"
-  ],
   [
    "kick:coscu",
    4,
@@ -33,6 +15,24 @@
    2,
    "22:45",
    "ninonanino"
+  ],
+  [
+   "juansguarnizo",
+   2,
+   "22:55",
+   "aaa"
+  ],
+  [
+   "juansguarnizo",
+   2,
+   "23:01",
+   "subido"
+  ],
+  [
+   "nissaxter",
+   2,
+   "22:52",
+   "?"
   ]
  ]
 }
