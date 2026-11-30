@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-30T02:02+00:00",
- "clips_ultima_hora": 65,
+ "hora": "2026-11-30T02:07+00:00",
+ "clips_ultima_hora": 77,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,18 +9,6 @@
    6,
    "01:37",
    "congelado"
-  ],
-  [
-   "kick:lacobraaa",
-   6,
-   "01:34",
-   "ENER"
-  ],
-  [
-   "kick:lacobraaa",
-   5,
-   "01:34",
-   "dsada"
   ],
   [
    "rubius",
@@ -33,6 +21,18 @@
    4,
    "01:36",
    "caida"
+  ],
+  [
+   "peereira7",
+   4,
+   "01:37",
+   "vv"
+  ],
+  [
+   "rubius",
+   3,
+   "01:48",
+   "unn"
   ]
  ]
 }
