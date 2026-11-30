@@ -1,26 +1,14 @@
 {
- "hora": "2026-11-30T03:55+00:00",
- "clips_ultima_hora": 61,
+ "hora": "2026-11-30T04:00+00:00",
+ "clips_ultima_hora": 62,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   5,
-   "03:26",
-   "w calvo"
-  ],
-  [
    "kick:brunenger",
-   5,
+   8,
    "03:31",
    "Lola"
-  ],
-  [
-   "peereira7",
-   4,
-   "03:21",
-   "L AMIGOS DE CALVO..."
   ],
   [
    "peereira7",
@@ -29,10 +17,22 @@
    "ceniza v2"
   ],
   [
-   "auronplay",
+   "kick:davooxeneize",
+   3,
+   "03:55",
+   "Rojul"
+  ],
+  [
+   "rubius",
    2,
-   "03:20",
-   "robo ellugar donde no era"
+   "03:32",
+   "más bugs que juego"
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "03:50",
+   "#1"
   ]
  ]
 }
