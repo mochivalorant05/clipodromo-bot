@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-30T00:27+00:00",
- "clips_ultima_hora": 78,
+ "hora": "2026-11-30T00:32+00:00",
+ "clips_ultima_hora": 59,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -23,16 +23,16 @@
    "Easter egg de poseidon?"
   ],
   [
-   "kick:spreen",
-   4,
-   "23:58",
-   "sobrevive parte 4"
-  ],
-  [
    "elxokas",
    3,
    "00:06",
    "🦎"
+  ],
+  [
+   "kick:bananirou",
+   3,
+   "00:22",
+   "piletaso"
   ]
  ]
 }
