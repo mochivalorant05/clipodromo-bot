@@ -1,14 +1,26 @@
 {
- "hora": "2026-11-30T05:45+00:00",
- "clips_ultima_hora": 42,
+ "hora": "2026-11-30T05:51+00:00",
+ "clips_ultima_hora": 33,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:westcol",
+   "kick:lacobraaa",
+   4,
+   "05:46",
+   "aaa"
+  ],
+  [
+   "kick:brunenger",
    3,
-   "05:18",
-   "Rey"
+   "05:34",
+   "33"
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "05:49",
+   "asd"
   ],
   [
    "kick:westcol",
@@ -21,18 +33,6 @@
    2,
    "05:40",
    "delarose"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "05:40",
-   "Que rico"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "05:38",
-   "Que RICOO "
   ]
  ]
 }
