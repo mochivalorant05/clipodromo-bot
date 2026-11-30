@@ -1,9 +1,15 @@
 {
- "hora": "2026-11-30T23:26+00:00",
- "clips_ultima_hora": 80,
+ "hora": "2026-11-30T23:31+00:00",
+ "clips_ultima_hora": 75,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:coscu",
+   20,
+   "23:21",
+   "a donde vaaaaas"
+  ],
   [
    "kick:coker",
    13,
@@ -12,27 +18,21 @@
   ],
   [
    "peereira7",
-   4,
+   5,
    "23:01",
    "rr"
   ],
   [
-   "kick:coscu",
+   "knekro",
    3,
-   "23:08",
-   "COSCU SE PAPEA A ELMISHOR NASHE"
+   "23:14",
+   "Esto que coño es?"
   ],
   [
-   "juansguarnizo",
-   2,
-   "22:55",
-   "aaa"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "23:01",
-   "subido"
+   "peereira7",
+   3,
+   "23:14",
+   "tato?"
   ]
  ]
 }
