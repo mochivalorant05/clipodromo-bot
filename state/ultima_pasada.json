@@ -1,6 +1,6 @@
 {
- "hora": "2026-11-30T05:00+00:00",
- "clips_ultima_hora": 49,
+ "hora": "2026-11-30T05:05+00:00",
+ "clips_ultima_hora": 44,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -23,16 +23,16 @@
    "t"
   ],
   [
-   "kick:davooxeneize",
-   2,
-   "04:49",
-   "vuo"
+   "kick:westcol",
+   3,
+   "05:00",
+   "rima \"Alavés\""
   ],
   [
    "kick:davooxeneize",
    2,
-   "04:47",
-   "Interna rebord"
+   "04:49",
+   "vuo"
   ]
  ]
 }
