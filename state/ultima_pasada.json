@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-30T05:25+00:00",
- "clips_ultima_hora": 35,
+ "hora": "2026-11-30T05:30+00:00",
+ "clips_ultima_hora": 36,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:davooxeneize",
-   6,
+   7,
    "05:13",
    "DAVO CUERVO"
   ],
@@ -23,16 +23,16 @@
    "Rey"
   ],
   [
-   "kick:westcol",
-   3,
-   "05:00",
-   "rima \"Alavés\""
-  ],
-  [
    "kick:davooxeneize",
    2,
    "05:12",
    "fgghfnhgnhynhym"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "05:25",
+   "preview"
   ]
  ]
 }
