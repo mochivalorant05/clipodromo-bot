@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-30T16:16+00:00",
- "clips_ultima_hora": 66,
+ "hora": "2026-11-30T16:21+00:00",
+ "clips_ultima_hora": 63,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   19,
+   20,
    "16:14",
    "TAMOS LOOOCOOOOOSS!!!!!"
   ],
@@ -24,15 +24,15 @@
   ],
   [
    "kick:coscu",
+   12,
+   "16:16",
+   "JASDKSAJDLKASKDLKSAJDLKSA"
+  ],
+  [
+   "kick:coscu",
    9,
    "16:11",
    "manoseadita haaaaaaaard"
-  ],
-  [
-   "peereira7",
-   6,
-   "15:46",
-   "rr"
   ]
  ]
 }
