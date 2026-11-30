@@ -1,12 +1,12 @@
 {
- "hora": "2026-11-30T07:11+00:00",
- "clips_ultima_hora": 34,
+ "hora": "2026-11-30T07:16+00:00",
+ "clips_ultima_hora": 31,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:zeko",
-   5,
+   6,
    "06:53",
    "1"
   ],
@@ -23,16 +23,16 @@
    "ANASHE"
   ],
   [
-   "kick:westcol",
-   2,
-   "06:45",
-   "wwww"
-  ],
-  [
    "illojuan",
    1,
    "06:51",
    "RUSHEADA 🗣️ CUIDAO QUE TE LO PASAS 🗣️ NO"
+  ],
+  [
+   "rubius",
+   1,
+   "06:53",
+   "BUG PART2"
   ]
  ]
 }
