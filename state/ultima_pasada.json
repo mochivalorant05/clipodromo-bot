@@ -1,9 +1,21 @@
 {
- "hora": "2026-12-01T19:45+00:00",
- "clips_ultima_hora": 144,
- "virales_nuevos": 0,
+ "hora": "2026-12-01T19:50+00:00",
+ "clips_ultima_hora": 128,
+ "virales_nuevos": 1,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:coscu",
+   114,
+   "19:44",
+   "apoyo"
+  ],
+  [
+   "kick:coscu",
+   107,
+   "19:43",
+   "LITERALPHITE????? "
+  ],
   [
    "djmariio",
    50,
@@ -11,28 +23,16 @@
    "SE ASUSTO ALV!!!"
   ],
   [
-   "peereira7",
-   30,
-   "19:14",
-   "CALVO?"
-  ],
-  [
    "kick:coscu",
-   23,
+   30,
    "19:43",
    "JOROBADOD DE NOTREDAM"
   ],
   [
-   "rubius",
-   21,
-   "19:16",
-   "AAAAAAAAAAAA"
-  ],
-  [
    "kick:coscu",
-   19,
+   18,
    "19:43",
-   "LITERALPHITE????? "
+   "piedrazo"
   ]
  ]
 }
