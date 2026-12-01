@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-01T16:38+00:00",
- "clips_ultima_hora": 67,
+ "hora": "2026-12-01T16:43+00:00",
+ "clips_ultima_hora": 72,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   51,
+   54,
    "16:25",
    "predicted"
+  ],
+  [
+   "peereira7",
+   33,
+   "16:32",
+   "adelantamiento perfecto"
   ],
   [
    "kick:coscu",
@@ -23,16 +29,10 @@
    "chavalingus"
   ],
   [
-   "auronplay",
-   7,
-   "16:03",
-   "!Ohhh acabé!"
-  ],
-  [
-   "auronplay",
-   6,
-   "16:07",
-   "ey chiquis"
+   "kick:coscu",
+   5,
+   "16:28",
+   "TURBOPREDICT"
   ]
  ]
 }
