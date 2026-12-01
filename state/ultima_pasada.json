@@ -1,21 +1,9 @@
 {
- "hora": "2026-12-01T12:46+00:00",
- "clips_ultima_hora": 26,
+ "hora": "2026-12-01T12:51+00:00",
+ "clips_ultima_hora": 24,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   91,
-   "12:12",
-   "w"
-  ],
-  [
-   "peereira7",
-   3,
-   "12:15",
-   "alvaro"
-  ],
   [
    "zeling",
    3,
@@ -25,7 +13,7 @@
   [
    "peereira7",
    2,
-   "12:17",
+   "12:33",
    "🏎️EL MEJOR STREAMER🏎️GANGATHON I🏎️DIA 28"
   ],
   [
@@ -33,6 +21,18 @@
    2,
    "12:25",
    "🏎️EL MEJOR STREAMER🏎️GANGATHON I🏎️DIA 28"
+  ],
+  [
+   "auronplay",
+   1,
+   "12:23",
+   "gta 6"
+  ],
+  [
+   "illojuan",
+   1,
+   "12:43",
+   "refran"
   ]
  ]
 }
