@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T08:01+00:00",
- "clips_ultima_hora": 20,
+ "hora": "2026-12-01T08:06+00:00",
+ "clips_ultima_hora": 21,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,6 +17,12 @@
    "Grefg a las 8:30am:"
   ],
   [
+   "auronplay",
+   2,
+   "07:49",
+   "auron"
+  ],
+  [
    "kick:westcol",
    2,
    "07:56",
@@ -27,12 +33,6 @@
    2,
    "07:50",
    "🐐🐐"
-  ],
-  [
-   "auronplay",
-   1,
-   "07:49",
-   "auron"
   ]
  ]
 }
