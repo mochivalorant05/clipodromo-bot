@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-01T22:32+00:00",
- "clips_ultima_hora": 124,
+ "hora": "2026-12-01T22:37+00:00",
+ "clips_ultima_hora": 144,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   80,
+   82,
    "22:06",
    "vaperLOL vuelve"
+  ],
+  [
+   "rubius",
+   23,
+   "22:26",
+   "timing explosivo"
   ],
   [
    "peereira7",
@@ -27,12 +33,6 @@
    10,
    "22:02",
    "vaper calvo"
-  ],
-  [
-   "kick:coscu",
-   5,
-   "22:15",
-   "LATAM"
   ]
  ]
 }
