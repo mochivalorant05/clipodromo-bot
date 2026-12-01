@@ -1,7 +1,7 @@
 {
- "hora": "2026-12-01T23:12+00:00",
- "clips_ultima_hora": 131,
- "virales_nuevos": 1,
+ "hora": "2026-12-01T23:17+00:00",
+ "clips_ultima_hora": 140,
+ "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
@@ -12,9 +12,15 @@
   ],
   [
    "kick:zeko",
-   136,
+   137,
    "22:54",
    "lo corto el arbol"
+  ],
+  [
+   "paache_",
+   10,
+   "23:04",
+   "Aporrean al moro"
   ],
   [
    "peereira7",
@@ -24,15 +30,9 @@
   ],
   [
    "elxokas",
-   3,
-   "22:40",
-   "Oscar Puente no sabe ni escribir"
-  ],
-  [
-   "auronplay",
-   2,
-   "22:52",
-   "jajajaja"
+   4,
+   "23:05",
+   "zasca"
   ]
  ]
 }
