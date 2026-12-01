@@ -4,7 +4,8 @@
   "31919607:novod:107": "2026-11-29T20:33:27.714735+00:00",
   "31919607:novod:202": "2026-11-29T22:55:24.623949+00:00",
   "182714869:novod:669": "2026-12-01T03:44:25.694275+00:00",
-  "kick:davooxeneize:novod:0": "2026-12-01T05:59:25.731280+00:00"
+  "kick:davooxeneize:novod:0": "2026-12-01T05:59:25.731280+00:00",
+  "182714869:novod:1109": "2026-12-01T14:46:38.957996+00:00"
  },
  "ids": {
   "agustin51": {
@@ -189,7 +190,21 @@
   }
  },
  "aprobados": 0,
- "cola": [],
+ "cola": [
+  {
+   "id": "FastBadCarabeefFunRun-vcG-Te3hwzHQ5A8u",
+   "titulo": "PACHE DRIFTEA",
+   "streamer": "Peereira7",
+   "login": "peereira7",
+   "juego": "IRL",
+   "vistas": 226,
+   "edad_min": 17,
+   "cluster": 3,
+   "url_clip": "https://www.twitch.tv/peereira7/clip/FastBadCarabeefFunRun-vcG-Te3hwzHQ5A8u",
+   "creado": "2026-12-01T14:46:38.957996+00:00",
+   "plataforma": "twitch"
+  }
+ ],
  "esperando": {},
  "por_red": {
   "instagram": [
@@ -215,6 +230,11 @@
    "t": "2026-12-01T05:59:25.731280+00:00",
    "login": "davooxeneize",
    "vistas": 631
+  },
+  {
+   "t": "2026-12-01T14:46:38.957996+00:00",
+   "login": "peereira7",
+   "vistas": 226
   }
  ]
 }

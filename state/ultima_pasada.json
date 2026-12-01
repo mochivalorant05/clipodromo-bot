@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T14:41+00:00",
- "clips_ultima_hora": 36,
- "virales_nuevos": 0,
+ "hora": "2026-12-01T14:46+00:00",
+ "clips_ultima_hora": 41,
+ "virales_nuevos": 1,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   88,
+   224,
    "14:30",
    "PACHE DRIFTEA"
   ],
   [
    "peereira7",
-   68,
+   89,
    "14:22",
    "Patinada histórica de Tato"
   ],
   [
+   "peereira7",
+   47,
+   "14:32",
+   "W PLANO DE TATO"
+  ],
+  [
+   "peereira7",
+   24,
+   "14:34",
+   "W PEPE"
+  ],
+  [
    "martinciriook",
-   6,
+   8,
    "14:25",
    "LA FONETIKAAAAAAAAAAAA"
-  ],
-  [
-   "auronplay",
-   1,
-   "14:40",
-   "horóscopo"
-  ],
-  [
-   "martinciriook",
-   1,
-   "14:30",
-   "2"
   ]
  ]
 }
