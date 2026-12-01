@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T20:05+00:00",
- "clips_ultima_hora": 132,
+ "hora": "2026-12-01T20:10+00:00",
+ "clips_ultima_hora": 110,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   114,
+   116,
    "19:43",
    "LITERALPHITE????? "
   ],
   [
    "kick:coscu",
-   114,
+   115,
    "19:44",
    "apoyo"
+  ],
+  [
+   "rubius",
+   113,
+   "19:58",
+   "NIKO BELLIC GTA 6 :O"
+  ],
+  [
+   "rubius",
+   83,
+   "19:55",
+   "Nico is back señores"
   ],
   [
    "kick:coscu",
    30,
    "19:43",
    "JOROBADOD DE NOTREDAM"
-  ],
-  [
-   "kick:coscu",
-   18,
-   "19:43",
-   "piedrazo"
-  ],
-  [
-   "ibai",
-   14,
-   "19:31",
-   "carzyy"
   ]
  ]
 }
