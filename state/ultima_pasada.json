@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-01T20:20+00:00",
- "clips_ultima_hora": 107,
+ "hora": "2026-12-01T20:25+00:00",
+ "clips_ultima_hora": 116,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   151,
+   157,
    "19:58",
    "NIKO BELLIC GTA 6 :O"
   ],
@@ -17,6 +17,12 @@
    "Nico is back señores"
   ],
   [
+   "paache_",
+   17,
+   "19:54",
+   "PINCH"
+  ],
+  [
    "rubius",
    12,
    "19:56",
@@ -24,15 +30,9 @@
   ],
   [
    "ibai",
-   8,
+   10,
    "19:50",
    "Coñetes"
-  ],
-  [
-   "rubius",
-   7,
-   "20:02",
-   "Rubius al 95% del modo historia :("
   ]
  ]
 }
