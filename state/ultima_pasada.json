@@ -1,27 +1,9 @@
 {
- "hora": "2026-12-01T06:21+00:00",
- "clips_ultima_hora": 31,
+ "hora": "2026-12-01T06:26+00:00",
+ "clips_ultima_hora": 32,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:davooxeneize",
-   567,
-   "05:55",
-   "ALEXISSSSSSSSS"
-  ],
-  [
-   "kick:davooxeneize",
-   45,
-   "05:56",
-   "ALEXISSS"
-  ],
-  [
-   "kick:davooxeneize",
-   34,
-   "05:56",
-   "ALEXIS SANCHEZ"
-  ],
   [
    "thegrefg",
    27,
@@ -30,9 +12,27 @@
   ],
   [
    "thegrefg",
-   23,
+   24,
    "06:10",
    "tilteo masivo"
+  ],
+  [
+   "kick:davooxeneize",
+   6,
+   "06:04",
+   "jaslksdjs"
+  ],
+  [
+   "kick:davooxeneize",
+   5,
+   "06:12",
+   "vane"
+  ],
+  [
+   "kick:davooxeneize",
+   4,
+   "05:57",
+   "mira davo el clip"
   ]
  ]
 }
