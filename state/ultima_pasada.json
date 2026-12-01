@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-01T06:11+00:00",
- "clips_ultima_hora": 38,
+ "hora": "2026-12-01T06:16+00:00",
+ "clips_ultima_hora": 36,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:davooxeneize",
-   563,
+   565,
    "05:55",
    "ALEXISSSSSSSSS"
   ],
@@ -25,14 +25,14 @@
   [
    "kick:davooxeneize",
    5,
-   "06:04",
-   "jaslksdjs"
+   "06:12",
+   "vane"
   ],
   [
    "kick:davooxeneize",
-   3,
-   "05:57",
-   "mira davo el clip"
+   5,
+   "06:04",
+   "jaslksdjs"
   ]
  ]
 }
