@@ -1,26 +1,26 @@
 {
- "hora": "2026-12-01T01:37+00:00",
- "clips_ultima_hora": 100,
+ "hora": "2026-12-01T01:42+00:00",
+ "clips_ultima_hora": 85,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   6,
-   "01:00",
-   "pov se la casca"
-  ],
-  [
-   "kick:coscu",
-   6,
-   "01:07",
-   "L.OL"
+   "kick:goncho",
+   24,
+   "01:40",
+   "mayordomo"
   ],
   [
    "putupau",
-   5,
+   6,
    "01:23",
    "Petit Planet? Toma esto"
+  ],
+  [
+   "kick:coker",
+   5,
+   "01:41",
+   "chef privado"
   ],
   [
    "kick:davooxeneize",
@@ -29,10 +29,10 @@
    "kkk"
   ],
   [
-   "rivers_gg",
-   3,
-   "01:00",
-   "JAJAJA se le reia"
+   "kick:coker",
+   4,
+   "01:39",
+   "JAJAJAJAJAJA"
   ]
  ]
 }
