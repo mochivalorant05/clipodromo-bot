@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-01T02:32+00:00",
- "clips_ultima_hora": 84,
+ "hora": "2026-12-01T02:37+00:00",
+ "clips_ultima_hora": 94,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "peereira7",
+   46,
+   "02:25",
+   "NO ME APUNTES"
+  ],
   [
    "kick:coscu",
    5,
@@ -12,27 +18,21 @@
   ],
   [
    "kick:davooxeneize",
+   3,
+   "02:31",
+   "MATI"
+  ],
+  [
+   "paache_",
    2,
-   "02:24",
-   "para cobra botón "
+   "02:25",
+   "PEREIRA"
   ],
   [
    "kick:davooxeneize",
    2,
-   "02:19",
-   "Ese no era nine"
-  ],
-  [
-   "illojuan",
-   1,
-   "02:16",
-   "A"
-  ],
-  [
-   "illojuan",
-   1,
-   "02:26",
-   "referencia a baity"
+   "02:24",
+   "para cobra botón "
   ]
  ]
 }
