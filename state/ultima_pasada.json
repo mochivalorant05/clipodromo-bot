@@ -1,18 +1,12 @@
 {
- "hora": "2026-12-01T15:38+00:00",
- "clips_ultima_hora": 70,
+ "hora": "2026-12-01T15:43+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   51,
-   "15:09",
-   "39.200 hace X2 2h"
-  ],
-  [
    "kick:coscu",
-   24,
+   31,
    "15:30",
    "Le roban la Q y tira un onichan"
   ],
@@ -23,16 +17,22 @@
    "MIRALO"
   ],
   [
-   "zeling",
-   6,
-   "15:06",
-   "la aprendiz"
-  ],
-  [
    "auronplay",
    3,
    "15:19",
    "nd"
+  ],
+  [
+   "zeling",
+   3,
+   "15:16",
+   "miralo"
+  ],
+  [
+   "zeling",
+   3,
+   "15:13",
+   "su talento"
   ]
  ]
 }
