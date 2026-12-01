@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-01T14:46+00:00",
- "clips_ultima_hora": 41,
- "virales_nuevos": 1,
+ "hora": "2026-12-01T14:51+00:00",
+ "clips_ultima_hora": 43,
+ "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   224,
+   350,
    "14:30",
    "PACHE DRIFTEA"
+  ],
+  [
+   "peereira7",
+   102,
+   "14:32",
+   "W PLANO DE TATO"
   ],
   [
    "peereira7",
@@ -18,21 +24,15 @@
   ],
   [
    "peereira7",
-   47,
-   "14:32",
-   "W PLANO DE TATO"
+   64,
+   "14:38",
+   "kidi circuito"
   ],
   [
    "peereira7",
-   24,
+   25,
    "14:34",
    "W PEPE"
-  ],
-  [
-   "martinciriook",
-   8,
-   "14:25",
-   "LA FONETIKAAAAAAAAAAAA"
   ]
  ]
 }
