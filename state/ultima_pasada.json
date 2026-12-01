@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T03:19+00:00",
- "clips_ultima_hora": 85,
+ "hora": "2026-12-01T03:24+00:00",
+ "clips_ultima_hora": 87,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,22 +17,22 @@
    "choques"
   ],
   [
+   "kick:brunenger",
+   3,
+   "03:06",
+   "."
+  ],
+  [
    "juansguarnizo",
    2,
    "02:51",
    "khe"
   ],
   [
-   "juansguarnizo",
+   "thegrefg",
    2,
-   "02:49",
-   "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "02:44",
-   "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
+   "03:05",
+   "ES DE CARNE"
   ]
  ]
 }
