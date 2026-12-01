@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T21:00+00:00",
- "clips_ultima_hora": 105,
+ "hora": "2026-12-01T21:05+00:00",
+ "clips_ultima_hora": 117,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,8 +11,14 @@
    "banger de peich"
   ],
   [
+   "rubius",
+   53,
+   "20:49",
+   "Lol"
+  ],
+  [
    "paache_",
-   40,
+   41,
    "20:30",
    "DE ESPALDAS"
   ],
@@ -27,12 +33,6 @@
    19,
    "20:38",
    "Castor ??"
-  ],
-  [
-   "nissaxter",
-   17,
-   "20:31",
-   "OKI SCREAM"
   ]
  ]
 }
