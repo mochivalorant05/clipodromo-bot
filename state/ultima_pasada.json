@@ -1,20 +1,14 @@
 {
- "hora": "2026-12-01T02:17+00:00",
- "clips_ultima_hora": 100,
+ "hora": "2026-12-01T02:22+00:00",
+ "clips_ultima_hora": 79,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   85,
+   129,
    "01:55",
    "La suerte de un gordo"
-  ],
-  [
-   "rivers_gg",
-   7,
-   "01:45",
-   "chismosa gg"
   ],
   [
    "peereira7",
@@ -29,10 +23,16 @@
    "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
   ],
   [
-   "juansguarnizo",
-   2,
-   "01:44",
-   "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
+   "illojuan",
+   1,
+   "01:51",
+   "fondos"
+  ],
+  [
+   "illojuan",
+   1,
+   "02:16",
+   "A"
   ]
  ]
 }
