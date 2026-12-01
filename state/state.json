@@ -2,7 +2,8 @@
  "publicados": {
   "617021724:novod:220": "2026-11-28T20:40:26.151157+00:00",
   "31919607:novod:107": "2026-11-29T20:33:27.714735+00:00",
-  "31919607:novod:202": "2026-11-29T22:55:24.623949+00:00"
+  "31919607:novod:202": "2026-11-29T22:55:24.623949+00:00",
+  "182714869:novod:669": "2026-12-01T03:44:25.694275+00:00"
  },
  "ids": {
   "agustin51": {
@@ -187,7 +188,21 @@
   }
  },
  "aprobados": 0,
- "cola": [],
+ "cola": [
+  {
+   "id": "BovineSpicyPorpoiseUWot-8YyBGiA_jz6BVGff",
+   "titulo": "ceniza en 4k",
+   "streamer": "Peereira7",
+   "login": "peereira7",
+   "juego": "Just Chatting",
+   "vistas": 328,
+   "edad_min": 16,
+   "cluster": 3,
+   "url_clip": "https://www.twitch.tv/peereira7/clip/BovineSpicyPorpoiseUWot-8YyBGiA_jz6BVGff",
+   "creado": "2026-12-01T03:44:25.694275+00:00",
+   "plataforma": "twitch"
+  }
+ ],
  "esperando": {},
  "por_red": {
   "instagram": [
@@ -205,14 +220,9 @@
  },
  "subidos": [
   {
-   "t": "2026-11-29T20:33:27.714735+00:00",
-   "login": "elxokas",
-   "vistas": 208
-  },
-  {
-   "t": "2026-11-29T22:55:24.623949+00:00",
-   "login": "elxokas",
-   "vistas": 409
+   "t": "2026-12-01T03:44:25.694275+00:00",
+   "login": "peereira7",
+   "vistas": 328
   }
  ]
 }
