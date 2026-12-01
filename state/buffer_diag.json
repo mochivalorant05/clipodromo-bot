@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-01T03:04:59.271527+00:00",
+ "hora": "2026-12-01T09:09:06.550994+00:00",
  "cuenta": {
   "data": {
    "account": {
@@ -16,6 +16,28 @@
   "data": {
    "posts": {
     "edges": [
+     {
+      "node": {
+       "id": "6b0e627548bc0a8b6ee51484",
+       "status": "sent",
+       "createdAt": "2026-12-01T06:00:21.738Z",
+       "sentAt": "2026-12-01T06:01:10.335Z",
+       "dueAt": "2026-12-01T06:00:22.022Z",
+       "externalLink": "https://tiktok.com/@elclipodromo/video/7714211491825732903",
+       "error": null
+      }
+     },
+     {
+      "node": {
+       "id": "6b0e42d510c83b182a8a5098",
+       "status": "sent",
+       "createdAt": "2026-12-01T03:45:25.191Z",
+       "sentAt": "2026-12-01T03:47:08.612Z",
+       "dueAt": "2026-12-01T03:45:25.245Z",
+       "externalLink": "https://tiktok.com/@elclipodromo/video/7714176536919739681",
+       "error": null
+      }
+     },
      {
       "node": {
        "id": "6b0cad9e29c771e720e564a5",
@@ -160,28 +182,6 @@
        "externalLink": "https://www.tiktok.com/@elclipodromo/video/7711107453961768224?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
-     },
-     {
-      "node": {
-       "id": "6b033da0cc364169c17a91b0",
-       "status": "sent",
-       "createdAt": "2026-11-22T19:08:16.207Z",
-       "sentAt": "2026-11-22T19:10:00.363Z",
-       "dueAt": "2026-11-22T19:08:16.271Z",
-       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7711074804396215584?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-       "error": null
-      }
-     },
-     {
-      "node": {
-       "id": "6b023f65024796909213ba4b",
-       "status": "sent",
-       "createdAt": "2026-11-22T01:03:33.705Z",
-       "sentAt": "2026-11-22T01:05:16.791Z",
-       "dueAt": "2026-11-22T01:03:33.777Z",
-       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7710795241158102305?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-       "error": null
-      }
      }
     ]
    }
@@ -202,6 +202,28 @@
   "data": {
    "posts": {
     "edges": [
+     {
+      "node": {
+       "id": "6b0e628148bc0a8b6ee52498",
+       "status": "sent",
+       "createdAt": "2026-12-01T06:00:33.389Z",
+       "sentAt": "2026-12-01T06:01:57.695Z",
+       "dueAt": "2026-12-01T06:00:33.724Z",
+       "externalLink": "https://www.instagram.com/reel/DgZSYTPzztS/",
+       "error": null
+      }
+     },
+     {
+      "node": {
+       "id": "6b0e42df48bc0a8b6ed88dda",
+       "status": "sent",
+       "createdAt": "2026-12-01T03:45:35.663Z",
+       "sentAt": "2026-12-01T03:46:33.801Z",
+       "dueAt": "2026-12-01T03:45:35.709Z",
+       "externalLink": "https://www.instagram.com/reel/DgZC5dOy6HG/",
+       "error": null
+      }
+     },
      {
       "node": {
        "id": "6b0cada929c771e720e566f0",
@@ -370,32 +392,6 @@
         "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
        }
       }
-     },
-     {
-      "node": {
-       "id": "6b033daabf5d5a73b6b4f9df",
-       "status": "error",
-       "createdAt": "2026-11-22T19:08:26.697Z",
-       "sentAt": null,
-       "dueAt": "2026-11-22T19:08:26.757Z",
-       "externalLink": null,
-       "error": {
-        "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
-       }
-      }
-     },
-     {
-      "node": {
-       "id": "6b023f70cc364169c11938e4",
-       "status": "error",
-       "createdAt": "2026-11-22T01:03:44.370Z",
-       "sentAt": null,
-       "dueAt": "2026-11-22T01:03:44.434Z",
-       "externalLink": null,
-       "error": {
-        "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
-       }
-      }
      }
     ]
    }
@@ -416,6 +412,28 @@
   "data": {
    "posts": {
     "edges": [
+     {
+      "node": {
+       "id": "6b0e628ccf30ce2bf045aaa1",
+       "status": "sent",
+       "createdAt": "2026-12-01T06:00:44.713Z",
+       "sentAt": "2026-12-01T06:00:45.954Z",
+       "dueAt": "2026-12-01T06:00:44.760Z",
+       "externalLink": "https://www.youtube.com/shorts/WL-1DgbMdcw",
+       "error": null
+      }
+     },
+     {
+      "node": {
+       "id": "6b0e42eacf30ce2bf038f6e0",
+       "status": "sent",
+       "createdAt": "2026-12-01T03:45:46.072Z",
+       "sentAt": "2026-12-01T03:45:47.398Z",
+       "dueAt": "2026-12-01T03:45:46.130Z",
+       "externalLink": "https://www.youtube.com/shorts/OuewtBmFWR0",
+       "error": null
+      }
+     },
      {
       "node": {
        "id": "6b0cadaaf3fb62025674e3c1",
@@ -558,30 +576,6 @@
        "sentAt": "2026-11-22T01:03:49.666Z",
        "dueAt": "2026-11-22T01:03:48.049Z",
        "externalLink": "https://www.youtube.com/shorts/t_hfmvJnD4E",
-       "error": null
-      }
-     },
-     {
-      "node": {
-       "id": "6b01159b9ffbc8503cf6feca",
-       "status": "error",
-       "createdAt": "2026-11-21T03:52:59.540Z",
-       "sentAt": null,
-       "dueAt": "2026-11-21T03:52:59.588Z",
-       "externalLink": null,
-       "error": {
-        "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-       }
-      }
-     },
-     {
-      "node": {
-       "id": "6b00b5de5102766245d1fc79",
-       "status": "sent",
-       "createdAt": "2026-11-20T21:04:30.708Z",
-       "sentAt": "2026-11-20T21:04:32.669Z",
-       "dueAt": "2026-11-20T21:04:30.774Z",
-       "externalLink": "https://www.youtube.com/shorts/w6IIuESzQ4g",
        "error": null
       }
      }
