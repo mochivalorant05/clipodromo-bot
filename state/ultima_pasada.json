@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T00:22+00:00",
- "clips_ultima_hora": 57,
+ "hora": "2026-12-01T00:27+00:00",
+ "clips_ultima_hora": 66,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    5,
    "00:18",
    "MACABEBOT"
+  ],
+  [
+   "kick:brunenger",
+   3,
+   "00:26",
+   "ddd"
   ],
   [
    "juansguarnizo",
@@ -27,12 +33,6 @@
    2,
    "23:59",
    "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
-  ],
-  [
-   "peereira7",
-   2,
-   "00:04",
-   "?????"
   ]
  ]
 }
