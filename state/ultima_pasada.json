@@ -1,18 +1,18 @@
 {
- "hora": "2026-12-01T04:49+00:00",
+ "hora": "2026-12-01T04:54+00:00",
  "clips_ultima_hora": 70,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:zeko",
-   110,
+   113,
    "04:37",
    "AJJJJAJAJ 4 LAMBO EN ORTO"
   ],
   [
    "thegrefg",
-   27,
+   30,
    "04:33",
    "LA MAYOR FORZADA DE GREFG"
   ],
@@ -24,15 +24,15 @@
   ],
   [
    "kick:zeko",
-   11,
+   12,
    "04:37",
    "JKASDKJDSA 6 LAMBOS"
   ],
   [
-   "thegrefg",
+   "kick:zeko",
    7,
-   "04:10",
-   "COMO PATEA LA VIEJA JAJAJA"
+   "04:36",
+   "jajajaja"
   ]
  ]
 }
