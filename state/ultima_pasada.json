@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T06:26+00:00",
- "clips_ultima_hora": 32,
+ "hora": "2026-12-01T06:31+00:00",
+ "clips_ultima_hora": 30,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -29,10 +29,10 @@
    "vane"
   ],
   [
-   "kick:davooxeneize",
-   4,
-   "05:57",
-   "mira davo el clip"
+   "juansguarnizo",
+   2,
+   "06:08",
+   "mono"
   ]
  ]
 }
