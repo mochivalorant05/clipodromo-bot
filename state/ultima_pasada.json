@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-01T16:53+00:00",
- "clips_ultima_hora": 77,
+ "hora": "2026-12-01T16:58+00:00",
+ "clips_ultima_hora": 73,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coscu",
-   56,
-   "16:25",
-   "predicted"
-  ],
   [
    "peereira7",
    33,
@@ -17,22 +11,28 @@
    "adelantamiento perfecto"
   ],
   [
-   "kick:coscu",
-   26,
-   "16:25",
-   "CHOGAT PREDICTED"
-  ],
-  [
-   "kick:coscu",
-   14,
-   "16:27",
-   "chavalingus"
-  ],
-  [
    "peereira7",
    5,
    "16:41",
    "casi ostiazo"
+  ],
+  [
+   "kick:coscu",
+   5,
+   "16:28",
+   "TURBOPREDICT"
+  ],
+  [
+   "kick:coscu",
+   4,
+   "16:49",
+   "Xd"
+  ],
+  [
+   "auronplay",
+   3,
+   "16:43",
+   "de 2 sentones de deslecho"
   ]
  ]
 }
