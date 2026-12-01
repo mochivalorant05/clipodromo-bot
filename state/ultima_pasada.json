@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-01T02:42+00:00",
- "clips_ultima_hora": 84,
+ "hora": "2026-12-01T02:47+00:00",
+ "clips_ultima_hora": 94,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   153,
+   157,
    "02:24",
    "SE LE CAEN LOS SHORTS XD"
   ],
@@ -23,16 +23,16 @@
    "zeko le da tfue"
   ],
   [
+   "kick:brunenger",
+   5,
+   "02:33",
+   "."
+  ],
+  [
    "kick:coscu",
    5,
    "02:27",
    "no se entendio"
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "02:31",
-   "MATI"
   ]
  ]
 }
