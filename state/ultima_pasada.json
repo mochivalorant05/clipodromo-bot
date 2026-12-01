@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-01T09:13+00:00",
- "clips_ultima_hora": 7,
+ "hora": "2026-12-01T09:18+00:00",
+ "clips_ultima_hora": 9,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "auronplay",
+   1,
+   "09:13",
+   "que es esto"
+  ],
   [
    "illojuan",
    1,
@@ -26,12 +32,6 @@
    "peereira7",
    1,
    "08:45",
-   "⚠️ MEJOR STREAMER⚠️GANGATHON I⚠️DIA 27⚠️"
-  ],
-  [
-   "peereira7",
-   1,
-   "09:03",
    "⚠️ MEJOR STREAMER⚠️GANGATHON I⚠️DIA 27⚠️"
   ]
  ]
