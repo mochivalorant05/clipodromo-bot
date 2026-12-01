@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T21:25+00:00",
- "clips_ultima_hora": 133,
+ "hora": "2026-12-01T21:37+00:00",
+ "clips_ultima_hora": 144,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "elxokas",
+   51,
+   "21:25",
+   "El mejor"
+  ],
+  [
    "rubius",
-   115,
-   "20:53",
-   "XD"
+   26,
+   "21:21",
+   "EL QUÉ"
+  ],
+  [
+   "kick:coscu",
+   24,
+   "21:17",
+   "jade mvp"
+  ],
+  [
+   "rubius",
+   10,
+   "21:17",
+   "AAHHHHHHH"
   ],
   [
    "rubius",
    9,
    "21:05",
    "farmiando aura"
-  ],
-  [
-   "peereira7",
-   8,
-   "20:53",
-   "????"
-  ],
-  [
-   "rubius",
-   7,
-   "21:03",
-   "soldado caido"
-  ],
-  [
-   "peereira7",
-   6,
-   "21:13",
-   "golfito"
   ]
  ]
 }
