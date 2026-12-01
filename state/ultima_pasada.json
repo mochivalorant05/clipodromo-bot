@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-01T06:36+00:00",
- "clips_ultima_hora": 37,
+ "hora": "2026-12-01T06:41+00:00",
+ "clips_ultima_hora": 33,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "thegrefg",
-   27,
-   "06:09",
-   "BUEN SALTO"
-  ],
   [
    "thegrefg",
    24,
@@ -25,14 +19,20 @@
   [
    "juansguarnizo",
    2,
-   "06:08",
-   "mono"
+   "06:22",
+   "Y eres orgulloso?"
   ],
   [
    "thegrefg",
    2,
    "06:19",
    "TENGO 4 DÍAS PARA COMPLETAR GTA 6 🔥 HOY "
+  ],
+  [
+   "kick:westcol",
+   2,
+   "06:35",
+   "🐐"
   ]
  ]
 }
