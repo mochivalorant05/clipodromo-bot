@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-01T17:08+00:00",
- "clips_ultima_hora": 85,
+ "hora": "2026-12-01T17:13+00:00",
+ "clips_ultima_hora": 77,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   33,
-   "16:32",
-   "adelantamiento perfecto"
-  ],
   [
    "vegetta777",
    11,
@@ -33,6 +27,12 @@
    4,
    "16:49",
    "Xd"
+  ],
+  [
+   "auronplay",
+   3,
+   "16:43",
+   "de 2 sentones de deslecho"
   ]
  ]
 }
