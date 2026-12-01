@@ -1,26 +1,20 @@
 {
- "hora": "2026-12-01T00:57+00:00",
- "clips_ultima_hora": 67,
+ "hora": "2026-12-01T01:02+00:00",
+ "clips_ultima_hora": 61,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   57,
+   84,
    "00:46",
    "POYOCO"
   ],
   [
    "peereira7",
-   28,
+   33,
    "00:38",
    "coche pepe pocoyo"
-  ],
-  [
-   "kick:brunenger",
-   6,
-   "00:30",
-   "sda"
   ],
   [
    "elxokas",
@@ -33,6 +27,12 @@
    2,
    "00:42",
    "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
+  ],
+  [
+   "thegrefg",
+   2,
+   "00:38",
+   "prueba"
   ]
  ]
 }
