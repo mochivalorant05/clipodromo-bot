@@ -1,26 +1,14 @@
 {
- "hora": "2026-11-30T23:56+00:00",
- "clips_ultima_hora": 74,
+ "hora": "2026-12-01T00:02+00:00",
+ "clips_ultima_hora": 68,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "paache_",
-   83,
-   "23:25",
-   "gritos vecina"
-  ],
-  [
    "kick:coker",
-   22,
+   27,
    "23:47",
    "\"no es kod este \""
-  ],
-  [
-   "peereira7",
-   4,
-   "23:27",
-   "vecina"
   ],
   [
    "rubius",
@@ -31,8 +19,20 @@
   [
    "peereira7",
    3,
-   "23:25",
-   "Vecina"
+   "23:30",
+   "rr"
+  ],
+  [
+   "peereira7",
+   3,
+   "23:30",
+   "rr"
+  ],
+  [
+   "kick:spreen",
+   3,
+   "23:37",
+   "Jhazard12 - GTA"
   ]
  ]
 }
