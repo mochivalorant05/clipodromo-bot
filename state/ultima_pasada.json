@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-01T02:12+00:00",
- "clips_ultima_hora": 94,
+ "hora": "2026-12-01T02:17+00:00",
+ "clips_ultima_hora": 100,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coscu",
-   104,
-   "01:47",
-   "guillermo master"
-  ],
   [
    "peereira7",
    85,
@@ -18,7 +12,7 @@
   ],
   [
    "rivers_gg",
-   6,
+   7,
    "01:45",
    "chismosa gg"
   ],
@@ -29,10 +23,16 @@
    "ovni"
   ],
   [
-   "kick:davooxeneize",
-   3,
-   "02:07",
-   "clip"
+   "juansguarnizo",
+   2,
+   "01:51",
+   "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
+  ],
+  [
+   "juansguarnizo",
+   2,
+   "01:44",
+   "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
   ]
  ]
 }
