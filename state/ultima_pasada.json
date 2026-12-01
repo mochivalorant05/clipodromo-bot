@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T00:27+00:00",
- "clips_ultima_hora": 66,
+ "hora": "2026-12-01T00:32+00:00",
+ "clips_ultima_hora": 54,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,26 +12,26 @@
   ],
   [
    "kick:brunenger",
-   3,
+   5,
    "00:26",
    "ddd"
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "00:30",
+   "sda"
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "00:19",
+   "18 dias para pdm"
   ],
   [
    "juansguarnizo",
    2,
    "00:07",
-   "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "23:51",
-   "PRUEBA"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "23:59",
    "GTA VI: TERMINAMOS EL CAPÍTULO 3??? 🤨"
   ]
  ]
