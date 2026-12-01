@@ -1,20 +1,20 @@
 {
- "hora": "2026-12-01T13:26+00:00",
- "clips_ultima_hora": 36,
+ "hora": "2026-12-01T13:31+00:00",
+ "clips_ultima_hora": 37,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coscu",
-   6,
-   "12:57",
-   "Secanuca"
-  ],
   [
    "peereira7",
    5,
    "13:14",
    "to chinao el paletas"
+  ],
+  [
+   "peereira7",
+   4,
+   "13:17",
+   "isla del cruising"
   ],
   [
    "martinciriook",
@@ -25,14 +25,14 @@
   [
    "martinciriook",
    1,
-   "12:58",
-   "1"
+   "13:13",
+   "3"
   ],
   [
    "martinciriook",
    1,
-   "13:13",
-   "3"
+   "13:12",
+   "2"
   ]
  ]
 }
