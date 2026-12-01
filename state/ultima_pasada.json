@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-01T22:17+00:00",
- "clips_ultima_hora": 149,
+ "hora": "2026-12-01T22:22+00:00",
+ "clips_ultima_hora": 131,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   319,
+   321,
    "21:50",
    "WILSOOOOOOOON"
+  ],
+  [
+   "peereira7",
+   76,
+   "22:06",
+   "vaperLOL vuelve"
   ],
   [
    "peereira7",
@@ -18,21 +24,15 @@
   ],
   [
    "elxokas",
-   49,
+   51,
    "21:52",
    "basado y a leer"
   ],
   [
    "peereira7",
-   49,
-   "22:06",
-   "vaperLOL vuelve"
-  ],
-  [
-   "peereira7",
-   37,
-   "21:48",
-   "W FAKE"
+   19,
+   "21:54",
+   "Abrete"
   ]
  ]
 }
