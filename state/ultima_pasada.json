@@ -1,18 +1,24 @@
 {
- "hora": "2026-12-01T15:53+00:00",
- "clips_ultima_hora": 69,
+ "hora": "2026-12-01T15:58+00:00",
+ "clips_ultima_hora": 70,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   32,
+   33,
    "15:30",
    "Le roban la Q y tira un onichan"
   ],
   [
+   "peereira7",
+   15,
+   "15:45",
+   "."
+  ],
+  [
    "kick:westcol",
-   5,
+   11,
    "15:50",
    "Westcol y su intro a otro nivel."
   ],
@@ -27,12 +33,6 @@
    3,
    "15:36",
    "AURICULARES DE VIRGO"
-  ],
-  [
-   "auronplay",
-   3,
-   "15:37",
-   "cuando yo deje la japa?"
   ]
  ]
 }
