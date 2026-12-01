@@ -1,20 +1,14 @@
 {
- "hora": "2026-12-01T03:59+00:00",
- "clips_ultima_hora": 89,
+ "hora": "2026-12-01T04:04+00:00",
+ "clips_ultima_hora": 69,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   373,
-   "03:28",
-   "ceniza en 4k"
-  ],
-  [
-   "thegrefg",
-   25,
-   "03:27",
-   "Forzado"
+   "kick:goncho",
+   28,
+   "03:36",
+   "eh?"
   ],
   [
    "thegrefg",
@@ -24,15 +18,21 @@
   ],
   [
    "kick:brunenger",
-   7,
-   "03:32",
+   4,
+   "03:43",
    "."
   ],
   [
-   "mixwell",
-   4,
-   "03:22",
-   "."
+   "kick:westcol",
+   3,
+   "03:38",
+   "infiel"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "03:57",
+   "westcol habla lo de manolo"
   ]
  ]
 }
