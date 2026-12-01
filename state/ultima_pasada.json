@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T22:57+00:00",
- "clips_ultima_hora": 136,
+ "hora": "2026-12-01T23:02+00:00",
+ "clips_ultima_hora": 126,
  "virales_nuevos": 1,
  "errores": [],
  "mas_vistos": [
   [
    "kick:zeko",
-   223,
+   227,
    "22:54",
    "ME CORTARON "
   ],
   [
    "kick:zeko",
-   112,
+   131,
    "22:54",
    "lo corto el arbol"
   ],
   [
    "elxokas",
-   58,
+   62,
    "22:30",
    "Oscar Puente se suscribe al canal del Xo"
   ],
   [
-   "rubius",
-   27,
-   "22:26",
-   "timing explosivo"
+   "auronplay",
+   2,
+   "22:41",
+   "auron"
   ],
   [
-   "rubius",
-   7,
-   "22:27",
-   "camara 4"
+   "elxokas",
+   2,
+   "22:51",
+   "XOKAS VACILANDO A OSCAR PUENTES CON CHAT"
   ]
  ]
 }
