@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T05:54+00:00",
- "clips_ultima_hora": 47,
- "virales_nuevos": 0,
+ "hora": "2026-12-01T05:59+00:00",
+ "clips_ultima_hora": 49,
+ "virales_nuevos": 1,
  "errores": [],
  "mas_vistos": [
   [
+   "kick:davooxeneize",
+   553,
+   "05:55",
+   "ALEXISSSSSSSSS"
+  ],
+  [
    "thegrefg",
-   161,
+   166,
    "05:30",
    "Duchita con Lucía"
+  ],
+  [
+   "kick:davooxeneize",
+   43,
+   "05:56",
+   "ALEXISSS"
+  ],
+  [
+   "kick:davooxeneize",
+   33,
+   "05:56",
+   "ALEXIS SANCHEZ"
   ],
   [
    "thegrefg",
    12,
    "05:31",
    "???????"
-  ],
-  [
-   "aldo_geo",
-   2,
-   "05:25",
-   "refuerdo"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "05:38",
-   "arsenal"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "05:51",
-   "Daren recuperando aura "
   ]
  ]
 }
