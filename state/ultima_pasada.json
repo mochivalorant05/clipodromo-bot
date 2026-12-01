@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-01T16:28+00:00",
- "clips_ultima_hora": 64,
+ "hora": "2026-12-01T16:33+00:00",
+ "clips_ultima_hora": 58,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "auronplay",
-   90,
-   "15:56",
-   "SUEGRA Q HE TENIDO SUEGRA QUE ME HE CULE"
-  ],
   [
    "kick:coscu",
    51,
@@ -17,22 +11,28 @@
    "predicted"
   ],
   [
-   "peereira7",
-   32,
-   "15:52",
-   "m2 circuito"
-  ],
-  [
    "kick:coscu",
-   16,
+   23,
    "16:25",
    "CHOGAT PREDICTED"
   ],
   [
-   "sirmaza",
-   12,
-   "15:50",
-   "mental"
+   "kick:coscu",
+   13,
+   "16:27",
+   "chavalingus"
+  ],
+  [
+   "auronplay",
+   7,
+   "16:03",
+   "!Ohhh acabé!"
+  ],
+  [
+   "auronplay",
+   6,
+   "16:07",
+   "ey chiquis"
   ]
  ]
 }
