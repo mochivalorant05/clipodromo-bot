@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T02:57+00:00",
- "clips_ultima_hora": 85,
+ "hora": "2026-12-01T03:04+00:00",
+ "clips_ultima_hora": 81,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   161,
-   "02:24",
-   "SE LE CAEN LOS SHORTS XD"
-  ],
-  [
    "kick:zeko",
-   47,
+   48,
    "02:38",
    "gordo chupa pija"
   ],
   [
-   "kick:coscu",
-   16,
-   "02:27",
-   "no se entendio"
+   "kick:zeko",
+   8,
+   "02:37",
+   "zeko le da tfue"
   ],
   [
    "kick:brunenger",
-   7,
-   "02:33",
+   6,
+   "02:46",
    "."
   ],
   [
-   "kick:zeko",
+   "kick:brunenger",
    6,
-   "02:37",
-   "zeko le da tfue"
+   "02:39",
+   "."
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "02:35",
+   "kiosco"
   ]
  ]
 }
