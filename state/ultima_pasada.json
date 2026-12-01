@@ -1,20 +1,14 @@
 {
- "hora": "2026-12-01T05:19+00:00",
- "clips_ultima_hora": 67,
+ "hora": "2026-12-01T05:24+00:00",
+ "clips_ultima_hora": 62,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "thegrefg",
-   23,
+   24,
    "04:56",
    "Lucia desbloquea el TP"
-  ],
-  [
-   "thegrefg",
-   4,
-   "04:41",
-   "estas en stream? jajajja"
   ],
   [
    "kick:westcol",
@@ -33,6 +27,12 @@
    3,
    "05:03",
    "dariell"
+  ],
+  [
+   "kick:coscu",
+   3,
+   "04:57",
+   "gwen"
   ]
  ]
 }
