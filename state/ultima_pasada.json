@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T02:07+00:00",
- "clips_ultima_hora": 103,
+ "hora": "2026-12-01T02:12+00:00",
+ "clips_ultima_hora": 94,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   101,
+   104,
    "01:47",
    "guillermo master"
   ],
   [
-   "kick:coker",
-   49,
-   "01:41",
-   "chef privado"
-  ],
-  [
    "peereira7",
-   41,
+   85,
    "01:55",
    "La suerte de un gordo"
   ],
   [
-   "kick:goncho",
-   33,
-   "01:40",
-   "mayordomo"
+   "rivers_gg",
+   6,
+   "01:45",
+   "chismosa gg"
   ],
   [
-   "kick:coker",
-   7,
-   "01:39",
-   "JAJAJAJAJAJA"
+   "peereira7",
+   3,
+   "01:54",
+   "ovni"
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "02:07",
+   "clip"
   ]
  ]
 }
