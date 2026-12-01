@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-01T02:02+00:00",
- "clips_ultima_hora": 92,
+ "hora": "2026-12-01T02:07+00:00",
+ "clips_ultima_hora": 103,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   71,
+   101,
    "01:47",
    "guillermo master"
   ],
   [
    "kick:coker",
-   48,
+   49,
    "01:41",
    "chef privado"
+  ],
+  [
+   "peereira7",
+   41,
+   "01:55",
+   "La suerte de un gordo"
   ],
   [
    "kick:goncho",
@@ -27,12 +33,6 @@
    7,
    "01:39",
    "JAJAJAJAJAJA"
-  ],
-  [
-   "rivers_gg",
-   5,
-   "01:45",
-   "chismosa gg"
   ]
  ]
 }
