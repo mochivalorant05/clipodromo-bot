@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T07:56+00:00",
- "clips_ultima_hora": 24,
+ "hora": "2026-12-01T08:01+00:00",
+ "clips_ultima_hora": 20,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,15 +12,15 @@
   ],
   [
    "thegrefg",
-   2,
+   3,
    "07:41",
    "Grefg a las 8:30am:"
   ],
   [
-   "thegrefg",
+   "kick:westcol",
    2,
-   "07:28",
-   "????"
+   "07:56",
+   "🐐"
   ],
   [
    "kick:westcol",
@@ -31,8 +31,8 @@
   [
    "auronplay",
    1,
-   "07:27",
-   "hagamos un desmadre wey, qué pedo"
+   "07:49",
+   "auron"
   ]
  ]
 }
