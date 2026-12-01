@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-01T23:27+00:00",
- "clips_ultima_hora": 145,
+ "hora": "2026-12-01T23:32+00:00",
+ "clips_ultima_hora": 135,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   31,
+   32,
    "23:09",
    "VEN MAMITA"
+  ],
+  [
+   "kick:brunenger",
+   24,
+   "23:30",
+   "una lagartija ? "
   ],
   [
    "rubius",
@@ -27,12 +33,6 @@
    10,
    "23:04",
    "Aporrean al moro"
-  ],
-  [
-   "peereira7",
-   9,
-   "22:57",
-   "a"
   ]
  ]
 }
