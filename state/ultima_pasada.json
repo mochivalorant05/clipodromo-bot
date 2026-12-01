@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T19:55+00:00",
- "clips_ultima_hora": 140,
+ "hora": "2026-12-01T20:00+00:00",
+ "clips_ultima_hora": 121,
  "virales_nuevos": 1,
  "errores": [],
  "mas_vistos": [
@@ -17,12 +17,6 @@
    "apoyo"
   ],
   [
-   "djmariio",
-   50,
-   "19:29",
-   "SE ASUSTO ALV!!!"
-  ],
-  [
    "kick:coscu",
    30,
    "19:43",
@@ -33,6 +27,12 @@
    18,
    "19:43",
    "piedrazo"
+  ],
+  [
+   "ibai",
+   14,
+   "19:31",
+   "carzyy"
   ]
  ]
 }
