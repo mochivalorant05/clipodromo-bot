@@ -1,26 +1,20 @@
 {
- "hora": "2026-12-01T23:07+00:00",
- "clips_ultima_hora": 148,
+ "hora": "2026-12-01T23:12+00:00",
+ "clips_ultima_hora": 131,
  "virales_nuevos": 1,
  "errores": [],
  "mas_vistos": [
   [
    "kick:zeko",
-   227,
+   260,
    "22:54",
    "ME CORTARON "
   ],
   [
    "kick:zeko",
-   131,
+   136,
    "22:54",
    "lo corto el arbol"
-  ],
-  [
-   "elxokas",
-   68,
-   "22:30",
-   "Oscar Puente se suscribe al canal del Xo"
   ],
   [
    "peereira7",
@@ -33,6 +27,12 @@
    3,
    "22:40",
    "Oscar Puente no sabe ni escribir"
+  ],
+  [
+   "auronplay",
+   2,
+   "22:52",
+   "jajajaja"
   ]
  ]
 }
