@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-01T01:47+00:00",
- "clips_ultima_hora": 97,
+ "hora": "2026-12-01T01:52+00:00",
+ "clips_ultima_hora": 92,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coker",
-   43,
+   48,
    "01:41",
    "chef privado"
+  ],
+  [
+   "kick:coscu",
+   46,
+   "01:47",
+   "guillermo master"
   ],
   [
    "kick:goncho",
@@ -27,12 +33,6 @@
    6,
    "01:23",
    "Petit Planet? Toma esto"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "01:19",
-   "👀"
   ]
  ]
 }
