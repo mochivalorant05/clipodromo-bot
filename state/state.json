@@ -189,31 +189,20 @@
   }
  },
  "aprobados": 0,
- "cola": [
-  {
-   "id": "kick_clip_01M8R2QJ5HPW4EQWPSEMTNDM6F",
-   "titulo": "ALEXISSSSSSSSS",
-   "streamer": "davooxeneize",
-   "login": "davooxeneize",
-   "juego": "Just Chatting",
-   "vistas": 631,
-   "edad_min": 4,
-   "cluster": 5,
-   "url_clip": "https://clips.kick.com/clips/20/clip_01M8R2QJ5HPW4EQWPSEMTNDM6F/master.m3u8",
-   "creado": "2026-12-01T05:59:25.731280+00:00",
-   "plataforma": "kick"
-  }
- ],
+ "cola": [],
  "esperando": {},
  "por_red": {
   "instagram": [
-   "2026-12-01T03:45:24.709264+00:00"
+   "2026-12-01T03:45:24.709264+00:00",
+   "2026-12-01T06:00:19.993075+00:00"
   ],
   "tiktok": [
-   "2026-12-01T03:45:24.709264+00:00"
+   "2026-12-01T03:45:24.709264+00:00",
+   "2026-12-01T06:00:19.993075+00:00"
   ],
   "youtube": [
-   "2026-12-01T03:45:24.709264+00:00"
+   "2026-12-01T03:45:24.709264+00:00",
+   "2026-12-01T06:00:19.993075+00:00"
   ]
  },
  "subidos": [
