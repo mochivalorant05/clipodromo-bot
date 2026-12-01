@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T19:00+00:00",
- "clips_ultima_hora": 108,
+ "hora": "2026-12-01T19:05+00:00",
+ "clips_ultima_hora": 114,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   15,
+   18,
    "18:30",
    "XD Los NPCs, Juegazo!!"
   ],
   [
    "kick:coscu",
-   15,
+   17,
    "18:39",
    "pausa  y orgasmovich"
   ],
   [
    "rubius",
-   12,
+   14,
    "18:30",
    "SUS"
+  ],
+  [
+   "rubius",
+   8,
+   "18:35",
+   "MONOOOO"
   ],
   [
    "kick:coscu",
    8,
    "18:57",
    "JOROVITY TLS?"
-  ],
-  [
-   "rubius",
-   7,
-   "18:35",
-   "MONOOOO"
   ]
  ]
 }
