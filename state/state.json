@@ -190,34 +190,23 @@
   }
  },
  "aprobados": 0,
- "cola": [
-  {
-   "id": "FastBadCarabeefFunRun-vcG-Te3hwzHQ5A8u",
-   "titulo": "PACHE DRIFTEA",
-   "streamer": "Peereira7",
-   "login": "peereira7",
-   "juego": "IRL",
-   "vistas": 226,
-   "edad_min": 17,
-   "cluster": 3,
-   "url_clip": "https://www.twitch.tv/peereira7/clip/FastBadCarabeefFunRun-vcG-Te3hwzHQ5A8u",
-   "creado": "2026-12-01T14:46:38.957996+00:00",
-   "plataforma": "twitch"
-  }
- ],
+ "cola": [],
  "esperando": {},
  "por_red": {
   "instagram": [
    "2026-12-01T03:45:24.709264+00:00",
-   "2026-12-01T06:00:19.993075+00:00"
+   "2026-12-01T06:00:19.993075+00:00",
+   "2026-12-01T14:48:20.005060+00:00"
   ],
   "tiktok": [
    "2026-12-01T03:45:24.709264+00:00",
-   "2026-12-01T06:00:19.993075+00:00"
+   "2026-12-01T06:00:19.993075+00:00",
+   "2026-12-01T14:48:20.005060+00:00"
   ],
   "youtube": [
    "2026-12-01T03:45:24.709264+00:00",
-   "2026-12-01T06:00:19.993075+00:00"
+   "2026-12-01T06:00:19.993075+00:00",
+   "2026-12-01T14:48:20.005060+00:00"
   ]
  },
  "subidos": [
