@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-01T07:31+00:00",
- "clips_ultima_hora": 21,
+ "hora": "2026-12-01T07:36+00:00",
+ "clips_ultima_hora": 23,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "thegrefg",
+   6,
+   "07:17",
+   "Cómo?"
+  ],
   [
    "thegrefg",
    4,
@@ -13,26 +19,20 @@
   [
    "thegrefg",
    2,
-   "07:17",
-   "Cómo?"
-  ],
-  [
-   "thegrefg",
-   2,
    "07:13",
    "lanzando piedras"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "07:06",
-   "🐐"
   ],
   [
    "auronplay",
    1,
    "07:27",
    "hagamos un desmadre wey, qué pedo"
+  ],
+  [
+   "illojuan",
+   1,
+   "07:35",
+   "atracan"
   ]
  ]
 }
