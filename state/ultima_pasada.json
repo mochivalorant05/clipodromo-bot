@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-01T03:29+00:00",
- "clips_ultima_hora": 98,
+ "hora": "2026-12-01T03:34+00:00",
+ "clips_ultima_hora": 91,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "juansguarnizo",
-   4,
-   "02:54",
-   "charla"
-  ],
-  [
    "kick:brunenger",
-   4,
+   7,
    "03:06",
    "."
   ],
   [
-   "juansguarnizo",
-   3,
-   "02:53",
-   "choques"
+   "kick:brunenger",
+   5,
+   "03:20",
+   "."
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "03:14",
+   "."
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "03:04",
+   "."
   ],
   [
    "kick:davooxeneize",
    3,
    "03:14",
    "sdasd"
-  ],
-  [
-   "kick:coker",
-   3,
-   "03:27",
-   "aXASDASDASDASD"
   ]
  ]
 }
