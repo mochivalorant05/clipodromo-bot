@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T03:54+00:00",
- "clips_ultima_hora": 84,
+ "hora": "2026-12-01T03:59+00:00",
+ "clips_ultima_hora": 89,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,9 +12,15 @@
   ],
   [
    "thegrefg",
-   24,
+   25,
    "03:27",
    "Forzado"
+  ],
+  [
+   "thegrefg",
+   17,
+   "03:46",
+   "grefg?"
   ],
   [
    "kick:brunenger",
@@ -27,12 +33,6 @@
    4,
    "03:22",
    "."
-  ],
-  [
-   "kick:coker",
-   4,
-   "03:27",
-   "aXASDASDASDASD"
   ]
  ]
 }
