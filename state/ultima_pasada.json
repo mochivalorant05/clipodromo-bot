@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-01T22:42+00:00",
- "clips_ultima_hora": 123,
+ "hora": "2026-12-01T22:47+00:00",
+ "clips_ultima_hora": 135,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,7 +12,7 @@
   ],
   [
    "rubius",
-   23,
+   25,
    "22:26",
    "timing explosivo"
   ],
@@ -24,15 +24,15 @@
   ],
   [
    "rubius",
+   7,
+   "22:27",
+   "camara 4"
+  ],
+  [
+   "rubius",
    6,
    "22:23",
    "camara"
-  ],
-  [
-   "revenant",
-   5,
-   "22:19",
-   "Ya sabemos que Jason es de VOX"
   ]
  ]
 }
