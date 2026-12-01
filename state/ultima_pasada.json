@@ -1,13 +1,25 @@
 {
- "hora": "2026-12-01T03:34+00:00",
- "clips_ultima_hora": 91,
+ "hora": "2026-12-01T03:39+00:00",
+ "clips_ultima_hora": 99,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "peereira7",
+   130,
+   "03:28",
+   "ceniza en 4k"
+  ],
+  [
+   "thegrefg",
+   12,
+   "03:27",
+   "Forzado"
+  ],
+  [
    "kick:brunenger",
-   7,
-   "03:06",
+   5,
+   "03:32",
    "."
   ],
   [
@@ -21,18 +33,6 @@
    4,
    "03:14",
    "."
-  ],
-  [
-   "kick:brunenger",
-   4,
-   "03:04",
-   "."
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "03:14",
-   "sdasd"
   ]
  ]
 }
