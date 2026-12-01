@@ -1,18 +1,12 @@
 {
- "hora": "2026-12-01T13:16+00:00",
- "clips_ultima_hora": 33,
+ "hora": "2026-12-01T13:21+00:00",
+ "clips_ultima_hora": 30,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:goncho",
-   32,
-   "12:51",
-   "apoyooo cacicasoooo"
-  ],
-  [
    "kick:coscu",
-   5,
+   6,
    "12:57",
    "Secanuca"
   ],
@@ -23,16 +17,22 @@
    "3"
   ],
   [
-   "kick:coker",
-   2,
-   "12:49",
-   "hhh"
+   "martinciriook",
+   1,
+   "13:11",
+   "1"
   ],
   [
-   "illojuan",
+   "martinciriook",
    1,
-   "12:43",
-   "refran"
+   "13:13",
+   "1"
+  ],
+  [
+   "martinciriook",
+   1,
+   "13:12",
+   "2"
   ]
  ]
 }
