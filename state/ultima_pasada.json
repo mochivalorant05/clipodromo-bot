@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T13:52+00:00",
- "clips_ultima_hora": 11,
+ "hora": "2026-12-02T13:57+00:00",
+ "clips_ultima_hora": 16,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "auronplay",
-   1,
-   "13:42",
-   "13 años haciendo c*los"
-  ],
   [
    "auronplay",
    1,
@@ -17,10 +11,10 @@
    "bolas de navidad"
   ],
   [
-   "peereira7",
+   "auronplay",
    1,
-   "13:32",
-   "🟥EL MEJOR STREAMER🟥GANGATHON I🟥DIA 29🟥TE"
+   "13:42",
+   "13 años haciendo c*los"
   ],
   [
    "peereira7",
@@ -33,6 +27,12 @@
    1,
    "13:25",
    "Dame las subs dame las subsss"
+  ],
+  [
+   "peereira7",
+   1,
+   "13:37",
+   "🟥EL MEJOR STREAMER🟥GANGATHON I🟥DIA 29🟥TE"
   ]
  ]
 }
