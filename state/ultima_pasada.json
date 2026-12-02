@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T00:49+00:00",
- "clips_ultima_hora": 163,
+ "hora": "2026-12-02T00:54+00:00",
+ "clips_ultima_hora": 150,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "rubius",
+   45,
+   "00:40",
+   "fast and avtist"
+  ],
   [
    "thegrefg",
    23,
@@ -23,16 +29,10 @@
    "toreto?"
   ],
   [
-   "auronplay",
-   2,
-   "00:18",
-   "porq no sales con raul?? el raul en cort"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "00:19",
-   "DEDSAFIO MUERTES 💀"
+   "kick:davooxeneize",
+   3,
+   "00:43",
+   "ASD"
   ]
  ]
 }
