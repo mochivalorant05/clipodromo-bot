@@ -1,9 +1,21 @@
 {
- "hora": "2026-12-02T20:40+00:00",
- "clips_ultima_hora": 128,
+ "hora": "2026-12-02T20:45+00:00",
+ "clips_ultima_hora": 136,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "peereira7",
+   97,
+   "20:29",
+   "40k subs"
+  ],
+  [
+   "illojuan",
+   30,
+   "20:33",
+   "UN PERRO"
+  ],
   [
    "illojuan",
    14,
@@ -11,28 +23,16 @@
    "el quierev"
   ],
   [
-   "peereira7",
-   4,
-   "20:14",
-   "40k"
-  ],
-  [
-   "illojuan",
-   3,
-   "20:13",
-   "Furros"
-  ],
-  [
    "rubius",
-   3,
+   5,
    "20:29",
    "Llevando a Lucia en el otaku movil"
   ],
   [
-   "rubius",
-   3,
-   "20:12",
-   "m"
+   "peereira7",
+   4,
+   "20:14",
+   "40k"
   ]
  ]
 }
