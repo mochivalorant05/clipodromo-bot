@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T18:12+00:00",
- "clips_ultima_hora": 99,
+ "hora": "2026-12-02T18:17+00:00",
+ "clips_ultima_hora": 125,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:coscu",
+   18,
+   "18:13",
+   "ULTRA MEGA NAZI APOYO"
+  ],
   [
    "rubius",
    14,
@@ -11,28 +17,22 @@
    "no va a pasar nada"
   ],
   [
+   "illojuan",
+   9,
+   "18:06",
+   "porchu"
+  ],
+  [
+   "kick:coscu",
+   6,
+   "18:13",
+   "JOROBITY 2"
+  ],
+  [
    "peereira7",
    5,
    "17:46",
    "erpakoooh"
-  ],
-  [
-   "illojuan",
-   3,
-   "17:41",
-   "for me"
-  ],
-  [
-   "illojuan",
-   2,
-   "17:41",
-   "Nos preocupamos por el y nos vacila😡"
-  ],
-  [
-   "illojuan",
-   2,
-   "17:47",
-   "clober"
   ]
  ]
 }
