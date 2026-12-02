@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-02T02:24+00:00",
- "clips_ultima_hora": 107,
+ "hora": "2026-12-02T02:29+00:00",
+ "clips_ultima_hora": 119,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coker",
-   149,
+   154,
    "02:23",
    "sss"
+  ],
+  [
+   "kick:coker",
+   68,
+   "02:26",
+   "Q HACE COKER "
   ],
   [
    "peereira7",
@@ -23,16 +29,10 @@
    "buhv"
   ],
   [
-   "kick:davooxeneize",
+   "rivers_gg",
    4,
-   "02:18",
-   "CLIPS DAVO"
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "02:19",
-   "no hubo final"
+   "02:14",
+   "ella aflojo?"
   ]
  ]
 }
