@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T07:24+00:00",
- "clips_ultima_hora": 27,
+ "hora": "2026-12-02T07:29+00:00",
+ "clips_ultima_hora": 28,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:davooxeneize",
+   5,
+   "07:22",
+   "davo forroo"
+  ],
   [
    "rubius",
    1,
@@ -23,16 +29,10 @@
    "UJU"
   ],
   [
-   "thegrefg",
+   "juansguarnizo",
    1,
-   "07:04",
-   "LLEGÓ EL DÍA 🤑 EL GRAN ATRACO 🤑 EL MEJOR"
-  ],
-  [
-   "thegrefg",
-   1,
-   "06:59",
-   "🤑"
+   "07:24",
+   "piloto"
   ]
  ]
 }
