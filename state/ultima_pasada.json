@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T17:42+00:00",
- "clips_ultima_hora": 82,
+ "hora": "2026-12-02T17:47+00:00",
+ "clips_ultima_hora": 95,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "illojuan",
+   47,
+   "17:37",
+   ":P"
+  ],
   [
    "kick:coscu",
    33,
@@ -12,27 +18,21 @@
   ],
   [
    "kick:coscu",
-   29,
+   30,
    "17:24",
    "ES UNA BANDA DASJHKSADHJDSHJA"
+  ],
+  [
+   "peereira7",
+   12,
+   "17:35",
+   "Expulsa a su madre del pais"
   ],
   [
    "peereira7",
    6,
    "17:31",
    "mama de pepe X2"
-  ],
-  [
-   "kick:goncho",
-   4,
-   "17:29",
-   "disputa de tios"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "17:13",
-   "."
   ]
  ]
 }
