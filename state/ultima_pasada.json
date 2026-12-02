@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T14:37+00:00",
- "clips_ultima_hora": 22,
+ "hora": "2026-12-02T14:42+00:00",
+ "clips_ultima_hora": 25,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:davooxeneize",
+   3,
+   "14:29",
+   "SANTANDER"
+  ],
   [
    "peereira7",
    2,
@@ -11,28 +17,22 @@
    "."
   ],
   [
+   "auronplay",
+   1,
+   "14:41",
+   "AURON REACCIONA a MBAPPÉ CONTESTANDO a X"
+  ],
+  [
+   "martinciriook",
+   1,
+   "14:33",
+   "1"
+  ],
+  [
    "martinciriook",
    1,
    "14:28",
    "3"
-  ],
-  [
-   "martinciriook",
-   1,
-   "14:26",
-   "1"
-  ],
-  [
-   "martinciriook",
-   1,
-   "14:27",
-   "1"
-  ],
-  [
-   "martinciriook",
-   1,
-   "14:11",
-   "MUÑECAS ROTAS DE MATTHEY PERRY Y CHIARA "
   ]
  ]
 }
