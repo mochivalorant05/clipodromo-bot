@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-02T19:45+00:00",
- "clips_ultima_hora": 130,
+ "hora": "2026-12-02T19:50+00:00",
+ "clips_ultima_hora": 127,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   199,
+   201,
    "19:31",
    "EL COCASSSSSSSSSSSSSSSSSSSSSSSSSSS"
   ],
@@ -17,22 +17,22 @@
    "el xokaaaaaaaas, aguante el team latam w"
   ],
   [
-   "illojuan",
-   40,
-   "19:16",
-   "inpajeable"
-  ],
-  [
-   "rubius",
-   23,
-   "19:13",
-   "la bolsa!!"
-  ],
-  [
    "rubius",
    20,
    "19:32",
    "LUCIA AIM BOT"
+  ],
+  [
+   "kick:coscu",
+   20,
+   "19:31",
+   "EL KOKAAS"
+  ],
+  [
+   "kick:coscu",
+   19,
+   "19:31",
+   "INSEC"
   ]
  ]
 }
