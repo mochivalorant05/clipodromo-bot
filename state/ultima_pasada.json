@@ -1,26 +1,20 @@
 {
- "hora": "2026-12-02T19:07+00:00",
- "clips_ultima_hora": 110,
+ "hora": "2026-12-02T19:12+00:00",
+ "clips_ultima_hora": 104,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   70,
-   "18:30",
-   "MBAPPE?"
-  ],
-  [
    "kick:coscu",
-   15,
-   "18:41",
-   "Yo cuando está hasta las bolas el bondi:"
+   17,
+   "19:07",
+   "XOKAS NOOOOOOOOOOOOOOOOOOOOOOOOOOOO"
   ],
   [
-   "rubius",
-   7,
-   "18:34",
-   "ci"
+   "b0rja",
+   9,
+   "18:59",
+   "WA BOCHANICO"
   ],
   [
    "knekro",
@@ -33,6 +27,12 @@
    6,
    "18:55",
    "la neta"
+  ],
+  [
+   "kick:coscu",
+   5,
+   "18:54",
+   "la iguana"
   ]
  ]
 }
