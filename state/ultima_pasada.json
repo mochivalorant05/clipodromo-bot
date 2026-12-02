@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-02T01:54+00:00",
- "clips_ultima_hora": 125,
+ "hora": "2026-12-02T01:59+00:00",
+ "clips_ultima_hora": 130,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "thegrefg",
-   54,
+   55,
    "01:25",
    "Empanada de Atun"
   ],
@@ -17,8 +17,14 @@
    "no hay ceniza"
   ],
   [
+   "rubius",
+   9,
+   "01:43",
+   "Grand Theft Auto VI clip at 6h13m12s"
+  ],
+  [
    "auronplay",
-   6,
+   8,
    "01:40",
    "ac4b3"
   ],
@@ -27,12 +33,6 @@
    4,
    "01:30",
    "westcol clip de prueba 1"
-  ],
-  [
-   "thegrefg",
-   3,
-   "01:22",
-   "LLEGÓ EL DÍA 🤑 EL GRAN ATRACO 🤑 EL MEJOR"
   ]
  ]
 }
