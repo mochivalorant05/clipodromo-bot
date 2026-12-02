@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T17:22+00:00",
- "clips_ultima_hora": 63,
+ "hora": "2026-12-02T17:27+00:00",
+ "clips_ultima_hora": 74,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    30,
    "17:18",
    "latam latam latam latam"
+  ],
+  [
+   "kick:coscu",
+   28,
+   "17:24",
+   "ES UNA BANDA DASJHKSADHJDSHJA"
   ],
   [
    "kick:westcol",
@@ -23,16 +29,10 @@
    "🐐"
   ],
   [
-   "auronplay",
-   2,
-   "16:52",
-   "JAJAJAJAJAJAJA qué?"
-  ],
-  [
-   "knekro",
-   2,
-   "16:56",
-   "galaga es god"
+   "kick:westcol",
+   3,
+   "17:03",
+   "72 HRS"
   ]
  ]
 }
