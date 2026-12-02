@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T15:07+00:00",
- "clips_ultima_hora": 42,
+ "hora": "2026-12-02T15:12+00:00",
+ "clips_ultima_hora": 35,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   17,
-   "14:34",
-   "CALVO FUMETA DEJA EL VAPER"
-  ],
   [
    "peereira7",
    8,
@@ -17,22 +11,28 @@
    "Rascada de Qlo histórica"
   ],
   [
+   "peereira7",
+   5,
+   "14:58",
+   "Mvrk x lume"
+  ],
+  [
    "kick:davooxeneize",
-   4,
+   5,
    "14:42",
    "xd"
+  ],
+  [
+   "kick:coscu",
+   4,
+   "15:09",
+   "aaaa"
   ],
   [
    "auronplay",
    3,
    "14:41",
    "AURON REACCIONA a MBAPPÉ CONTESTANDO a X"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "14:50",
-   "ultima pregunta"
   ]
  ]
 }
