@@ -4,7 +4,8 @@
   "31919607:novod:202": "2026-11-29T22:55:24.623949+00:00",
   "182714869:novod:669": "2026-12-01T03:44:25.694275+00:00",
   "kick:davooxeneize:novod:0": "2026-12-01T05:59:25.731280+00:00",
-  "182714869:novod:1109": "2026-12-01T14:46:38.957996+00:00"
+  "182714869:novod:1109": "2026-12-01T14:46:38.957996+00:00",
+  "kick:coscu:novod:0": "2026-12-02T16:22:25.663380+00:00"
  },
  "ids": {
   "agustin51": {
@@ -189,7 +190,21 @@
   }
  },
  "aprobados": 0,
- "cola": [],
+ "cola": [
+  {
+   "id": "kick_clip_01M8VRSZHAB19KRC6CEFKY6FY2",
+   "titulo": "Coscu Tilt JASKJASJKSAKJ",
+   "streamer": "Coscu",
+   "login": "coscu",
+   "juego": "League of Legends",
+   "vistas": 370,
+   "edad_min": 4,
+   "cluster": 20,
+   "url_clip": "https://clips.kick.com/clips/d9/clip_01M8VRSZHAB19KRC6CEFKY6FY2/master.m3u8",
+   "creado": "2026-12-02T16:22:25.663380+00:00",
+   "plataforma": "kick"
+  }
+ ],
  "esperando": {},
  "por_red": {
   "instagram": [
@@ -210,19 +225,9 @@
  },
  "subidos": [
   {
-   "t": "2026-12-01T03:44:25.694275+00:00",
-   "login": "peereira7",
-   "vistas": 328
-  },
-  {
-   "t": "2026-12-01T05:59:25.731280+00:00",
-   "login": "davooxeneize",
-   "vistas": 631
-  },
-  {
-   "t": "2026-12-01T14:46:38.957996+00:00",
-   "login": "peereira7",
-   "vistas": 226
+   "t": "2026-12-02T16:22:25.663380+00:00",
+   "login": "coscu",
+   "vistas": 370
   }
  ]
 }
