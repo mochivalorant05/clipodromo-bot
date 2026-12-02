@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T02:49+00:00",
- "clips_ultima_hora": 111,
+ "hora": "2026-12-02T02:54+00:00",
+ "clips_ultima_hora": 101,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coker",
-   155,
-   "02:23",
-   "sss"
-  ],
   [
    "kick:coker",
    70,
@@ -17,22 +11,28 @@
    "Q HACE COKER "
   ],
   [
-   "rivers_gg",
-   8,
-   "02:14",
-   "ella aflojo?"
+   "auronplay",
+   2,
+   "02:33",
+   "Auronguei?"
   ],
   [
-   "kick:davooxeneize",
-   4,
-   "02:43",
-   "jj"
+   "juansguarnizo",
+   2,
+   "02:25",
+   "DEDSAFIO MUERTES 💀"
   ],
   [
    "rivers_gg",
-   3,
-   "02:19",
-   "Mama"
+   2,
+   "02:25",
+   "12345"
+  ],
+  [
+   "rivers_gg",
+   2,
+   "02:24",
+   "123"
   ]
  ]
 }
