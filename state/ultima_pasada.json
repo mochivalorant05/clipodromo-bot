@@ -1,12 +1,18 @@
 {
- "hora": "2026-12-02T14:42+00:00",
- "clips_ultima_hora": 25,
+ "hora": "2026-12-02T14:47+00:00",
+ "clips_ultima_hora": 29,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "peereira7",
+   12,
+   "14:34",
+   "CALVO FUMETA DEJA EL VAPER"
+  ],
+  [
    "kick:davooxeneize",
-   3,
+   4,
    "14:29",
    "SANTANDER"
   ],
@@ -25,14 +31,8 @@
   [
    "martinciriook",
    1,
-   "14:33",
+   "14:17",
    "1"
-  ],
-  [
-   "martinciriook",
-   1,
-   "14:28",
-   "3"
   ]
  ]
 }
