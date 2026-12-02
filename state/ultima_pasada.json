@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T04:49+00:00",
- "clips_ultima_hora": 83,
+ "hora": "2026-12-02T04:54+00:00",
+ "clips_ultima_hora": 74,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "rivers_gg",
-   4,
-   "04:17",
-   "123"
-  ],
   [
    "kick:brunenger",
    4,
@@ -23,16 +17,22 @@
    "komo?"
   ],
   [
-   "thegrefg",
-   2,
-   "04:13",
-   "CIEGO NO VE LOS PINCHOS"
+   "kick:davooxeneize",
+   3,
+   "04:36",
+   "JAJAJAJAJA"
   ],
   [
    "thegrefg",
    2,
    "04:38",
    "LAS 100 SUBS"
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "04:47",
+   "CLIP"
   ]
  ]
 }
