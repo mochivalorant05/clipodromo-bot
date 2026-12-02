@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T07:29+00:00",
- "clips_ultima_hora": 28,
+ "hora": "2026-12-02T07:34+00:00",
+ "clips_ultima_hora": 30,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -23,16 +23,16 @@
    "Niko2"
   ],
   [
-   "elxokas",
-   1,
-   "06:58",
-   "UJU"
-  ],
-  [
    "juansguarnizo",
    1,
    "07:24",
    "piloto"
+  ],
+  [
+   "rivers_gg",
+   1,
+   "07:29",
+   "jugando con TRAICIONERAS"
   ]
  ]
 }
