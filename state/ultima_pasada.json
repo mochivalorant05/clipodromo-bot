@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T03:09+00:00",
- "clips_ultima_hora": 113,
+ "hora": "2026-12-02T03:14+00:00",
+ "clips_ultima_hora": 102,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,10 +11,16 @@
    "hhhhh"
   ],
   [
-   "auronplay",
-   2,
-   "02:33",
-   "Auronguei?"
+   "rubius",
+   3,
+   "02:53",
+   "AUTO ROJO  P5"
+  ],
+  [
+   "kick:coker",
+   3,
+   "03:03",
+   "cl"
   ],
   [
    "rivers_gg",
@@ -23,16 +29,10 @@
    "6666"
   ],
   [
-   "rivers_gg",
-   2,
-   "02:33",
-   "tttt"
-  ],
-  [
-   "rivers_gg",
-   2,
-   "02:33",
-   "uuuu"
+   "auronplay",
+   1,
+   "02:45",
+   "kkkkk"
   ]
  ]
 }
