@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T14:52+00:00",
- "clips_ultima_hora": 35,
+ "hora": "2026-12-02T14:57+00:00",
+ "clips_ultima_hora": 37,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -23,16 +23,16 @@
    "SANTANDER"
   ],
   [
+   "kick:westcol",
+   3,
+   "14:50",
+   "ultima pregunta"
+  ],
+  [
    "peereira7",
    2,
    "14:41",
    "VIP PALONSO22"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "14:50",
-   "ultima pregunta"
   ]
  ]
 }
