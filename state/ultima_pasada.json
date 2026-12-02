@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T01:29+00:00",
- "clips_ultima_hora": 135,
+ "hora": "2026-12-02T01:34+00:00",
+ "clips_ultima_hora": 120,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   155,
-   "00:51",
-   "VAR"
-  ],
   [
    "peereira7",
    56,
@@ -24,9 +18,15 @@
   ],
   [
    "rubius",
-   15,
+   16,
    "01:04",
    "SE TRAUMO"
+  ],
+  [
+   "rubius",
+   10,
+   "01:06",
+   "Jason TEPT"
   ],
   [
    "kick:zeko",
