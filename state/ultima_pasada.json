@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T03:24+00:00",
- "clips_ultima_hora": 110,
+ "hora": "2026-12-02T03:29+00:00",
+ "clips_ultima_hora": 120,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    3,
    "02:53",
    "AUTO ROJO  P5"
+  ],
+  [
+   "rubius",
+   3,
+   "03:07",
+   "PARTE FALTANTE DE PEERO EN ELICOPTERO"
   ],
   [
    "kick:westcol",
@@ -27,12 +33,6 @@
    3,
    "03:13",
    "police"
-  ],
-  [
-   "rivers_gg",
-   2,
-   "03:07",
-   "!"
   ]
  ]
 }
