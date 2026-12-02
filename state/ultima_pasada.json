@@ -1,24 +1,18 @@
 {
- "hora": "2026-12-02T20:30+00:00",
- "clips_ultima_hora": 147,
+ "hora": "2026-12-02T20:35+00:00",
+ "clips_ultima_hora": 143,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   45,
+   46,
    "20:03",
    "banea a un chater cachondo JU"
   ],
   [
-   "kick:coscu",
-   16,
-   "20:04",
-   "¿QUÉ ESTOY VIENDO?"
-  ],
-  [
    "illojuan",
-   13,
+   14,
    "20:11",
    "el quierev"
   ],
@@ -30,9 +24,15 @@
   ],
   [
    "illojuan",
-   8,
+   10,
    "20:07",
    "ahira quiero ser uno"
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "20:09",
+   "parrila"
   ]
  ]
 }
