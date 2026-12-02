@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-02T04:44+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-12-02T04:49+00:00",
+ "clips_ultima_hora": 83,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "rivers_gg",
+   4,
+   "04:17",
+   "123"
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "04:43",
+   "JAKJAKJAKJAKJA"
+  ],
   [
    "auronplay",
    3,
    "04:24",
    "komo?"
-  ],
-  [
-   "rivers_gg",
-   3,
-   "04:12",
-   "JAJAJAJAJ"
   ],
   [
    "thegrefg",
@@ -23,16 +29,10 @@
    "CIEGO NO VE LOS PINCHOS"
   ],
   [
-   "kick:davooxeneize",
+   "thegrefg",
    2,
-   "04:36",
-   "JAJAJAJAJA"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "04:22",
-   "loco bielsa"
+   "04:38",
+   "LAS 100 SUBS"
   ]
  ]
 }
