@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T17:02+00:00",
- "clips_ultima_hora": 64,
+ "hora": "2026-12-02T17:07+00:00",
+ "clips_ultima_hora": 73,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coscu",
-   11,
-   "16:37",
-   "TILTED"
-  ],
   [
    "peereira7",
    8,
@@ -27,6 +21,12 @@
    4,
    "16:35",
    "Golazo chate"
+  ],
+  [
+   "kick:coscu",
+   4,
+   "16:44",
+   "asdasd"
   ],
   [
    "kick:coscu",
