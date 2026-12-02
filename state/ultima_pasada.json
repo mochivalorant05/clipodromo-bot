@@ -1,18 +1,12 @@
 {
- "hora": "2026-12-02T18:37+00:00",
- "clips_ultima_hora": 123,
+ "hora": "2026-12-02T18:42+00:00",
+ "clips_ultima_hora": 111,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   92,
-   "18:08",
-   "Codo mas duro que paletas"
-  ],
-  [
    "rubius",
-   75,
+   76,
    "18:16",
    "GOTY"
   ],
@@ -23,16 +17,22 @@
    "ULTRA MEGA NAZI APOYO"
   ],
   [
-   "illojuan",
-   10,
-   "18:06",
-   "porchu"
+   "kick:coscu",
+   15,
+   "18:41",
+   "Yo cuando está hasta las bolas el bondi:"
   ],
   [
    "kick:coscu",
    8,
    "18:13",
    "JOROBITY 2"
+  ],
+  [
+   "rubius",
+   6,
+   "18:17",
+   "RUBIUS ATROPELLA EN UNA CARRERA"
   ]
  ]
 }
