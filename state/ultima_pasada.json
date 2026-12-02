@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T17:27+00:00",
- "clips_ultima_hora": 74,
+ "hora": "2026-12-02T17:32+00:00",
+ "clips_ultima_hora": 73,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,9 +12,15 @@
   ],
   [
    "kick:coscu",
-   28,
+   29,
    "17:24",
    "ES UNA BANDA DASJHKSADHJDSHJA"
+  ],
+  [
+   "kick:goncho",
+   4,
+   "17:29",
+   "disputa de tios"
   ],
   [
    "kick:westcol",
@@ -27,12 +33,6 @@
    3,
    "17:09",
    "🐐"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "17:03",
-   "72 HRS"
   ]
  ]
 }
