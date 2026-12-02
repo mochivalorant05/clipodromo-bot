@@ -1,12 +1,18 @@
 {
- "hora": "2026-12-02T23:37+00:00",
- "clips_ultima_hora": 149,
+ "hora": "2026-12-02T23:42+00:00",
+ "clips_ultima_hora": 134,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "illojuan",
+   47,
+   "23:29",
+   "no lo quiero matar"
+  ],
+  [
    "kick:coscu",
-   35,
+   37,
    "23:28",
    "LKASXJDLKASJDKLASLKDKJASLDSA"
   ],
@@ -17,22 +23,16 @@
    "ward baldu"
   ],
   [
+   "illojuan",
+   8,
+   "23:32",
+   "que le pasa"
+  ],
+  [
    "kick:coscu",
    8,
    "23:28",
    "jj"
-  ],
-  [
-   "illojuan",
-   3,
-   "23:17",
-   "Peak"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "23:21",
-   "ddxx"
   ]
  ]
 }
