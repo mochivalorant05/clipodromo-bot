@@ -1,20 +1,20 @@
 {
- "hora": "2026-12-02T18:27+00:00",
- "clips_ultima_hora": 114,
+ "hora": "2026-12-02T18:32+00:00",
+ "clips_ultima_hora": 101,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "rubius",
-   71,
-   "18:16",
-   "GOTY"
-  ],
-  [
    "peereira7",
-   54,
+   74,
    "18:08",
    "Codo mas duro que paletas"
+  ],
+  [
+   "rubius",
+   73,
+   "18:16",
+   "GOTY"
   ],
   [
    "kick:coscu",
@@ -23,16 +23,16 @@
    "ULTRA MEGA NAZI APOYO"
   ],
   [
-   "rubius",
-   15,
-   "17:51",
-   "no va a pasar nada"
-  ],
-  [
    "illojuan",
-   9,
+   10,
    "18:06",
    "porchu"
+  ],
+  [
+   "kick:coscu",
+   8,
+   "18:13",
+   "JOROBITY 2"
   ]
  ]
 }
