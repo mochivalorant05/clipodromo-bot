@@ -1,18 +1,24 @@
 {
- "hora": "2026-12-02T02:04+00:00",
- "clips_ultima_hora": 128,
+ "hora": "2026-12-02T02:09+00:00",
+ "clips_ultima_hora": 137,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   45,
+   46,
    "01:38",
    "no hay ceniza"
   ],
   [
+   "peereira7",
+   28,
+   "01:54",
+   "ceniza"
+  ],
+  [
    "rubius",
-   10,
+   11,
    "01:43",
    "Grand Theft Auto VI clip at 6h13m12s"
   ],
@@ -25,14 +31,8 @@
   [
    "kick:davooxeneize",
    3,
-   "01:58",
-   "jajajaa"
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "01:57",
-   "xfg"
+   "02:05",
+   "4"
   ]
  ]
 }
