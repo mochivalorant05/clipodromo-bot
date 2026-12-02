@@ -1,20 +1,14 @@
 {
- "hora": "2026-12-02T00:07+00:00",
- "clips_ultima_hora": 146,
+ "hora": "2026-12-02T00:12+00:00",
+ "clips_ultima_hora": 131,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   27,
+   29,
    "23:40",
    "WILSON PLS"
-  ],
-  [
-   "kick:duendepablo",
-   16,
-   "23:42",
-   "STICKER LA COMARCA!!"
   ],
   [
    "kick:goncho",
@@ -23,16 +17,22 @@
    "nuevo roster top globales"
   ],
   [
-   "kick:goncho",
-   7,
-   "23:41",
-   "opinion del coco"
-  ],
-  [
    "rubius",
    6,
    "23:46",
    "C4 FAIL"
+  ],
+  [
+   "kick:brunenger",
+   6,
+   "00:09",
+   "MATALEÓN..."
+  ],
+  [
+   "auronplay",
+   4,
+   "23:45",
+   "\"De dos sentones te deslech0\" 🤣🤣🤣"
   ]
  ]
 }
