@@ -1,14 +1,26 @@
 {
- "hora": "2026-12-02T19:27+00:00",
- "clips_ultima_hora": 113,
+ "hora": "2026-12-02T19:32+00:00",
+ "clips_ultima_hora": 123,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "kick:coscu",
+   62,
+   "19:31",
+   "EL COCASSSSSSSSSSSSSSSSSSSSSSSSSSS"
+  ],
+  [
    "illojuan",
-   34,
+   37,
    "19:16",
    "inpajeable"
+  ],
+  [
+   "rubius",
+   20,
+   "19:13",
+   "la bolsa!!"
   ],
   [
    "kick:coscu",
@@ -17,22 +29,10 @@
    "XOKAS NOOOOOOOOOOOOOOOOOOOOOOOOOOOO"
   ],
   [
-   "rubius",
-   13,
-   "19:13",
-   "la bolsa!!"
-  ],
-  [
-   "rubius",
-   10,
-   "19:02",
-   "xda"
-  ],
-  [
-   "b0rja",
-   9,
-   "18:59",
-   "WA BOCHANICO"
+   "kick:coscu",
+   14,
+   "19:31",
+   "EL KOKAAS"
   ]
  ]
 }
