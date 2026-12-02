@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T04:14+00:00",
- "clips_ultima_hora": 93,
+ "hora": "2026-12-02T04:19+00:00",
+ "clips_ultima_hora": 99,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:davooxeneize",
-   8,
-   "03:53",
-   "tu tecnico "
-  ],
   [
    "rivers_gg",
    4,
@@ -33,6 +27,12 @@
    3,
    "03:57",
    "lo boludea pt 3"
+  ],
+  [
+   "auronplay",
+   2,
+   "03:44",
+   "pol"
   ]
  ]
 }
