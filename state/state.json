@@ -4,7 +4,8 @@
   "kick:davooxeneize:novod:0": "2026-12-01T05:59:25.731280+00:00",
   "182714869:novod:1109": "2026-12-01T14:46:38.957996+00:00",
   "kick:coscu:novod:0": "2026-12-02T16:22:25.663380+00:00",
-  "90075649:novod:127": "2026-12-02T20:50:58.238260+00:00"
+  "90075649:novod:127": "2026-12-02T20:50:58.238260+00:00",
+  "90075649:novod:251": "2026-12-02T23:57:34.965067+00:00"
  },
  "ids": {
   "agustin51": {
@@ -189,7 +190,21 @@
   }
  },
  "aprobados": 0,
- "cola": [],
+ "cola": [
+  {
+   "id": "ImpossiblePiliableMooseTBCheesePull-RWTEwH7bft2hqJ_C",
+   "titulo": "scarface",
+   "streamer": "IlloJuan",
+   "login": "illojuan",
+   "juego": "Grand Theft Auto VI",
+   "vistas": 215,
+   "edad_min": 15,
+   "cluster": 4,
+   "url_clip": "https://www.twitch.tv/illojuan/clip/ImpossiblePiliableMooseTBCheesePull-RWTEwH7bft2hqJ_C",
+   "creado": "2026-12-02T23:57:34.965067+00:00",
+   "plataforma": "twitch"
+  }
+ ],
  "esperando": {},
  "por_red": {
   "instagram": [
@@ -215,6 +230,11 @@
    "t": "2026-12-02T20:50:58.238260+00:00",
    "login": "illojuan",
    "vistas": 200
+  },
+  {
+   "t": "2026-12-02T23:57:34.965067+00:00",
+   "login": "illojuan",
+   "vistas": 215
   }
  ]
 }
