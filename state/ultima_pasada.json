@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T14:02+00:00",
- "clips_ultima_hora": 20,
+ "hora": "2026-12-02T14:07+00:00",
+ "clips_ultima_hora": 23,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "auronplay",
+   1,
+   "13:42",
+   "13 años haciendo c*los"
+  ],
   [
    "auronplay",
    1,
@@ -11,10 +17,10 @@
    "bolas de navidad"
   ],
   [
-   "auronplay",
+   "martinciriook",
    1,
-   "13:42",
-   "13 años haciendo c*los"
+   "14:04",
+   "2"
   ],
   [
    "martinciriook",
@@ -23,16 +29,10 @@
    "MUÑECAS ROTAS DE MATTHEY PERRY Y CHIARA "
   ],
   [
-   "peereira7",
+   "martinciriook",
    1,
-   "13:44",
-   "🟥EL MEJOR STREAMER🟥GANGATHON I🟥DIA 29🟥TE"
-  ],
-  [
-   "peereira7",
-   1,
-   "13:43",
-   "🟥EL MEJOR STREAMER🟥GANGATHON I🟥DIA 29🟥TE"
+   "14:03",
+   "1"
   ]
  ]
 }
