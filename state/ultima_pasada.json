@@ -1,18 +1,12 @@
 {
- "hora": "2026-12-02T18:47+00:00",
- "clips_ultima_hora": 113,
+ "hora": "2026-12-02T18:52+00:00",
+ "clips_ultima_hora": 91,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "rubius",
-   76,
-   "18:16",
-   "GOTY"
-  ],
-  [
    "peereira7",
-   46,
+   70,
    "18:30",
    "MBAPPE?"
   ],
@@ -33,6 +27,12 @@
    7,
    "18:34",
    "ci"
+  ],
+  [
+   "illojuan",
+   5,
+   "18:31",
+   "toma"
   ]
  ]
 }
