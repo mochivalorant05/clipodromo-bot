@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-02T14:47+00:00",
- "clips_ultima_hora": 29,
+ "hora": "2026-12-02T14:52+00:00",
+ "clips_ultima_hora": 35,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   12,
+   17,
    "14:34",
    "CALVO FUMETA DEJA EL VAPER"
+  ],
+  [
+   "kick:davooxeneize",
+   4,
+   "14:42",
+   "xd"
   ],
   [
    "kick:davooxeneize",
@@ -19,20 +25,14 @@
   [
    "peereira7",
    2,
-   "14:14",
-   "."
-  ],
-  [
-   "auronplay",
-   1,
    "14:41",
-   "AURON REACCIONA a MBAPPÉ CONTESTANDO a X"
+   "VIP PALONSO22"
   ],
   [
-   "martinciriook",
-   1,
-   "14:17",
-   "1"
+   "kick:westcol",
+   2,
+   "14:50",
+   "ultima pregunta"
   ]
  ]
 }
