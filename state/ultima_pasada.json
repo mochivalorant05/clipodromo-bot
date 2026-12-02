@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-02T00:22+00:00",
- "clips_ultima_hora": 126,
+ "hora": "2026-12-02T00:27+00:00",
+ "clips_ultima_hora": 138,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   111,
+   147,
    "00:09",
    "MATALEÓN..."
   ],
@@ -23,16 +23,16 @@
    "spurs cagaoo"
   ],
   [
-   "kick:davooxeneize",
-   4,
-   "00:12",
-   "ASD"
-  ],
-  [
    "rubius",
    3,
    "23:53",
    "lucia choca a jason"
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "00:24",
+   "dasdasd"
   ]
  ]
 }
