@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-02T17:37+00:00",
- "clips_ultima_hora": 75,
+ "hora": "2026-12-02T17:42+00:00",
+ "clips_ultima_hora": 82,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   31,
+   33,
    "17:18",
    "latam latam latam latam"
   ],
@@ -15,6 +15,12 @@
    29,
    "17:24",
    "ES UNA BANDA DASJHKSADHJDSHJA"
+  ],
+  [
+   "peereira7",
+   6,
+   "17:31",
+   "mama de pepe X2"
   ],
   [
    "kick:goncho",
@@ -27,12 +33,6 @@
    3,
    "17:13",
    "."
-  ],
-  [
-   "kick:westcol",
-   3,
-   "17:09",
-   "🐐"
   ]
  ]
 }
