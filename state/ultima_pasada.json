@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T19:17+00:00",
- "clips_ultima_hora": 120,
+ "hora": "2026-12-02T19:22+00:00",
+ "clips_ultima_hora": 114,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,7 +12,7 @@
   ],
   [
    "rubius",
-   9,
+   10,
    "19:02",
    "xda"
   ],
@@ -23,16 +23,16 @@
    "WA BOCHANICO"
   ],
   [
-   "illojuan",
-   6,
-   "18:41",
-   "IlloJuan fomentando la noporgrafía"
-  ],
-  [
    "rubius",
    6,
    "19:02",
    "ÑAUTO"
+  ],
+  [
+   "kick:coscu",
+   6,
+   "18:55",
+   "la neta"
   ]
  ]
 }
