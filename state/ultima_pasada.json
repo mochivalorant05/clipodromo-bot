@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T02:34+00:00",
- "clips_ultima_hora": 109,
+ "hora": "2026-12-02T02:39+00:00",
+ "clips_ultima_hora": 119,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -18,21 +18,21 @@
   ],
   [
    "rivers_gg",
-   4,
+   6,
    "02:14",
    "ella aflojo?"
+  ],
+  [
+   "rivers_gg",
+   3,
+   "02:19",
+   "Mama"
   ],
   [
    "thegrefg",
    3,
    "02:03",
    "puntoakajajaj"
-  ],
-  [
-   "rivers_gg",
-   2,
-   "02:19",
-   "Mama"
   ]
  ]
 }
