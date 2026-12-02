@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T00:12+00:00",
- "clips_ultima_hora": 131,
+ "hora": "2026-12-02T00:17+00:00",
+ "clips_ultima_hora": 149,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:brunenger",
+   54,
+   "00:09",
+   "MATALEÓN..."
+  ],
   [
    "rubius",
    29,
@@ -21,12 +27,6 @@
    6,
    "23:46",
    "C4 FAIL"
-  ],
-  [
-   "kick:brunenger",
-   6,
-   "00:09",
-   "MATALEÓN..."
   ],
   [
    "auronplay",
