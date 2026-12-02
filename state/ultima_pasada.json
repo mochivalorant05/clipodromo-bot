@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T15:02+00:00",
- "clips_ultima_hora": 35,
+ "hora": "2026-12-02T15:07+00:00",
+ "clips_ultima_hora": 42,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,7 +12,7 @@
   ],
   [
    "peereira7",
-   7,
+   8,
    "14:50",
    "Rascada de Qlo histórica"
   ],
@@ -23,16 +23,16 @@
    "xd"
   ],
   [
+   "auronplay",
+   3,
+   "14:41",
+   "AURON REACCIONA a MBAPPÉ CONTESTANDO a X"
+  ],
+  [
    "kick:westcol",
    3,
    "14:50",
    "ultima pregunta"
-  ],
-  [
-   "auronplay",
-   2,
-   "14:41",
-   "AURON REACCIONA a MBAPPÉ CONTESTANDO a X"
   ]
  ]
 }
