@@ -1,26 +1,14 @@
 {
- "hora": "2026-12-01T23:57+00:00",
- "clips_ultima_hora": 164,
+ "hora": "2026-12-02T00:02+00:00",
+ "clips_ultima_hora": 134,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:brunenger",
-   77,
-   "23:30",
-   "una lagartija ? "
-  ],
   [
    "kick:zeko",
    61,
    "23:37",
    "Q mierda hace "
-  ],
-  [
-   "peereira7",
-   40,
-   "23:25",
-   "PABLO"
   ],
   [
    "rubius",
@@ -33,6 +21,18 @@
    16,
    "23:42",
    "STICKER LA COMARCA!!"
+  ],
+  [
+   "kick:coker",
+   12,
+   "23:34",
+   "una pinta "
+  ],
+  [
+   "kick:goncho",
+   10,
+   "23:48",
+   "nuevo roster top globales"
   ]
  ]
 }
