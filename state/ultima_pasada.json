@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-02T02:54+00:00",
- "clips_ultima_hora": 101,
+ "hora": "2026-12-02T02:59+00:00",
+ "clips_ultima_hora": 109,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:coker",
-   70,
-   "02:26",
-   "Q HACE COKER "
+   "kick:davooxeneize",
+   6,
+   "02:54",
+   "MESSI"
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "02:50",
+   "JAJAJAJAJ"
   ],
   [
    "auronplay",
@@ -27,12 +33,6 @@
    2,
    "02:25",
    "12345"
-  ],
-  [
-   "rivers_gg",
-   2,
-   "02:24",
-   "123"
   ]
  ]
 }
