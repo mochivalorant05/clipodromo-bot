@@ -1,24 +1,12 @@
 {
- "hora": "2026-12-02T08:19+00:00",
- "clips_ultima_hora": 21,
+ "hora": "2026-12-02T08:24+00:00",
+ "clips_ultima_hora": 17,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "thegrefg",
-   19,
-   "07:48",
-   "xd"
-  ],
-  [
    "auronplay",
-   2,
-   "07:46",
-   "descarga navideña"
-  ],
-  [
-   "auronplay",
-   2,
+   3,
    "08:08",
    "Auron acaba"
   ],
@@ -33,6 +21,18 @@
    1,
    "07:59",
    "haha"
+  ],
+  [
+   "auronplay",
+   1,
+   "08:19",
+   "JAJAJAJAJJAJAJAJA"
+  ],
+  [
+   "thegrefg",
+   1,
+   "08:00",
+   "ayudando a una amiga"
   ]
  ]
 }
