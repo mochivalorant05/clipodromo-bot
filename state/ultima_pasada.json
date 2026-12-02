@@ -1,21 +1,9 @@
 {
- "hora": "2026-12-02T04:09+00:00",
- "clips_ultima_hora": 115,
+ "hora": "2026-12-02T04:14+00:00",
+ "clips_ultima_hora": 93,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "thegrefg",
-   100,
-   "03:32",
-   "jason ?"
-  ],
-  [
-   "thegrefg",
-   11,
-   "03:33",
-   "VOLAREEEE"
-  ],
   [
    "kick:davooxeneize",
    8,
@@ -24,15 +12,27 @@
   ],
   [
    "rivers_gg",
-   5,
-   "03:35",
-   "jajajaja"
-  ],
-  [
-   "rivers_gg",
    4,
    "03:41",
    "."
+  ],
+  [
+   "kick:davooxeneize",
+   4,
+   "04:11",
+   "davo me dice feliz cumple"
+  ],
+  [
+   "kick:davooxeneize",
+   4,
+   "03:53",
+   "...."
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "03:57",
+   "lo boludea pt 3"
   ]
  ]
 }
