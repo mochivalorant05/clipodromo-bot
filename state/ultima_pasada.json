@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T18:57+00:00",
- "clips_ultima_hora": 107,
+ "hora": "2026-12-02T19:02+00:00",
+ "clips_ultima_hora": 100,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,12 +9,6 @@
    70,
    "18:30",
    "MBAPPE?"
-  ],
-  [
-   "rubius",
-   18,
-   "18:29",
-   "para la esposa"
   ],
   [
    "kick:coscu",
@@ -33,6 +27,12 @@
    6,
    "18:55",
    "la neta"
+  ],
+  [
+   "illojuan",
+   5,
+   "18:31",
+   "toma"
   ]
  ]
 }
