@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T20:05+00:00",
- "clips_ultima_hora": 138,
+ "hora": "2026-12-02T20:10+00:00",
+ "clips_ultima_hora": 115,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "illojuan",
-   47,
-   "19:39",
-   "pin pam"
-  ],
   [
    "illojuan",
    32,
@@ -18,21 +12,27 @@
   ],
   [
    "illojuan",
-   31,
-   "19:39",
-   "buena"
-  ],
-  [
-   "rubius",
-   20,
-   "19:32",
-   "LUCIA AIM BOT"
+   30,
+   "19:57",
+   "13 anos"
   ],
   [
    "kick:coscu",
-   14,
+   16,
    "20:04",
    "¿QUÉ ESTOY VIENDO?"
+  ],
+  [
+   "peereira7",
+   15,
+   "19:55",
+   "to picao to reventao"
+  ],
+  [
+   "rubius",
+   8,
+   "19:43",
+   "jubhh"
   ]
  ]
 }
