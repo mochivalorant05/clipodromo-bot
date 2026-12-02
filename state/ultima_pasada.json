@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T01:34+00:00",
- "clips_ultima_hora": 120,
+ "hora": "2026-12-02T01:39+00:00",
+ "clips_ultima_hora": 137,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,12 +9,6 @@
    56,
    "01:08",
    "wakanda forever"
-  ],
-  [
-   "kick:zeko",
-   50,
-   "01:07",
-   "audio de xownz"
   ],
   [
    "rubius",
@@ -29,10 +23,16 @@
    "Jason TEPT"
   ],
   [
-   "kick:zeko",
-   10,
-   "01:05",
-   "audio de xownz "
+   "rubius",
+   5,
+   "01:07",
+   "Genios"
+  ],
+  [
+   "rivers_gg",
+   5,
+   "01:10",
+   "."
   ]
  ]
 }
