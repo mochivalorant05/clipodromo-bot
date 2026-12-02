@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-02T00:54+00:00",
- "clips_ultima_hora": 150,
+ "hora": "2026-12-02T00:59+00:00",
+ "clips_ultima_hora": 162,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   45,
+   53,
    "00:40",
    "fast and avtist"
   ],
@@ -23,16 +23,16 @@
    "abacal presi"
   ],
   [
+   "peereira7",
+   8,
+   "00:47",
+   "xdd"
+  ],
+  [
    "rubius",
    7,
    "00:30",
    "toreto?"
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "00:43",
-   "ASD"
   ]
  ]
 }
