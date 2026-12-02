@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-02T22:00+00:00",
- "clips_ultima_hora": 140,
+ "hora": "2026-12-02T22:05+00:00",
+ "clips_ultima_hora": 142,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   135,
+   136,
    "21:49",
    "Me ha pagado netanyaju"
   ],
   [
    "peereira7",
-   58,
-   "21:38",
-   "mejor pedo"
+   70,
+   "21:39",
+   "saca boina"
+  ],
+  [
+   "kick:lacobraaa",
+   42,
+   "22:00",
+   "PARA DAVO COBRA"
   ],
   [
    "kick:coscu",
@@ -27,12 +33,6 @@
    21,
    "21:45",
    "KASLGFJDSA"
-  ],
-  [
-   "peereira7",
-   15,
-   "21:38",
-   "rico"
   ]
  ]
 }
