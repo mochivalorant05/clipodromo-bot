@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T02:19+00:00",
- "clips_ultima_hora": 119,
+ "hora": "2026-12-02T02:24+00:00",
+ "clips_ultima_hora": 107,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:coker",
+   149,
+   "02:23",
+   "sss"
+  ],
   [
    "peereira7",
    42,
@@ -12,27 +18,21 @@
   ],
   [
    "rubius",
-   12,
-   "01:43",
-   "Grand Theft Auto VI clip at 6h13m12s"
-  ],
-  [
-   "auronplay",
-   10,
-   "01:40",
-   "ac4b3"
-  ],
-  [
-   "rubius",
-   3,
+   4,
    "01:52",
    "buhv"
   ],
   [
-   "elxokas",
-   2,
-   "01:52",
-   "SDSDSD"
+   "kick:davooxeneize",
+   4,
+   "02:18",
+   "CLIPS DAVO"
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "02:19",
+   "no hubo final"
   ]
  ]
 }
