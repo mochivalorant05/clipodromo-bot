@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-02T17:57+00:00",
- "clips_ultima_hora": 100,
+ "hora": "2026-12-02T18:02+00:00",
+ "clips_ultima_hora": 96,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "illojuan",
-   50,
+   52,
    "17:37",
    ":P"
+  ],
+  [
+   "rubius",
+   14,
+   "17:51",
+   "no va a pasar nada"
   ],
   [
    "peereira7",
@@ -27,12 +33,6 @@
    12,
    "17:35",
    "Expulsa a su madre del pais"
-  ],
-  [
-   "peereira7",
-   6,
-   "17:31",
-   "mama de pepe X2"
   ]
  ]
 }
