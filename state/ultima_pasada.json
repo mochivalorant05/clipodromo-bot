@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T07:34+00:00",
- "clips_ultima_hora": 30,
+ "hora": "2026-12-02T07:39+00:00",
+ "clips_ultima_hora": 35,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,10 +11,16 @@
    "davo forroo"
   ],
   [
-   "rubius",
+   "auronplay",
    1,
-   "07:21",
-   "niko1"
+   "07:35",
+   "las buenas costumbres"
+  ],
+  [
+   "auronplay",
+   1,
+   "07:34",
+   "AURON"
   ],
   [
    "rubius",
@@ -23,16 +29,10 @@
    "Niko2"
   ],
   [
-   "juansguarnizo",
+   "rubius",
    1,
-   "07:24",
-   "piloto"
-  ],
-  [
-   "rivers_gg",
-   1,
-   "07:29",
-   "jugando con TRAICIONERAS"
+   "07:21",
+   "niko1"
   ]
  ]
 }
