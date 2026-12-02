@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T02:44+00:00",
- "clips_ultima_hora": 98,
+ "hora": "2026-12-02T02:49+00:00",
+ "clips_ultima_hora": 111,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -18,21 +18,21 @@
   ],
   [
    "rivers_gg",
-   6,
+   8,
    "02:14",
    "ella aflojo?"
+  ],
+  [
+   "kick:davooxeneize",
+   4,
+   "02:43",
+   "jj"
   ],
   [
    "rivers_gg",
    3,
    "02:19",
    "Mama"
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "02:42",
-   "ududud"
   ]
  ]
 }
