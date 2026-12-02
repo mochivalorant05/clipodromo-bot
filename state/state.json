@@ -4,7 +4,8 @@
   "182714869:novod:669": "2026-12-01T03:44:25.694275+00:00",
   "kick:davooxeneize:novod:0": "2026-12-01T05:59:25.731280+00:00",
   "182714869:novod:1109": "2026-12-01T14:46:38.957996+00:00",
-  "kick:coscu:novod:0": "2026-12-02T16:22:25.663380+00:00"
+  "kick:coscu:novod:0": "2026-12-02T16:22:25.663380+00:00",
+  "90075649:novod:127": "2026-12-02T20:50:58.238260+00:00"
  },
  "ids": {
   "agustin51": {
@@ -189,7 +190,21 @@
   }
  },
  "aprobados": 0,
- "cola": [],
+ "cola": [
+  {
+   "id": "JoyousTsundereLobsterNotLikeThis-_sZqtrO4dOHLlE2D",
+   "titulo": "pelicano",
+   "streamer": "IlloJuan",
+   "login": "illojuan",
+   "juego": "Grand Theft Auto VI",
+   "vistas": 200,
+   "edad_min": 14,
+   "cluster": 3,
+   "url_clip": "https://www.twitch.tv/illojuan/clip/JoyousTsundereLobsterNotLikeThis-_sZqtrO4dOHLlE2D",
+   "creado": "2026-12-02T20:50:58.238260+00:00",
+   "plataforma": "twitch"
+  }
+ ],
  "esperando": {},
  "por_red": {
   "instagram": [
@@ -207,6 +222,11 @@
    "t": "2026-12-02T16:22:25.663380+00:00",
    "login": "coscu",
    "vistas": 370
+  },
+  {
+   "t": "2026-12-02T20:50:58.238260+00:00",
+   "login": "illojuan",
+   "vistas": 200
   }
  ]
 }
