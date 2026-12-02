@@ -1,26 +1,14 @@
 {
- "hora": "2026-12-02T04:59+00:00",
- "clips_ultima_hora": 80,
+ "hora": "2026-12-02T05:04+00:00",
+ "clips_ultima_hora": 70,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   4,
+   5,
    "04:43",
    "JAKJAKJAKJAKJA"
-  ],
-  [
-   "auronplay",
-   3,
-   "04:27",
-   "komo?"
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "04:36",
-   "JAJAJAJAJA"
   ],
   [
    "thegrefg",
@@ -33,6 +21,18 @@
    2,
    "04:47",
    "CLIP"
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "04:46",
+   "CR7 TEVE"
+  ],
+  [
+   "kick:brunenger",
+   2,
+   "04:44",
+   "JAKFJAKJFA"
   ]
  ]
 }
