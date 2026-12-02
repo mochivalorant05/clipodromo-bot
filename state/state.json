@@ -190,37 +190,17 @@
   }
  },
  "aprobados": 0,
- "cola": [
-  {
-   "id": "kick_clip_01M8VRSZHAB19KRC6CEFKY6FY2",
-   "titulo": "Coscu Tilt JASKJASJKSAKJ",
-   "streamer": "Coscu",
-   "login": "coscu",
-   "juego": "League of Legends",
-   "vistas": 370,
-   "edad_min": 4,
-   "cluster": 20,
-   "url_clip": "https://clips.kick.com/clips/d9/clip_01M8VRSZHAB19KRC6CEFKY6FY2/master.m3u8",
-   "creado": "2026-12-02T16:22:25.663380+00:00",
-   "plataforma": "kick"
-  }
- ],
+ "cola": [],
  "esperando": {},
  "por_red": {
   "instagram": [
-   "2026-12-01T03:45:24.709264+00:00",
-   "2026-12-01T06:00:19.993075+00:00",
-   "2026-12-01T14:48:20.005060+00:00"
+   "2026-12-02T16:24:01.707660+00:00"
   ],
   "tiktok": [
-   "2026-12-01T03:45:24.709264+00:00",
-   "2026-12-01T06:00:19.993075+00:00",
-   "2026-12-01T14:48:20.005060+00:00"
+   "2026-12-02T16:24:01.707660+00:00"
   ],
   "youtube": [
-   "2026-12-01T03:45:24.709264+00:00",
-   "2026-12-01T06:00:19.993075+00:00",
-   "2026-12-01T14:48:20.005060+00:00"
+   "2026-12-02T16:24:01.707660+00:00"
   ]
  },
  "subidos": [
