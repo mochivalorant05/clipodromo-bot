@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T06:24+00:00",
- "clips_ultima_hora": 41,
+ "hora": "2026-12-02T06:29+00:00",
+ "clips_ultima_hora": 44,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:bananirou",
-   7,
-   "05:55",
-   "por qué hay tanta gente"
-  ],
   [
    "kick:coscu",
    6,
@@ -25,14 +19,20 @@
   [
    "auronplay",
    1,
-   "05:54",
-   "alien1"
+   "06:04",
+   "alien8"
   ],
   [
    "auronplay",
    1,
-   "05:53",
-   "xr"
+   "05:55",
+   "alien3"
+  ],
+  [
+   "auronplay",
+   1,
+   "05:57",
+   "alien4"
   ]
  ]
 }
