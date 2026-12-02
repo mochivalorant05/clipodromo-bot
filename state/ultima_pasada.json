@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-02T07:44+00:00",
- "clips_ultima_hora": 25,
+ "hora": "2026-12-02T07:49+00:00",
+ "clips_ultima_hora": 30,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "thegrefg",
+   7,
+   "07:37",
+   "A que hora se levanta Grefg?"
+  ],
   [
    "kick:davooxeneize",
    5,
@@ -11,28 +17,22 @@
    "davo forroo"
   ],
   [
-   "auronplay",
-   1,
-   "07:34",
-   "AURON"
+   "kick:goncho",
+   3,
+   "07:48",
+   "xD"
+  ],
+  [
+   "thegrefg",
+   2,
+   "07:29",
+   "Jason sin pantalones"
   ],
   [
    "auronplay",
    1,
    "07:35",
    "las buenas costumbres"
-  ],
-  [
-   "rubius",
-   1,
-   "07:21",
-   "niko1"
-  ],
-  [
-   "juansguarnizo",
-   1,
-   "07:24",
-   "piloto"
   ]
  ]
 }
