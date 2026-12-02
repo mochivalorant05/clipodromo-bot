@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-02T15:12+00:00",
- "clips_ultima_hora": 35,
+ "hora": "2026-12-02T15:17+00:00",
+ "clips_ultima_hora": 34,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,22 +17,22 @@
    "Mvrk x lume"
   ],
   [
-   "kick:davooxeneize",
-   5,
-   "14:42",
-   "xd"
-  ],
-  [
    "kick:coscu",
-   4,
+   5,
    "15:09",
    "aaaa"
   ],
   [
    "auronplay",
-   3,
+   4,
    "14:41",
    "AURON REACCIONA a MBAPPÉ CONTESTANDO a X"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "14:50",
+   "ultima pregunta"
   ]
  ]
 }
