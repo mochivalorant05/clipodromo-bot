@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-02T19:55+00:00",
- "clips_ultima_hora": 142,
+ "hora": "2026-12-02T20:00+00:00",
+ "clips_ultima_hora": 121,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   205,
+   206,
    "19:31",
    "EL COCASSSSSSSSSSSSSSSSSSSSSSSSSSS"
   ],
@@ -18,21 +18,21 @@
   ],
   [
    "illojuan",
-   45,
+   47,
    "19:39",
    "pin pam"
   ],
   [
    "illojuan",
-   30,
-   "19:39",
+   32,
+   "19:44",
    "buena"
   ],
   [
-   "rubius",
-   20,
-   "19:32",
-   "LUCIA AIM BOT"
+   "illojuan",
+   31,
+   "19:39",
+   "buena"
   ]
  ]
 }
