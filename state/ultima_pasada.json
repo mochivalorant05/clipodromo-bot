@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-02T00:02+00:00",
- "clips_ultima_hora": 134,
+ "hora": "2026-12-02T00:07+00:00",
+ "clips_ultima_hora": 146,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:zeko",
-   61,
-   "23:37",
-   "Q mierda hace "
-  ],
   [
    "rubius",
    27,
@@ -23,16 +17,22 @@
    "STICKER LA COMARCA!!"
   ],
   [
-   "kick:coker",
-   12,
-   "23:34",
-   "una pinta "
-  ],
-  [
    "kick:goncho",
    10,
    "23:48",
    "nuevo roster top globales"
+  ],
+  [
+   "kick:goncho",
+   7,
+   "23:41",
+   "opinion del coco"
+  ],
+  [
+   "rubius",
+   6,
+   "23:46",
+   "C4 FAIL"
   ]
  ]
 }
