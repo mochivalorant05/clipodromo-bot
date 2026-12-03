@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T07:59+00:00",
- "clips_ultima_hora": 16,
+ "hora": "2026-12-03T08:04+00:00",
+ "clips_ultima_hora": 19,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,12 +9,6 @@
    9,
    "07:52",
    "JUANI MARAVILLA"
-  ],
-  [
-   "elxokas",
-   2,
-   "07:20",
-   "TALENTOS Y ROTACIÓN pvp"
   ],
   [
    "kick:davooxeneize",
@@ -33,6 +27,12 @@
    1,
    "07:41",
    "duende"
+  ],
+  [
+   "aldo_geo",
+   1,
+   "07:39",
+   "sonidos"
   ]
  ]
 }
