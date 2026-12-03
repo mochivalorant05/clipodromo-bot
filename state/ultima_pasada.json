@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T15:34+00:00",
- "clips_ultima_hora": 54,
+ "hora": "2026-12-03T15:39+00:00",
+ "clips_ultima_hora": 55,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,27 +12,27 @@
   ],
   [
    "kick:westcol",
+   5,
+   "15:13",
+   "NO SE VAYA A CAER CAMARAMAN"
+  ],
+  [
+   "kick:westcol",
    4,
    "15:15",
    "WOW, YA ESO ES MUY LOCO"
   ],
   [
-   "kick:westcol",
-   3,
-   "15:13",
-   "NO SE VAYA A CAER CAMARAMAN"
+   "illojuan",
+   2,
+   "15:22",
+   "?"
   ],
   [
    "peereira7",
    2,
    "15:14",
    "me lee"
-  ],
-  [
-   "peereira7",
-   2,
-   "15:05",
-   "tren"
   ]
  ]
 }
