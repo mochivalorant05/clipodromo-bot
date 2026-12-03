@@ -1,16 +1,14 @@
 {
- "hora": "2026-12-03T12:26+00:00",
+ "hora": "2026-12-03T12:31+00:00",
  "clips_ultima_hora": 22,
  "virales_nuevos": 0,
- "errores": [
-  "kick momo: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/li"
- ],
+ "errores": [],
  "mas_vistos": [
   [
-   "illojuan",
+   "peereira7",
    2,
-   "11:56",
-   "garage"
+   "12:20",
+   "rey leon"
   ],
   [
    "auronplay",
@@ -21,7 +19,7 @@
   [
    "illojuan",
    1,
-   "11:59",
+   "12:03",
    "."
   ],
   [
