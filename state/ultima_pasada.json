@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-03T08:49+00:00",
- "clips_ultima_hora": 21,
+ "hora": "2026-12-03T08:54+00:00",
+ "clips_ultima_hora": 17,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "auronplay",
-   1,
-   "08:34",
-   "LOVE THE MICRO"
-  ],
   [
    "auronplay",
    1,
@@ -17,21 +11,27 @@
    "A50X AGAIN"
   ],
   [
+   "auronplay",
+   1,
+   "08:34",
+   "LOVE THE MICRO"
+  ],
+  [
+   "aldo_geo",
+   1,
+   "08:21",
+   "ooc coco jejej"
+  ],
+  [
+   "aldo_geo",
+   1,
+   "08:33",
+   "."
+  ],
+  [
    "aldo_geo",
    1,
    "08:39",
-   "."
-  ],
-  [
-   "aldo_geo",
-   1,
-   "08:37",
-   "."
-  ],
-  [
-   "aldo_geo",
-   1,
-   "08:38",
    "."
   ]
  ]
