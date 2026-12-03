@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-03T00:57+00:00",
- "clips_ultima_hora": 115,
+ "hora": "2026-12-03T01:02+00:00",
+ "clips_ultima_hora": 120,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   41,
-   "00:24",
-   "''DECIDNOS COMO SE OYE PORFAVOR''"
-  ],
   [
    "kick:coscu",
    24,
@@ -17,22 +11,28 @@
    "balduuuuuu la Eeeeeeeeeeee"
   ],
   [
-   "kick:lacobraaa",
-   8,
-   "00:30",
-   "cobra que raro estas"
-  ],
-  [
-   "peereira7",
+   "kick:westcol",
    6,
-   "00:26",
-   "interferencia"
+   "00:57",
+   "jhb"
   ],
   [
    "kick:coscu",
    6,
    "00:39",
    "BALDU GOAT"
+  ],
+  [
+   "kick:goncho",
+   5,
+   "00:47",
+   "a"
+  ],
+  [
+   "kick:coscu",
+   5,
+   "00:42",
+   "el gran patriarca"
   ]
  ]
 }
