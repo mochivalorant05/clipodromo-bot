@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-03T18:51+00:00",
- "clips_ultima_hora": 94,
+ "hora": "2026-12-03T18:56+00:00",
+ "clips_ultima_hora": 107,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:westcol",
-   4,
-   "18:24",
-   "ggg"
-  ],
   [
    "knekro",
    3,
@@ -27,6 +21,12 @@
    3,
    "18:34",
    "West muestra nuevo tema"
+  ],
+  [
+   "illojuan",
+   2,
+   "18:39",
+   "¿Que te hace feliz?"
   ],
   [
    "illojuan",
