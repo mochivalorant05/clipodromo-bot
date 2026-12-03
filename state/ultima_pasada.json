@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-03T05:02+00:00",
- "clips_ultima_hora": 80,
+ "hora": "2026-12-03T05:07+00:00",
+ "clips_ultima_hora": 86,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   24,
+   26,
    "04:51",
    "Fin Gangathon"
+  ],
+  [
+   "thegrefg",
+   23,
+   "04:55",
+   "y voló"
   ],
   [
    "auronplay",
@@ -27,12 +33,6 @@
    3,
    "04:42",
    "fin"
-  ],
-  [
-   "kick:lacobraaa",
-   3,
-   "04:52",
-   "freige"
   ]
  ]
 }
