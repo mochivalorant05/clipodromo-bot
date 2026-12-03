@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-03T09:54+00:00",
- "clips_ultima_hora": 12,
+ "hora": "2026-12-03T09:59+00:00",
+ "clips_ultima_hora": 16,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:agusneta",
-   3,
-   "09:28",
-   "agusneta"
-  ],
   [
    "kick:westcol",
    2,
@@ -25,13 +19,19 @@
   [
    "illojuan",
    1,
+   "09:54",
+   "spanish teacher"
+  ],
+  [
+   "illojuan",
+   1,
    "09:35",
    "Como ligar"
   ],
   [
    "peereira7",
    1,
-   "09:32",
+   "09:55",
    "🟥EL MEJOR STREAMER🟥GANGATHON I🟥DIA 29🟥TE"
   ]
  ]
