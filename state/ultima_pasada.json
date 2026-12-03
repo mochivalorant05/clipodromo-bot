@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-03T15:19+00:00",
- "clips_ultima_hora": 51,
+ "hora": "2026-12-03T15:24+00:00",
+ "clips_ultima_hora": 52,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   3,
+   6,
    "14:58",
    "rr"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "15:15",
+   "WOW, YA ESO ES MUY LOCO"
   ],
   [
    "kick:westcol",
@@ -17,22 +23,16 @@
    "NO SE VAYA A CAER CAMARAMAN"
   ],
   [
-   "illojuan",
-   2,
-   "14:46",
-   "¿Qué idioma es? IlloJuan y el menú de la"
-  ],
-  [
    "peereira7",
    2,
    "15:05",
    "tren"
   ],
   [
-   "kick:westcol",
-   2,
-   "14:53",
-   "west opina del El Xokas"
+   "auronplay",
+   1,
+   "15:03",
+   ":v..."
   ]
  ]
 }
