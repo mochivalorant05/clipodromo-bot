@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T18:41+00:00",
- "clips_ultima_hora": 82,
+ "hora": "2026-12-03T18:46+00:00",
+ "clips_ultima_hora": 98,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,22 +17,22 @@
    "Un saludo a Pedro"
   ],
   [
+   "baitybait",
+   3,
+   "18:29",
+   "Baity motivacional"
+  ],
+  [
    "kick:westcol",
    3,
    "18:34",
    "West muestra nuevo tema"
   ],
   [
-   "illojuan",
-   2,
-   "18:20",
-   "juan"
-  ],
-  [
-   "illojuan",
-   2,
-   "18:27",
-   "VOY"
+   "kick:westcol",
+   3,
+   "18:24",
+   "ggg"
   ]
  ]
 }
