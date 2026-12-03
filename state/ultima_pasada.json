@@ -1,24 +1,18 @@
 {
- "hora": "2026-12-03T23:45+00:00",
- "clips_ultima_hora": 132,
+ "hora": "2026-12-03T23:50+00:00",
+ "clips_ultima_hora": 108,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   248,
-   "23:20",
-   "dale martoooo"
-  ],
-  [
-   "kick:coscu",
-   146,
+   148,
    "23:29",
    "baldu oner"
   ],
   [
    "kick:bananirou",
-   68,
+   71,
    "23:21",
    "nate god"
   ],
@@ -33,6 +27,12 @@
    51,
    "23:22",
    "respect"
+  ],
+  [
+   "illojuan",
+   7,
+   "23:24",
+   "que shusto jjjjj"
   ]
  ]
 }
