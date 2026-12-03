@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T02:20+00:00",
- "clips_ultima_hora": 104,
+ "hora": "2026-12-03T02:25+00:00",
+ "clips_ultima_hora": 124,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -13,26 +13,26 @@
   [
    "kick:westcol",
    3,
-   "01:57",
-   "final de stream"
+   "02:23",
+   "dasd"
+  ],
+  [
+   "kick:coscu",
+   3,
+   "02:23",
+   "cuanto gana coscu en 1 dia"
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "02:17",
+   "AAA"
   ],
   [
    "kick:davooxeneize",
    2,
    "02:13",
    "riqueeelmeee riqueeelmeee"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "02:06",
-   "romi"
-  ],
-  [
-   "kick:lacobraaa",
-   2,
-   "02:10",
-   "dgsdgsd"
   ]
  ]
 }
