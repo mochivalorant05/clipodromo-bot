@@ -1,21 +1,9 @@
 {
- "hora": "2026-12-03T07:37+00:00",
- "clips_ultima_hora": 26,
+ "hora": "2026-12-03T07:42+00:00",
+ "clips_ultima_hora": 15,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "aldo_geo",
-   6,
-   "07:03",
-   "XD"
-  ],
-  [
-   "peereira7",
-   6,
-   "07:07",
-   "CENIZA VAR"
-  ],
   [
    "peereira7",
    3,
@@ -33,6 +21,18 @@
    2,
    "07:10",
    "Talentos xokas sutileza"
+  ],
+  [
+   "auronplay",
+   1,
+   "07:18",
+   "🚨 !DROPS ON 🌴 ADIVINA QUÉ VAMOS A JUGAR "
+  ],
+  [
+   "aldo_geo",
+   1,
+   "07:10",
+   "MIÉRCOLES CON M DE MÁS ACCIÓN Y MÁS DIVE"
   ]
  ]
 }
