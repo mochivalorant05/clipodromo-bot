@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T03:00+00:00",
- "clips_ultima_hora": 77,
+ "hora": "2026-12-03T03:05+00:00",
+ "clips_ultima_hora": 86,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,6 +11,18 @@
    "1 sec"
   ],
   [
+   "kick:davooxeneize",
+   6,
+   "03:02",
+   "tenes que cerrar el stream"
+  ],
+  [
+   "kick:davooxeneize",
+   6,
+   "02:52",
+   "LIBERKUKA"
+  ],
+  [
    "vegetta777",
    4,
    "02:30",
@@ -19,20 +31,8 @@
   [
    "kick:westcol",
    4,
-   "02:49",
-   "."
-  ],
-  [
-   "kick:westcol",
-   4,
-   "02:50",
-   "en los parches hay mucha prostituta"
-  ],
-  [
-   "kick:westcol",
-   4,
-   "02:43",
-   "Colab con gef"
+   "02:57",
+   "Westcol se cansa y le canta la tabla a l"
   ]
  ]
 }
