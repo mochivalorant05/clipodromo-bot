@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-03T11:06+00:00",
+ "hora": "2026-12-03T11:11+00:00",
  "clips_ultima_hora": 18,
  "virales_nuevos": 0,
  "errores": [],
@@ -7,20 +7,14 @@
   [
    "auronplay",
    1,
-   "10:48",
-   "auron reacciona a cocoteo"
-  ],
-  [
-   "auronplay",
-   1,
    "10:52",
    "illojuan x badbunny"
   ],
   [
-   "illojuan",
+   "auronplay",
    1,
-   "10:40",
-   "Impresionante lo del fisico de lucía"
+   "10:48",
+   "auron reacciona a cocoteo"
   ],
   [
    "illojuan",
@@ -33,6 +27,12 @@
    1,
    "10:45",
    "Todo el mundo le mira el culo a lucía"
+  ],
+  [
+   "illojuan",
+   1,
+   "10:40",
+   "Impresionante lo del fisico de lucía"
   ]
  ]
 }
