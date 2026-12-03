@@ -1,9 +1,21 @@
 {
- "hora": "2026-12-03T19:01+00:00",
- "clips_ultima_hora": 103,
+ "hora": "2026-12-03T19:06+00:00",
+ "clips_ultima_hora": 115,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "illojuan",
+   27,
+   "18:55",
+   "se ma olvidao"
+  ],
+  [
+   "illojuan",
+   3,
+   "18:51",
+   "33"
+  ],
   [
    "illojuan",
    3,
@@ -17,22 +29,10 @@
    "qlo"
   ],
   [
-   "kick:westcol",
-   3,
-   "18:34",
-   "West muestra nuevo tema"
-  ],
-  [
    "juansguarnizo",
-   2,
-   "18:46",
-   "JUANIQUILACOPA BUILD BATTLE 3 🎅🎄 + GTA V"
-  ],
-  [
-   "vegetta777",
-   2,
-   "18:51",
-   "Le roban el COche  a Vegetta XD"
+   3,
+   "18:55",
+   "No esta Nia"
   ]
  ]
 }
