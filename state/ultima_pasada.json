@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-03T15:24+00:00",
- "clips_ultima_hora": 52,
+ "hora": "2026-12-03T15:29+00:00",
+ "clips_ultima_hora": 54,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   6,
+   8,
    "14:58",
    "rr"
+  ],
+  [
+   "vegetta777",
+   6,
+   "15:14",
+   "lo que pasa cuando eres bueno"
   ],
   [
    "kick:westcol",
@@ -27,12 +33,6 @@
    2,
    "15:05",
    "tren"
-  ],
-  [
-   "auronplay",
-   1,
-   "15:03",
-   ":v..."
   ]
  ]
 }
