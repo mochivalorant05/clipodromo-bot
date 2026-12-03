@@ -1,18 +1,24 @@
 {
- "hora": "2026-12-03T22:29+00:00",
- "clips_ultima_hora": 158,
+ "hora": "2026-12-03T22:34+00:00",
+ "clips_ultima_hora": 142,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   225,
+   233,
    "22:12",
    "jajkajdksjkad"
   ],
   [
+   "illojuan",
+   91,
+   "22:22",
+   "andrés chatgpt"
+  ],
+  [
    "kick:coscu",
-   59,
+   61,
    "22:11",
    "VAMOSSSS "
   ],
@@ -27,12 +33,6 @@
    37,
    "22:14",
    "a casa xixuxas"
-  ],
-  [
-   "kick:coscu",
-   36,
-   "22:11",
-   "xd"
   ]
  ]
 }
