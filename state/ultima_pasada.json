@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-03T00:47+00:00",
- "clips_ultima_hora": 115,
+ "hora": "2026-12-03T00:52+00:00",
+ "clips_ultima_hora": 98,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   69,
-   "00:10",
-   "+40 mins"
-  ],
   [
    "peereira7",
    41,
@@ -33,6 +27,12 @@
    6,
    "00:26",
    "interferencia"
+  ],
+  [
+   "kick:coscu",
+   6,
+   "00:39",
+   "BALDU GOAT"
   ]
  ]
 }
