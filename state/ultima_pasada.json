@@ -1,8 +1,10 @@
 {
- "hora": "2026-12-03T12:21+00:00",
- "clips_ultima_hora": 20,
+ "hora": "2026-12-03T12:26+00:00",
+ "clips_ultima_hora": 22,
  "virales_nuevos": 0,
- "errores": [],
+ "errores": [
+  "kick momo: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/li"
+ ],
  "mas_vistos": [
   [
    "illojuan",
@@ -19,8 +21,8 @@
   [
    "illojuan",
    1,
-   "12:08",
-   "QUEEE"
+   "11:59",
+   "."
   ],
   [
    "illojuan",
@@ -31,8 +33,8 @@
   [
    "illojuan",
    1,
-   "12:03",
-   "."
+   "12:08",
+   "QUEEE"
   ]
  ]
 }
