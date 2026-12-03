@@ -1,22 +1,20 @@
 {
- "hora": "2026-12-03T11:46+00:00",
- "clips_ultima_hora": 13,
+ "hora": "2026-12-03T11:51+00:00",
+ "clips_ultima_hora": 12,
  "virales_nuevos": 0,
- "errores": [
-  "kick duendepablo: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcu"
- ],
+ "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   13,
-   "11:19",
-   "CASTOR USA PROPULSOR"
+   "kick:brunenger",
+   10,
+   "11:36",
+   "🫦"
   ],
   [
    "kick:brunenger",
-   8,
-   "11:36",
-   "🫦"
+   6,
+   "11:48",
+   "eeee"
   ],
   [
    "kick:westcol",
