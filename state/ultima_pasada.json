@@ -1,9 +1,27 @@
 {
- "hora": "2026-12-03T03:50+00:00",
- "clips_ultima_hora": 81,
+ "hora": "2026-12-03T03:55+00:00",
+ "clips_ultima_hora": 86,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "peereira7",
+   79,
+   "03:42",
+   "1 seg"
+  ],
+  [
+   "peereira7",
+   10,
+   "03:44",
+   "2 seg...."
+  ],
+  [
+   "kick:westcol",
+   4,
+   "03:48",
+   "lo joden si juega gta"
+  ],
   [
    "juansguarnizo",
    3,
@@ -15,24 +33,6 @@
    3,
    "03:36",
    "..."
-  ],
-  [
-   "thegrefg",
-   2,
-   "03:21",
-   "Prueba Twitch MCP"
-  ],
-  [
-   "aldo_geo",
-   2,
-   "03:32",
-   "×2"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "03:42",
-   "BOCA CAMPEON DE LA COPA ARGENTINA POR GO"
   ]
  ]
 }
