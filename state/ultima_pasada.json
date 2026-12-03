@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-03T01:22+00:00",
- "clips_ultima_hora": 135,
+ "hora": "2026-12-03T01:27+00:00",
+ "clips_ultima_hora": 143,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "illojuan",
+   73,
+   "01:13",
+   "queee"
+  ],
   [
    "illojuan",
    47,
@@ -12,27 +18,21 @@
   ],
   [
    "kick:davooxeneize",
-   13,
-   "01:19",
-   "20 MINUTOS"
-  ],
-  [
-   "kick:lacobraaa",
-   4,
-   "01:10",
-   "Riqueleme"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "01:18",
-   "hacercolab"
+   11,
+   "01:26",
+   "DAVO FANTASMA"
   ],
   [
    "illojuan",
-   2,
-   "00:51",
-   "El Buscabugs lo hace denuevo"
+   8,
+   "01:14",
+   "ande va"
+  ],
+  [
+   "rubius",
+   3,
+   "00:59",
+   "sdfdsfds"
   ]
  ]
 }
