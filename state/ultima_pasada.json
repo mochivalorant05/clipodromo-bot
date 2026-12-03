@@ -1,14 +1,26 @@
 {
- "hora": "2026-12-03T07:12+00:00",
- "clips_ultima_hora": 48,
+ "hora": "2026-12-03T07:17+00:00",
+ "clips_ultima_hora": 51,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "peereira7",
+   5,
+   "07:07",
+   "CENIZA VAR"
+  ],
   [
    "kick:coscu",
    3,
    "06:59",
    "El lee sin del gran patriarca"
+  ],
+  [
+   "illojuan",
+   2,
+   "06:42",
+   "TRANQUILOS 🖐🏻 ESTABA DEPORTADO 🥀 EN MARR"
   ],
   [
    "kick:westcol",
@@ -21,18 +33,6 @@
    2,
    "07:00",
    "j"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "06:59",
-   "hb"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "06:56",
-   "y"
   ]
  ]
 }
