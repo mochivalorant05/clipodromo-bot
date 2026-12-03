@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-02T21:41:32.498887+00:00",
+ "hora": "2026-12-03T03:45:43.700997+00:00",
  "cuenta": {
   "data": {
    "account": {
@@ -18,12 +18,23 @@
     "edges": [
      {
       "node": {
+       "id": "6b10b0d8b5555591edadacb6",
+       "status": "sent",
+       "createdAt": "2026-12-02T23:59:20.126Z",
+       "sentAt": "2026-12-03T00:01:48.140Z",
+       "dueAt": "2026-12-02T23:59:20.211Z",
+       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7714860638383639847?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+       "error": null
+      }
+     },
+     {
+      "node": {
        "id": "6b1084f906e10dd98ffb3118",
        "status": "sent",
        "createdAt": "2026-12-02T20:52:09.148Z",
        "sentAt": "2026-12-02T20:53:52.842Z",
        "dueAt": "2026-12-02T20:52:09.547Z",
-       "externalLink": "https://tiktok.com/@elclipodromo/video/7714812431482064167",
+       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7714812431482064167?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
      },
@@ -34,7 +45,7 @@
        "createdAt": "2026-12-02T16:24:02.412Z",
        "sentAt": "2026-12-02T16:25:46.469Z",
        "dueAt": "2026-12-02T16:24:02.760Z",
-       "externalLink": "https://tiktok.com/@elclipodromo/video/7714743352347905313",
+       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7714743352347905313?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
      },
@@ -45,7 +56,7 @@
        "createdAt": "2026-12-01T14:48:20.724Z",
        "sentAt": "2026-12-01T14:50:04.546Z",
        "dueAt": "2026-12-01T14:48:20.862Z",
-       "externalLink": "https://tiktok.com/@elclipodromo/video/7714347589377805601",
+       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7714347589377805601?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
      },
@@ -56,7 +67,7 @@
        "createdAt": "2026-12-01T06:00:21.738Z",
        "sentAt": "2026-12-01T06:01:10.335Z",
        "dueAt": "2026-12-01T06:00:22.022Z",
-       "externalLink": "https://tiktok.com/@elclipodromo/video/7714211491825732903",
+       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7714211491825732903?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
      },
@@ -67,7 +78,7 @@
        "createdAt": "2026-12-01T03:45:25.191Z",
        "sentAt": "2026-12-01T03:47:08.612Z",
        "dueAt": "2026-12-01T03:45:25.245Z",
-       "externalLink": "https://tiktok.com/@elclipodromo/video/7714176536919739681",
+       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7714176536919739681?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
      },
@@ -78,7 +89,7 @@
        "createdAt": "2026-11-29T22:56:30.804Z",
        "sentAt": "2026-11-29T22:58:14.384Z",
        "dueAt": "2026-11-29T22:56:30.867Z",
-       "externalLink": "https://tiktok.com/@elclipodromo/video/7713731219178917159",
+       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7713731219178917159?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
      },
@@ -89,7 +100,7 @@
        "createdAt": "2026-11-29T20:35:29.188Z",
        "sentAt": "2026-11-29T20:37:12.981Z",
        "dueAt": "2026-11-29T20:35:29.300Z",
-       "externalLink": "https://tiktok.com/@elclipodromo/video/7713694876625374503",
+       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7713694876625374503?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
      },
@@ -171,17 +182,6 @@
        "externalLink": "https://www.tiktok.com/@elclipodromo/video/7711888817153740065?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
        "error": null
       }
-     },
-     {
-      "node": {
-       "id": "6b051412f0d7b1e0deb05405",
-       "status": "sent",
-       "createdAt": "2026-11-24T04:35:30.724Z",
-       "sentAt": "2026-11-24T04:37:15.013Z",
-       "dueAt": "2026-11-24T04:35:30.795Z",
-       "externalLink": "https://www.tiktok.com/@elclipodromo/video/7711591935596694817?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-       "error": null
-      }
      }
     ]
    }
@@ -202,6 +202,17 @@
   "data": {
    "posts": {
     "edges": [
+     {
+      "node": {
+       "id": "6b10b0e29016108ad106ce5a",
+       "status": "sent",
+       "createdAt": "2026-12-02T23:59:30.608Z",
+       "sentAt": "2026-12-03T00:00:34.984Z",
+       "dueAt": "2026-12-02T23:59:30.683Z",
+       "externalLink": "https://www.instagram.com/reel/DgdynUdTDoW/",
+       "error": null
+      }
+     },
      {
       "node": {
        "id": "6b10850447e8bd84c276242f",
@@ -373,19 +384,6 @@
         "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
        }
       }
-     },
-     {
-      "node": {
-       "id": "6b05141d9a4bd32ca3f36d78",
-       "status": "error",
-       "createdAt": "2026-11-24T04:35:41.280Z",
-       "sentAt": null,
-       "dueAt": "2026-11-24T04:35:41.422Z",
-       "externalLink": null,
-       "error": {
-        "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
-       }
-      }
      }
     ]
    }
@@ -406,6 +404,17 @@
   "data": {
    "posts": {
     "edges": [
+     {
+      "node": {
+       "id": "6b10b0ed6842936700b30c00",
+       "status": "sent",
+       "createdAt": "2026-12-02T23:59:41.093Z",
+       "sentAt": "2026-12-02T23:59:43.353Z",
+       "dueAt": "2026-12-02T23:59:41.147Z",
+       "externalLink": "https://www.youtube.com/shorts/h6O-hZvt_wE",
+       "error": null
+      }
+     },
      {
       "node": {
        "id": "6b10850eb6b3a83225b3a640",
@@ -559,17 +568,6 @@
        "sentAt": "2026-11-24T04:35:44.799Z",
        "dueAt": "2026-11-24T04:35:42.949Z",
        "externalLink": "https://www.youtube.com/shorts/VXTYJAVu63U",
-       "error": null
-      }
-     },
-     {
-      "node": {
-       "id": "6b04c99607fee37ee60dc278",
-       "status": "sent",
-       "createdAt": "2026-11-23T23:17:42.147Z",
-       "sentAt": "2026-11-23T23:17:43.670Z",
-       "dueAt": "2026-11-23T23:17:42.208Z",
-       "externalLink": "https://www.youtube.com/shorts/EMIXPXPVsG4",
        "error": null
       }
      }
