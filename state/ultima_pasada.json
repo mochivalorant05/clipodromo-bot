@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-03T07:22+00:00",
- "clips_ultima_hora": 42,
+ "hora": "2026-12-03T07:27+00:00",
+ "clips_ultima_hora": 40,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "aldo_geo",
+   6,
+   "07:03",
+   "XD"
+  ],
   [
    "peereira7",
    6,
@@ -11,10 +17,10 @@
    "CENIZA VAR"
   ],
   [
-   "aldo_geo",
+   "kick:westcol",
    3,
-   "07:03",
-   "XD"
+   "07:00",
+   "j"
   ],
   [
    "kick:coscu",
@@ -27,12 +33,6 @@
    2,
    "07:10",
    "Talentos xokas sutileza"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "07:02",
-   "jhu"
   ]
  ]
 }
