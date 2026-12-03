@@ -1,8 +1,10 @@
 {
- "hora": "2026-12-03T12:41+00:00",
- "clips_ultima_hora": 18,
+ "hora": "2026-12-03T12:46+00:00",
+ "clips_ultima_hora": 19,
  "virales_nuevos": 0,
- "errores": [],
+ "errores": [
+  "kick santutu: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c"
+ ],
  "mas_vistos": [
   [
    "peereira7",
