@@ -1,18 +1,12 @@
 {
- "hora": "2026-12-03T06:37+00:00",
- "clips_ultima_hora": 52,
+ "hora": "2026-12-03T06:42+00:00",
+ "clips_ultima_hora": 42,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:davooxeneize",
-   18,
-   "06:11",
-   "Davo bardea a la cobra "
-  ],
-  [
    "thegrefg",
-   3,
+   8,
    "06:15",
    "notificación"
   ],
@@ -29,10 +23,16 @@
    "fshsjd"
   ],
   [
-   "kick:lacobraaa",
-   2,
-   "06:11",
-   "meme 57 y 80"
+   "illojuan",
+   1,
+   "06:29",
+   "El illojuan queriendo ayudar. El illo en"
+  ],
+  [
+   "illojuan",
+   1,
+   "06:31",
+   "xDDDDDD"
   ]
  ]
 }
