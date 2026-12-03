@@ -1,26 +1,14 @@
 {
- "hora": "2026-12-03T07:07+00:00",
- "clips_ultima_hora": 50,
+ "hora": "2026-12-03T07:12+00:00",
+ "clips_ultima_hora": 48,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   45,
-   "06:34",
-   "LES PILLAN HACIENDOSE UNA GAYOLA?"
-  ],
-  [
-   "thegrefg",
-   10,
-   "06:39",
-   "EL TIMING:"
-  ],
-  [
-   "illojuan",
+   "kick:coscu",
    3,
-   "06:31",
-   "xDDDDDD"
+   "06:59",
+   "El lee sin del gran patriarca"
   ],
   [
    "kick:westcol",
@@ -33,6 +21,18 @@
    2,
    "07:00",
    "j"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "06:59",
+   "hb"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "06:56",
+   "y"
   ]
  ]
 }
