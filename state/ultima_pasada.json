@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T08:04+00:00",
- "clips_ultima_hora": 19,
+ "hora": "2026-12-03T08:09+00:00",
+ "clips_ultima_hora": 23,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,28 +11,28 @@
    "JUANI MARAVILLA"
   ],
   [
+   "aldo_geo",
+   2,
+   "07:55",
+   "."
+  ],
+  [
    "kick:davooxeneize",
    2,
    "07:57",
    "davo reacciona"
   ],
   [
-   "aldo_geo",
+   "juansguarnizo",
    1,
-   "07:40",
-   "minion"
+   "08:06",
+   "preguntando"
   ],
   [
    "aldo_geo",
    1,
-   "07:41",
-   "duende"
-  ],
-  [
-   "aldo_geo",
-   1,
-   "07:39",
-   "sonidos"
+   "07:48",
+   "."
   ]
  ]
 }
