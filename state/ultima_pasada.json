@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T01:02+00:00",
- "clips_ultima_hora": 120,
+ "hora": "2026-12-03T01:07+00:00",
+ "clips_ultima_hora": 125,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,12 +9,6 @@
    24,
    "00:39",
    "balduuuuuu la Eeeeeeeeeeee"
-  ],
-  [
-   "kick:westcol",
-   6,
-   "00:57",
-   "jhb"
   ],
   [
    "kick:coscu",
@@ -33,6 +27,12 @@
    5,
    "00:42",
    "el gran patriarca"
+  ],
+  [
+   "kick:westcol",
+   4,
+   "01:01",
+   "´d"
   ]
  ]
 }
