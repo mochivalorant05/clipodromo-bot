@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-03T08:34+00:00",
- "clips_ultima_hora": 21,
+ "hora": "2026-12-03T08:39+00:00",
+ "clips_ultima_hora": 25,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "auronplay",
+   1,
+   "08:34",
+   "LOVE THE MICRO"
+  ],
   [
    "auronplay",
    1,
@@ -13,26 +19,20 @@
   [
    "aldo_geo",
    1,
-   "08:21",
-   "ooc coco jejej"
+   "08:05",
+   "MIÉRCOLES CON M DE MÁS ACCIÓN Y MÁS DIVE"
+  ],
+  [
+   "aldo_geo",
+   1,
+   "08:07",
+   "MIÉRCOLES CON M DE MÁS ACCIÓN Y MÁS DIVE"
   ],
   [
    "aldo_geo",
    1,
    "08:04",
    "MIÉRCOLES CON M DE MÁS ACCIÓN Y MÁS DIVE"
-  ],
-  [
-   "aldo_geo",
-   1,
-   "08:02",
-   "."
-  ],
-  [
-   "aldo_geo",
-   1,
-   "08:02",
-   "rida"
   ]
  ]
 }
