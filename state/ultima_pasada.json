@@ -1,14 +1,14 @@
 {
- "hora": "2026-12-03T03:40+00:00",
- "clips_ultima_hora": 80,
+ "hora": "2026-12-03T03:45+00:00",
+ "clips_ultima_hora": 88,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:lacobraaa",
-   7,
-   "03:11",
-   "Gordo mercenario"
+   "juansguarnizo",
+   3,
+   "03:23",
+   "xd"
   ],
   [
    "kick:davooxeneize",
@@ -23,16 +23,16 @@
    "Prueba Twitch MCP"
   ],
   [
-   "kick:westcol",
-   2,
-   "03:37",
-   "LA POESIA DE LEANDRO MATANDO AJAJAJ "
-  ],
-  [
-   "kick:westcol",
+   "aldo_geo",
    2,
    "03:32",
-   "tienen que escuchar el tema como 20 vece"
+   "×2"
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "03:42",
+   "BOCA CAMPEON DE LA COPA ARGENTINA POR GO"
   ]
  ]
 }
