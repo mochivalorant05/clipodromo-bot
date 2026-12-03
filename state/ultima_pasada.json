@@ -1,9 +1,9 @@
 {
- "hora": "2026-12-03T11:41+00:00",
- "clips_ultima_hora": 11,
+ "hora": "2026-12-03T11:46+00:00",
+ "clips_ultima_hora": 13,
  "virales_nuevos": 0,
  "errores": [
-  "kick mernuel: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c"
+  "kick duendepablo: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcu"
  ],
  "mas_vistos": [
   [
@@ -14,7 +14,7 @@
   ],
   [
    "kick:brunenger",
-   5,
+   8,
    "11:36",
    "🫦"
   ],
