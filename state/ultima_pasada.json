@@ -1,26 +1,20 @@
 {
- "hora": "2026-12-03T23:35+00:00",
- "clips_ultima_hora": 114,
+ "hora": "2026-12-03T23:40+00:00",
+ "clips_ultima_hora": 116,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   244,
+   246,
    "23:20",
    "dale martoooo"
   ],
   [
    "kick:coscu",
-   145,
+   146,
    "23:29",
    "baldu oner"
-  ],
-  [
-   "nissaxter",
-   92,
-   "23:06",
-   "MODO LOCURA 🤪"
   ],
   [
    "kick:bananirou",
@@ -30,9 +24,15 @@
   ],
   [
    "kick:coscu",
-   62,
+   65,
    "23:22",
    "RESPECT"
+  ],
+  [
+   "kick:coscu",
+   50,
+   "23:22",
+   "respect"
   ]
  ]
 }
