@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T05:52+00:00",
- "clips_ultima_hora": 60,
+ "hora": "2026-12-03T05:57+00:00",
+ "clips_ultima_hora": 65,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    31,
    "05:21",
    "gordo al agua"
+  ],
+  [
+   "thegrefg",
+   15,
+   "05:44",
+   "MIRA ESTA CURVA"
   ],
   [
    "thegrefg",
@@ -27,12 +33,6 @@
    3,
    "05:36",
    "siempre va a resivir a gef y consejo"
-  ],
-  [
-   "peereira7",
-   2,
-   "05:21",
-   "Por Saray y Alejandra"
   ]
  ]
 }
