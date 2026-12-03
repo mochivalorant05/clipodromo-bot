@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T00:32+00:00",
- "clips_ultima_hora": 86,
+ "hora": "2026-12-03T00:37+00:00",
+ "clips_ultima_hora": 93,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    69,
    "00:10",
    "+40 mins"
+  ],
+  [
+   "peereira7",
+   39,
+   "00:24",
+   "''DECIDNOS COMO SE OYE PORFAVOR''"
   ],
   [
    "illojuan",
@@ -27,12 +33,6 @@
    8,
    "00:30",
    "cobra que raro estas"
-  ],
-  [
-   "rubius",
-   4,
-   "00:01",
-   "RUBIUS 4"
   ]
  ]
 }
