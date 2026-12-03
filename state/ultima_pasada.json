@@ -1,20 +1,20 @@
 {
- "hora": "2026-12-03T03:35+00:00",
- "clips_ultima_hora": 94,
+ "hora": "2026-12-03T03:40+00:00",
+ "clips_ultima_hora": 80,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "peereira7",
-   20,
-   "03:00",
-   "melodia"
-  ],
-  [
    "kick:lacobraaa",
-   6,
+   7,
    "03:11",
    "Gordo mercenario"
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "03:36",
+   "..."
   ],
   [
    "thegrefg",
@@ -23,16 +23,16 @@
    "Prueba Twitch MCP"
   ],
   [
-   "peereira7",
+   "kick:westcol",
    2,
-   "03:07",
-   "lll"
+   "03:37",
+   "LA POESIA DE LEANDRO MATANDO AJAJAJ "
   ],
   [
-   "kick:davooxeneize",
+   "kick:westcol",
    2,
-   "03:20",
-   "edul vs tevez"
+   "03:32",
+   "tienen que escuchar el tema como 20 vece"
   ]
  ]
 }
