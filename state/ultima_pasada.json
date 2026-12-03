@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T04:35+00:00",
- "clips_ultima_hora": 89,
+ "hora": "2026-12-03T04:40+00:00",
+ "clips_ultima_hora": 81,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,28 +11,28 @@
    "GRAND THEFT AUTO"
   ],
   [
-   "kick:goncho",
-   25,
-   "04:06",
-   "jajaja"
-  ],
-  [
    "kick:davooxeneize",
    16,
    "04:22",
    "beef a la cobra"
   ],
   [
-   "kick:brunenger",
+   "kick:davooxeneize",
    6,
-   "04:07",
-   "CDCDD"
+   "04:37",
+   "joaco lopez "
   ],
   [
    "kick:goncho",
    5,
    "04:20",
    "JAJSJSJAJ"
+  ],
+  [
+   "kick:coscu",
+   4,
+   "04:31",
+   "jajajaja"
   ]
  ]
 }
