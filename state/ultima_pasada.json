@@ -1,20 +1,14 @@
 {
- "hora": "2026-12-03T06:02+00:00",
- "clips_ultima_hora": 54,
+ "hora": "2026-12-03T06:07+00:00",
+ "clips_ultima_hora": 58,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:davooxeneize",
-   18,
+   19,
    "05:57",
    "PREPARENSE CON POCHETTINO"
-  ],
-  [
-   "thegrefg",
-   15,
-   "05:42",
-   "VAMOS A NO TROLEAR"
   ],
   [
    "thegrefg",
@@ -23,16 +17,22 @@
    "MIRA ESTA CURVA"
   ],
   [
+   "thegrefg",
+   15,
+   "05:42",
+   "VAMOS A NO TROLEAR"
+  ],
+  [
+   "kick:davooxeneize",
+   6,
+   "06:06",
+   "...."
+  ],
+  [
    "kick:davooxeneize",
    4,
    "06:00",
    "joaco"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "05:36",
-   "siempre va a resivir a gef y consejo"
   ]
  ]
 }
