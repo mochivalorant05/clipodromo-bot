@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-03T04:30+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-12-03T04:35+00:00",
+ "clips_ultima_hora": 89,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "thegrefg",
-   33,
+   36,
    "04:15",
    "GRAND THEFT AUTO"
   ],
@@ -23,16 +23,16 @@
    "beef a la cobra"
   ],
   [
-   "kick:westcol",
-   6,
-   "04:04",
-   "clip"
-  ],
-  [
    "kick:brunenger",
    6,
    "04:07",
    "CDCDD"
+  ],
+  [
+   "kick:goncho",
+   5,
+   "04:20",
+   "JAJSJSJAJ"
   ]
  ]
 }
