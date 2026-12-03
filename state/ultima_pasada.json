@@ -1,12 +1,20 @@
 {
- "hora": "2026-12-03T13:21+00:00",
- "clips_ultima_hora": 28,
+ "hora": "2026-12-03T13:26+00:00",
+ "clips_ultima_hora": 31,
  "virales_nuevos": 0,
- "errores": [],
+ "errores": [
+  "kick zeko: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/li"
+ ],
  "mas_vistos": [
   [
+   "peereira7",
+   14,
+   "13:12",
+   "Calo mañanero media vuelta y a seguir du"
+  ],
+  [
    "kick:coscu",
-   13,
+   14,
    "13:02",
    "fjasklfjasdklf"
   ],
@@ -27,12 +35,6 @@
    1,
    "12:52",
    "564561"
-  ],
-  [
-   "martinciriook",
-   1,
-   "13:04",
-   "1"
   ]
  ]
 }
