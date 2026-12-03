@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-03T22:19+00:00",
- "clips_ultima_hora": 160,
+ "hora": "2026-12-03T22:24+00:00",
+ "clips_ultima_hora": 150,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   221,
+   225,
    "22:12",
    "jajkajdksjkad"
+  ],
+  [
+   "kick:coker",
+   62,
+   "21:56",
+   "perra perra"
   ],
   [
    "kick:coscu",
@@ -23,16 +29,10 @@
    "A CASA CHICHUCHAS VIEJO ZURDO HDP"
   ],
   [
-   "kick:coker",
-   39,
-   "21:56",
-   "perra perra"
-  ],
-  [
    "kick:coscu",
-   33,
-   "22:12",
-   "jajaj a casa xichuchas"
+   34,
+   "22:11",
+   "xd"
   ]
  ]
 }
