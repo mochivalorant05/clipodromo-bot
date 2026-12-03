@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T13:11+00:00",
- "clips_ultima_hora": 22,
+ "hora": "2026-12-03T13:16+00:00",
+ "clips_ultima_hora": 25,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,12 +9,6 @@
    13,
    "13:02",
    "fjasklfjasdklf"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "12:45",
-   "Apago"
   ],
   [
    "illojuan",
@@ -33,6 +27,12 @@
    1,
    "12:46",
    "xd"
+  ],
+  [
+   "rubius",
+   1,
+   "12:52",
+   "564561"
   ]
  ]
 }
