@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-03T08:19+00:00",
- "clips_ultima_hora": 27,
+ "hora": "2026-12-03T08:24+00:00",
+ "clips_ultima_hora": 24,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:lacobraaa",
-   12,
-   "07:52",
-   "JUANI MARAVILLA"
-  ],
   [
    "aldo_geo",
    2,
@@ -31,8 +25,14 @@
   [
    "aldo_geo",
    1,
-   "07:48",
+   "08:02",
    "."
+  ],
+  [
+   "aldo_geo",
+   1,
+   "08:10",
+   "MIÉRCOLES CON M DE MÁS ACCIÓN Y MÁS DIVE"
   ]
  ]
 }
