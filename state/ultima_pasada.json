@@ -1,24 +1,18 @@
 {
- "hora": "2026-12-03T20:29+00:00",
- "clips_ultima_hora": 140,
+ "hora": "2026-12-03T20:34+00:00",
+ "clips_ultima_hora": 104,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   179,
+   180,
    "20:12",
    "NAMIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII"
   ],
   [
-   "peereira7",
-   125,
-   "19:59",
-   "ES UN CACTUX"
-  ],
-  [
    "kick:coscu",
-   63,
+   64,
    "20:17",
    "DONDE JUGABAAAAAAAAAA"
   ],
@@ -33,6 +27,12 @@
    39,
    "20:15",
    "NAAAAAA MI LAPUTAQUETEPARIOOOOOOOOOOOOO"
+  ],
+  [
+   "kick:coscu",
+   23,
+   "20:12",
+   "AAAAAAAAAAAAAAAAAA"
   ]
  ]
 }
