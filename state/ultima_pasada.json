@@ -1,34 +1,32 @@
 {
- "hora": "2026-12-03T13:46+00:00",
- "clips_ultima_hora": 30,
+ "hora": "2026-12-03T13:54+00:00",
+ "clips_ultima_hora": 26,
  "virales_nuevos": 0,
- "errores": [
-  "kick westcol: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c"
- ],
+ "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   14,
-   "13:12",
-   "Calo mañanero media vuelta y a seguir du"
-  ],
-  [
-   "peereira7",
-   2,
-   "13:17",
-   "aaaaaaa"
-  ],
-  [
-   "peereira7",
-   2,
-   "13:10",
-   "locura"
-  ],
   [
    "peereira7",
    2,
    "13:39",
    "aliki"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "13:36",
+   "La ganga vs 100 mujeres"
+  ],
+  [
+   "rubius",
+   1,
+   "13:49",
+   "Jason siendo Jason"
+  ],
+  [
+   "rubius",
+   1,
+   "13:51",
+   "play"
   ],
   [
    "rubius",
