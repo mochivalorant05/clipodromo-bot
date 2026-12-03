@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T07:27+00:00",
- "clips_ultima_hora": 40,
+ "hora": "2026-12-03T07:32+00:00",
+ "clips_ultima_hora": 28,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,22 +17,22 @@
    "CENIZA VAR"
   ],
   [
-   "kick:westcol",
-   3,
-   "07:00",
-   "j"
-  ],
-  [
-   "kick:coscu",
-   3,
-   "06:59",
-   "El lee sin del gran patriarca"
-  ],
-  [
    "elxokas",
    2,
    "07:10",
    "Talentos xokas sutileza"
+  ],
+  [
+   "elxokas",
+   2,
+   "07:20",
+   "TALENTOS Y ROTACIÓN pvp"
+  ],
+  [
+   "auronplay",
+   1,
+   "07:18",
+   "🚨 !DROPS ON 🌴 ADIVINA QUÉ VAMOS A JUGAR "
   ]
  ]
 }
