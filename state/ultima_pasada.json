@@ -1,12 +1,18 @@
 {
- "hora": "2026-12-03T18:11+00:00",
- "clips_ultima_hora": 70,
+ "hora": "2026-12-03T18:16+00:00",
+ "clips_ultima_hora": 75,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   65,
+   71,
+   "18:03",
+   "Muertos"
+  ],
+  [
+   "peereira7",
+   66,
    "17:56",
    "BOMBA DE HIDRÓGENO"
   ],
@@ -23,14 +29,8 @@
    "explosion"
   ],
   [
-   "illojuan",
-   26,
-   "17:45",
-   "Hugiitopppp"
-  ],
-  [
    "peereira7",
-   26,
+   27,
    "17:55",
    "historico petard"
   ]
