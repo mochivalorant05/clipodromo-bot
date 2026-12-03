@@ -1,10 +1,8 @@
 {
- "hora": "2026-12-03T12:46+00:00",
- "clips_ultima_hora": 19,
+ "hora": "2026-12-03T12:51+00:00",
+ "clips_ultima_hora": 16,
  "virales_nuevos": 0,
- "errores": [
-  "kick santutu: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c"
- ],
+ "errores": [],
  "mas_vistos": [
   [
    "peereira7",
@@ -13,16 +11,10 @@
    "rey leon"
   ],
   [
-   "auronplay",
-   1,
-   "12:36",
-   "auron bailando"
-  ],
-  [
-   "auronplay",
-   1,
-   "12:38",
-   "temardo auron"
+   "kick:westcol",
+   2,
+   "12:45",
+   "Apago"
   ],
   [
    "auronplay",
@@ -31,10 +23,16 @@
    "conducción de auron"
   ],
   [
-   "illojuan",
+   "auronplay",
    1,
-   "12:12",
-   "Loro con papeles"
+   "12:46",
+   "xd"
+  ],
+  [
+   "auronplay",
+   1,
+   "12:36",
+   "auron bailando"
   ]
  ]
 }
