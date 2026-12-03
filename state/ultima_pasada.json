@@ -1,10 +1,8 @@
 {
- "hora": "2026-12-03T13:06+00:00",
- "clips_ultima_hora": 25,
+ "hora": "2026-12-03T13:11+00:00",
+ "clips_ultima_hora": 22,
  "virales_nuevos": 0,
- "errores": [
-  "kick coker: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/l"
- ],
+ "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
@@ -14,27 +12,27 @@
   ],
   [
    "kick:westcol",
-   2,
+   3,
    "12:45",
    "Apago"
+  ],
+  [
+   "illojuan",
+   2,
+   "12:57",
+   "concentracion"
+  ],
+  [
+   "auronplay",
+   1,
+   "12:40",
+   "conducción de auron"
   ],
   [
    "auronplay",
    1,
    "12:46",
    "xd"
-  ],
-  [
-   "auronplay",
-   1,
-   "12:36",
-   "auron bailando"
-  ],
-  [
-   "auronplay",
-   1,
-   "12:38",
-   "temardo auron"
   ]
  ]
 }
