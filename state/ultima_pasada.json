@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-03T18:36+00:00",
- "clips_ultima_hora": 83,
+ "hora": "2026-12-03T18:41+00:00",
+ "clips_ultima_hora": 82,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   110,
-   "18:03",
-   "Muertos"
-  ],
   [
    "peereira7",
    9,
@@ -17,22 +11,28 @@
    "PICADURA EN LA SELVA"
   ],
   [
-   "illojuan",
-   6,
-   "18:02",
-   "xd"
-  ],
-  [
-   "kick:westcol",
-   6,
-   "18:10",
-   "uff"
-  ],
-  [
    "knekro",
    5,
    "18:18",
    "Un saludo a Pedro"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "18:34",
+   "West muestra nuevo tema"
+  ],
+  [
+   "illojuan",
+   2,
+   "18:20",
+   "juan"
+  ],
+  [
+   "illojuan",
+   2,
+   "18:27",
+   "VOY"
   ]
  ]
 }
