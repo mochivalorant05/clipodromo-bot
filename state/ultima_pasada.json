@@ -1,9 +1,21 @@
 {
- "hora": "2026-12-03T09:59+00:00",
- "clips_ultima_hora": 16,
+ "hora": "2026-12-03T10:04+00:00",
+ "clips_ultima_hora": 18,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "peereira7",
+   2,
+   "09:52",
+   "Perfonmans"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "09:57",
+   "🐐"
+  ],
   [
    "kick:westcol",
    2,
@@ -13,26 +25,14 @@
   [
    "illojuan",
    1,
-   "09:46",
-   "Las motos están chetas"
-  ],
-  [
-   "illojuan",
-   1,
-   "09:54",
-   "spanish teacher"
-  ],
-  [
-   "illojuan",
-   1,
    "09:35",
    "Como ligar"
   ],
   [
-   "peereira7",
+   "illojuan",
    1,
-   "09:55",
-   "🟥EL MEJOR STREAMER🟥GANGATHON I🟥DIA 29🟥TE"
+   "09:46",
+   "Las motos están chetas"
   ]
  ]
 }
