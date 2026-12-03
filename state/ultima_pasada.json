@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T06:07+00:00",
- "clips_ultima_hora": 58,
+ "hora": "2026-12-03T06:12+00:00",
+ "clips_ultima_hora": 62,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,27 +12,27 @@
   ],
   [
    "thegrefg",
-   15,
+   16,
+   "05:42",
+   "VAMOS A NO TROLEAR"
+  ],
+  [
+   "thegrefg",
+   16,
    "05:44",
    "MIRA ESTA CURVA"
   ],
   [
-   "thegrefg",
+   "kick:davooxeneize",
    15,
-   "05:42",
-   "VAMOS A NO TROLEAR"
+   "06:11",
+   "Davo bardea a la cobra "
   ],
   [
    "kick:davooxeneize",
    6,
    "06:06",
    "...."
-  ],
-  [
-   "kick:davooxeneize",
-   4,
-   "06:00",
-   "joaco"
   ]
  ]
 }
