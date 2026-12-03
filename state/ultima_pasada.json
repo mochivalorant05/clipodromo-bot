@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-03T07:02+00:00",
- "clips_ultima_hora": 43,
+ "hora": "2026-12-03T07:07+00:00",
+ "clips_ultima_hora": 50,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,22 +17,22 @@
    "EL TIMING:"
   ],
   [
-   "kick:westcol",
-   5,
-   "06:37",
-   "opinion"
-  ],
-  [
    "illojuan",
    3,
    "06:31",
    "xDDDDDD"
   ],
   [
-   "kick:lacobraaa",
+   "kick:westcol",
    2,
-   "06:36",
-   "PALERMO"
+   "07:02",
+   "jhu"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "07:00",
+   "j"
   ]
  ]
 }
