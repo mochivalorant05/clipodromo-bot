@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-03T04:20+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-12-03T04:25+00:00",
+ "clips_ultima_hora": 85,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:goncho",
-   14,
+   20,
    "04:06",
    "jajaja"
+  ],
+  [
+   "kick:davooxeneize",
+   16,
+   "04:22",
+   "beef a la cobra"
   ],
   [
    "kick:westcol",
@@ -21,12 +27,6 @@
    4,
    "03:59",
    "GEF"
-  ],
-  [
-   "kick:davooxeneize",
-   3,
-   "04:15",
-   "davo humillando a gaston edul en publico"
   ],
   [
    "kick:westcol",
