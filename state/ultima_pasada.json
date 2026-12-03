@@ -1,8 +1,10 @@
 {
- "hora": "2026-12-03T11:36+00:00",
- "clips_ultima_hora": 13,
+ "hora": "2026-12-03T11:41+00:00",
+ "clips_ultima_hora": 11,
  "virales_nuevos": 0,
- "errores": [],
+ "errores": [
+  "kick mernuel: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c"
+ ],
  "mas_vistos": [
   [
    "peereira7",
@@ -11,28 +13,28 @@
    "CASTOR USA PROPULSOR"
   ],
   [
+   "kick:brunenger",
+   5,
+   "11:36",
+   "🫦"
+  ],
+  [
    "kick:westcol",
    3,
    "11:27",
    "mucha perra jajaja"
   ],
   [
-   "kick:westcol",
-   2,
-   "11:10",
-   "100 mujeres"
+   "illojuan",
+   1,
+   "11:26",
+   "loros"
   ],
   [
    "illojuan",
    1,
    "11:32",
    "selfie"
-  ],
-  [
-   "illojuan",
-   1,
-   "11:26",
-   "loros"
   ]
  ]
 }
