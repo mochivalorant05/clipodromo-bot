@@ -1,10 +1,8 @@
 {
- "hora": "2026-12-03T11:01+00:00",
- "clips_ultima_hora": 17,
+ "hora": "2026-12-03T11:06+00:00",
+ "clips_ultima_hora": 18,
  "virales_nuevos": 0,
- "errores": [
-  "kick duendepablo: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcu"
- ],
+ "errores": [],
  "mas_vistos": [
   [
    "auronplay",
@@ -21,8 +19,8 @@
   [
    "illojuan",
    1,
-   "10:32",
-   "Illojuan salva a un therian"
+   "10:40",
+   "Impresionante lo del fisico de lucía"
   ],
   [
    "illojuan",
