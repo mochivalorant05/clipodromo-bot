@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-04T23:15+00:00",
- "clips_ultima_hora": 59,
+ "hora": "2026-12-04T23:20+00:00",
+ "clips_ultima_hora": 53,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "paache_",
-   98,
-   "22:45",
-   "el mejor cambio de plano de la historia"
-  ],
   [
    "kick:coscu",
    47,
@@ -18,21 +12,27 @@
   ],
   [
    "kick:coscu",
-   13,
-   "22:50",
-   "JAJAJAJADE"
-  ],
-  [
-   "kick:coscu",
    6,
    "23:02",
    "Te la saco??"
   ],
   [
-   "peereira7",
+   "kick:goncho",
    2,
-   "22:45",
-   "gambas"
+   "23:06",
+   "ALTO GIL"
+  ],
+  [
+   "kick:coscu",
+   2,
+   "23:13",
+   "Baldu: te la saco?"
+  ],
+  [
+   "kick:coscu",
+   2,
+   "23:04",
+   "NAAAAJAKJKSJSK"
   ]
  ]
 }
