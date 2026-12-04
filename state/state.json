@@ -189,34 +189,20 @@
   }
  },
  "aprobados": 0,
- "cola": [
-  {
-   "id": "PatientEndearingPotBIRB-LyWtoqWJPggO0dRF",
-   "titulo": "w gordo",
-   "streamer": "Peereira7",
-   "login": "peereira7",
-   "juego": "Just Chatting",
-   "vistas": 248,
-   "edad_min": 12,
-   "cluster": 3,
-   "url_clip": "https://www.twitch.tv/peereira7/clip/PatientEndearingPotBIRB-LyWtoqWJPggO0dRF",
-   "creado": "2026-12-04T18:06:05.757721+00:00",
-   "plataforma": "twitch"
-  }
- ],
+ "cola": [],
  "esperando": {},
  "por_red": {
   "instagram": [
-   "2026-12-02T23:59:19.512931+00:00",
-   "2026-12-03T21:10:30.843830+00:00"
+   "2026-12-03T21:10:30.843830+00:00",
+   "2026-12-04T18:07:53.510726+00:00"
   ],
   "tiktok": [
-   "2026-12-02T23:59:19.512931+00:00",
-   "2026-12-03T21:10:30.843830+00:00"
+   "2026-12-03T21:10:30.843830+00:00",
+   "2026-12-04T18:07:53.510726+00:00"
   ],
   "youtube": [
-   "2026-12-02T23:59:19.512931+00:00",
-   "2026-12-03T21:10:30.843830+00:00"
+   "2026-12-03T21:10:30.843830+00:00",
+   "2026-12-04T18:07:53.510726+00:00"
   ]
  },
  "subidos": [
