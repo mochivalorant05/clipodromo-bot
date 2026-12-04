@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-04T22:28+00:00",
- "clips_ultima_hora": 71,
+ "hora": "2026-12-04T22:33+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   76,
+   91,
    "22:01",
    "W URKO Y OMAR MONTES"
   ],
@@ -15,12 +15,6 @@
    24,
    "22:11",
    "W EFECTILLO"
-  ],
-  [
-   "peereira7",
-   20,
-   "21:55",
-   "calvo fumando vaper"
   ],
   [
    "thegrefg",
@@ -33,6 +27,12 @@
    11,
    "22:12",
    "F oidos por culpa de gayola"
+  ],
+  [
+   "kick:spreen",
+   10,
+   "22:03",
+   "--"
   ]
  ]
 }
