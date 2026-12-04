@@ -1,14 +1,26 @@
 {
- "hora": "2026-12-04T00:10+00:00",
- "clips_ultima_hora": 123,
+ "hora": "2026-12-04T00:15+00:00",
+ "clips_ultima_hora": 144,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:zeko",
+   97,
+   "00:13",
+   "SE RESBALO CON SU PROPIA LENGUA"
+  ],
   [
    "peereira7",
    24,
    "23:43",
    "Fue la zapatilla de Chate 💨💨💨💨"
+  ],
+  [
+   "nissaxter",
+   13,
+   "23:57",
+   "simpdartsimp"
   ],
   [
    "kick:coscu",
@@ -21,18 +33,6 @@
    4,
    "23:41",
    "un poco mas y se la come"
-  ],
-  [
-   "peereira7",
-   3,
-   "23:55",
-   "chema?"
-  ],
-  [
-   "peereira7",
-   3,
-   "23:43",
-   "fue mi zapatilla"
   ]
  ]
 }
