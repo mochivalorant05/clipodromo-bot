@@ -1,9 +1,27 @@
 {
- "hora": "2026-12-04T06:38+00:00",
- "clips_ultima_hora": 29,
+ "hora": "2026-12-04T06:43+00:00",
+ "clips_ultima_hora": 27,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:davooxeneize",
+   3,
+   "06:41",
+   "101010"
+  ],
+  [
+   "juansguarnizo",
+   2,
+   "06:32",
+   "jajaja"
+  ],
+  [
+   "juansguarnizo",
+   2,
+   "06:31",
+   "jajaj"
+  ],
   [
    "kick:davooxeneize",
    2,
@@ -13,26 +31,8 @@
   [
    "illojuan",
    1,
-   "06:02",
-   "illojuan con Mandy"
-  ],
-  [
-   "illojuan",
-   1,
-   "06:08",
-   "El psicólogo de la seguridad social 😂"
-  ],
-  [
-   "juansguarnizo",
-   1,
-   "06:25",
-   "jajaj"
-  ],
-  [
-   "juansguarnizo",
-   1,
-   "06:32",
-   "jajaja"
+   "06:39",
+   "illojuan se encuentra una torttuga"
   ]
  ]
 }
