@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-04T19:11+00:00",
- "clips_ultima_hora": 28,
+ "hora": "2026-12-04T19:16+00:00",
+ "clips_ultima_hora": 32,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   50,
+   52,
    "18:55",
    "pache??"
   ],
@@ -15,12 +15,6 @@
    7,
    "18:52",
    "rosito"
-  ],
-  [
-   "kick:westcol",
-   3,
-   "18:45",
-   "5"
   ],
   [
    "illojuan",
@@ -33,6 +27,12 @@
    1,
    "19:09",
    "vcbv"
+  ],
+  [
+   "illojuan",
+   1,
+   "19:12",
+   "gn"
   ]
  ]
 }
