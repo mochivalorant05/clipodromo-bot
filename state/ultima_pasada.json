@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-04T01:25+00:00",
- "clips_ultima_hora": 122,
+ "hora": "2026-12-04T01:30+00:00",
+ "clips_ultima_hora": 112,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:coscu",
+   40,
+   "01:27",
+   "POR RYYYM DE NATE"
+  ],
   [
    "peereira7",
    15,
@@ -12,27 +18,21 @@
   ],
   [
    "kick:coscu",
-   11,
+   12,
    "01:10",
    "saltito feliz"
   ],
   [
-   "kick:davooxeneize",
-   8,
-   "01:03",
-   "JAJJAJAJAJ XENEIZE ORTIZ"
+   "kick:zeko",
+   7,
+   "01:23",
+   "W0LEADA HISTORICA SATÁNICA"
   ],
   [
    "kick:zeko",
    7,
    "01:16",
    "LMAO"
-  ],
-  [
-   "kick:davooxeneize",
-   6,
-   "01:18",
-   "oferton"
   ]
  ]
 }
