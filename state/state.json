@@ -3,7 +3,8 @@
   "kick:coscu:novod:0": "2026-12-02T16:22:25.663380+00:00",
   "90075649:novod:127": "2026-12-02T20:50:58.238260+00:00",
   "90075649:novod:251": "2026-12-02T23:57:34.965067+00:00",
-  "182714869:novod:1365": "2026-12-03T21:09:06.362513+00:00"
+  "182714869:novod:1365": "2026-12-03T21:09:06.362513+00:00",
+  "182714869:novod:284": "2026-12-04T18:06:05.757721+00:00"
  },
  "ids": {
   "agustin51": {
@@ -188,7 +189,21 @@
   }
  },
  "aprobados": 0,
- "cola": [],
+ "cola": [
+  {
+   "id": "PatientEndearingPotBIRB-LyWtoqWJPggO0dRF",
+   "titulo": "w gordo",
+   "streamer": "Peereira7",
+   "login": "peereira7",
+   "juego": "Just Chatting",
+   "vistas": 248,
+   "edad_min": 12,
+   "cluster": 3,
+   "url_clip": "https://www.twitch.tv/peereira7/clip/PatientEndearingPotBIRB-LyWtoqWJPggO0dRF",
+   "creado": "2026-12-04T18:06:05.757721+00:00",
+   "plataforma": "twitch"
+  }
+ ],
  "esperando": {},
  "por_red": {
   "instagram": [
@@ -206,14 +221,14 @@
  },
  "subidos": [
   {
-   "t": "2026-12-02T23:57:34.965067+00:00",
-   "login": "illojuan",
-   "vistas": 215
-  },
-  {
    "t": "2026-12-03T21:09:06.362513+00:00",
    "login": "peereira7",
    "vistas": 298
+  },
+  {
+   "t": "2026-12-04T18:06:05.757721+00:00",
+   "login": "peereira7",
+   "vistas": 248
   }
  ]
 }
