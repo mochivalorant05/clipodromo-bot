@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-04T08:45+00:00",
- "clips_ultima_hora": 5,
+ "hora": "2026-12-04T08:50+00:00",
+ "clips_ultima_hora": 3,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "aldo_geo",
-   1,
-   "08:33",
-   "Jason XD"
-  ],
   [
    "aldo_geo",
    1,
@@ -19,20 +13,14 @@
   [
    "aldo_geo",
    1,
+   "08:33",
+   "Jason XD"
+  ],
+  [
+   "aldo_geo",
+   1,
    "08:31",
-   "XDDDDD"
-  ],
-  [
-   "sirmaza",
-   1,
-   "08:10",
-   "xddd"
-  ],
-  [
-   "kick:zeko",
-   1,
-   "08:18",
-   "al agua"
+   "Lucía JAJAJAJAJAJ"
   ]
  ]
 }
