@@ -1,24 +1,24 @@
 {
- "hora": "2026-12-04T11:32+00:00",
- "clips_ultima_hora": 13,
+ "hora": "2026-12-04T11:37+00:00",
+ "clips_ultima_hora": 12,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:coscu",
-   24,
-   "11:07",
-   "cacique sos el uno clipazoooooo! "
-  ],
-  [
    "peereira7",
-   19,
+   20,
    "11:11",
    "calvo habla dewn"
   ],
   [
    "kick:coscu",
-   11,
+   19,
+   "11:31",
+   "jajajajajaja cacique que sustoooooooo!"
+  ],
+  [
+   "kick:coscu",
+   12,
    "11:30",
    "AY ME CAGUE TODO MAN"
   ],
@@ -30,9 +30,9 @@
   ],
   [
    "kick:coscu",
-   6,
-   "11:31",
-   "jajajajajaja cacique que sustoooooooo!"
+   3,
+   "11:07",
+   "DIveo malesal"
   ]
  ]
 }
