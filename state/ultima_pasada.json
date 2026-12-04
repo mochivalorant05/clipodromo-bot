@@ -1,20 +1,20 @@
 {
- "hora": "2026-12-04T09:05+00:00",
- "clips_ultima_hora": 8,
+ "hora": "2026-12-04T09:10+00:00",
+ "clips_ultima_hora": 6,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "illojuan",
    1,
-   "08:52",
-   "MOMO"
+   "08:58",
+   "que te hace feliz? quieres comer jumpers"
   ],
   [
    "illojuan",
    1,
-   "08:58",
-   "que te hace feliz? quieres comer jumpers"
+   "08:52",
+   "MOMO"
   ],
   [
    "djmariio",
@@ -23,16 +23,16 @@
    "bfd"
   ],
   [
-   "aldo_geo",
-   1,
-   "08:31",
-   "Lucía JAJAJAJAJAJ"
+   "kick:zeko",
+   0,
+   "09:04",
+   "naaaa"
   ],
   [
-   "aldo_geo",
-   1,
-   "08:33",
-   "Jason XD"
+   "kick:zeko",
+   0,
+   "09:04",
+   "kjj"
   ]
  ]
 }
