@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-04T05:28+00:00",
- "clips_ultima_hora": 39,
+ "hora": "2026-12-04T05:33+00:00",
+ "clips_ultima_hora": 37,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:davooxeneize",
-   5,
-   "05:12",
-   "NO COMPAREN A CARLOS TÉVEZ CON LA COBRA"
-  ],
   [
    "kick:davooxeneize",
    4,
@@ -33,6 +27,12 @@
    2,
    "05:16",
    "barcelona"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "05:10",
+   "SILENCIO QUE TENGO TOS"
   ]
  ]
 }
