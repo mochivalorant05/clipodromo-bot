@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-04T05:13+00:00",
- "clips_ultima_hora": 44,
+ "hora": "2026-12-04T05:18+00:00",
+ "clips_ultima_hora": 46,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:davooxeneize",
-   3,
-   "04:59",
-   "yo"
+   4,
+   "05:14",
+   "gouzijaja"
+  ],
+  [
+   "kick:davooxeneize",
+   4,
+   "05:12",
+   "NO COMPAREN A CARLOS TÉVEZ CON LA COBRA"
   ],
   [
    "kick:coscu",
@@ -19,20 +25,14 @@
   [
    "kick:davooxeneize",
    2,
-   "05:03",
-   "retiro"
-  ],
-  [
-   "kick:coscu",
-   2,
    "05:05",
-   "saked"
+   "a"
   ],
   [
-   "auronplay",
-   1,
-   "05:07",
-   "puñetazo purificador"
+   "kick:westcol",
+   2,
+   "05:10",
+   "SILENCIO QUE TENGO TOS"
   ]
  ]
 }
