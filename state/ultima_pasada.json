@@ -1,14 +1,26 @@
 {
- "hora": "2026-12-04T20:38+00:00",
- "clips_ultima_hora": 59,
+ "hora": "2026-12-04T20:43+00:00",
+ "clips_ultima_hora": 51,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "illojuan",
+   "peereira7",
+   4,
+   "20:32",
+   "hielo"
+  ],
+  [
+   "thegrefg",
+   3,
+   "20:28",
+   "f"
+  ],
+  [
+   "peereira7",
    2,
-   "20:00",
-   "acistada"
+   "20:33",
+   "50-50"
   ],
   [
    "peereira7",
@@ -21,18 +33,6 @@
    1,
    "20:33",
    "auron 0"
-  ],
-  [
-   "auronplay",
-   1,
-   "20:05",
-   "fg"
-  ],
-  [
-   "illojuan",
-   1,
-   "20:05",
-   "po muerto"
   ]
  ]
 }
