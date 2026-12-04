@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-04T04:37+00:00",
- "clips_ultima_hora": 53,
+ "hora": "2026-12-04T04:42+00:00",
+ "clips_ultima_hora": 51,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:davooxeneize",
-   6,
+   8,
    "04:14",
    "cumple Davo"
   ],
@@ -15,6 +15,12 @@
    4,
    "04:35",
    "xd"
+  ],
+  [
+   "deusamir",
+   3,
+   "04:17",
+   "F por Lucia"
   ],
   [
    "kick:davooxeneize",
@@ -27,12 +33,6 @@
    3,
    "04:32",
    "continuara..."
-  ],
-  [
-   "deusamir",
-   2,
-   "04:17",
-   "F por Lucia"
   ]
  ]
 }
