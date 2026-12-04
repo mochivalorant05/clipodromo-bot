@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-04T05:08+00:00",
- "clips_ultima_hora": 51,
+ "hora": "2026-12-04T05:13+00:00",
+ "clips_ultima_hora": 44,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:davooxeneize",
    3,
-   "04:58",
-   "pavo se shama"
+   "04:59",
+   "yo"
+  ],
+  [
+   "kick:coscu",
+   3,
+   "05:08",
+   "tatatatata tilt"
   ],
   [
    "kick:davooxeneize",
@@ -17,22 +23,16 @@
    "retiro"
   ],
   [
-   "kick:davooxeneize",
-   2,
-   "04:59",
-   "yo"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "04:57",
-   "sfdgdfhfghbfgnghm"
-  ],
-  [
    "kick:coscu",
    2,
    "05:05",
    "saked"
+  ],
+  [
+   "auronplay",
+   1,
+   "05:07",
+   "puñetazo purificador"
   ]
  ]
 }
