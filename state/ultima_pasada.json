@@ -1,20 +1,14 @@
 {
- "hora": "2026-12-04T03:27+00:00",
- "clips_ultima_hora": 86,
+ "hora": "2026-12-04T03:32+00:00",
+ "clips_ultima_hora": 73,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:goncho",
-   12,
-   "02:59",
-   "detonador?"
-  ],
-  [
-   "kick:coscu",
-   5,
-   "02:59",
-   "Gercho Pañalero"
+   "thegrefg",
+   13,
+   "03:20",
+   "13 AÑOS"
   ],
   [
    "kick:duendepablo",
@@ -33,6 +27,12 @@
    2,
    "03:08",
    "culo"
+  ],
+  [
+   "kick:spreen",
+   2,
+   "03:07",
+   "h"
   ]
  ]
 }
