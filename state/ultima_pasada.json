@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-04T15:39+00:00",
- "clips_ultima_hora": 45,
+ "hora": "2026-12-04T15:44+00:00",
+ "clips_ultima_hora": 38,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
    16,
-   "15:08",
-   "peereira se vuelve loco"
+   "15:24",
+   "HAS COMIDO?"
   ],
   [
-   "kick:coscu",
-   4,
-   "15:09",
-   "COSCU HABLA DE AYER 1"
-  ],
-  [
-   "peereira7",
-   3,
-   "15:05",
-   "pereira el chulito"
-  ],
-  [
-   "kick:coscu",
-   3,
-   "15:14",
-   "pick zed"
-  ],
-  [
-   "vegetta777",
+   "illojuan",
    2,
-   "15:04",
-   "spill it"
+   "15:33",
+   "Andrés habla con ChatGPT"
+  ],
+  [
+   "kick:duendepablo",
+   2,
+   "15:16",
+   "J.Lopez"
+  ],
+  [
+   "kick:coscu",
+   2,
+   "15:41",
+   "LATAM VS EUWEST 5"
+  ],
+  [
+   "kick:coscu",
+   2,
+   "15:26",
+   "TURBOTILT EL XIXA"
   ]
  ]
 }
