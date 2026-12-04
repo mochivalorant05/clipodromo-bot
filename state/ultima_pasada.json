@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-04T05:03+00:00",
- "clips_ultima_hora": 48,
+ "hora": "2026-12-04T05:08+00:00",
+ "clips_ultima_hora": 51,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:bananirou",
-   4,
-   "04:35",
-   "xd"
-  ],
   [
    "kick:davooxeneize",
    3,
@@ -19,20 +13,26 @@
   [
    "kick:davooxeneize",
    2,
-   "04:57",
-   "sfdgdfhfghbfgnghm"
+   "05:03",
+   "retiro"
   ],
   [
    "kick:davooxeneize",
    2,
-   "04:51",
-   "WQWES"
+   "04:59",
+   "yo"
   ],
   [
-   "illojuan",
-   1,
-   "04:30",
-   "jsjjss"
+   "kick:davooxeneize",
+   2,
+   "04:57",
+   "sfdgdfhfghbfgnghm"
+  ],
+  [
+   "kick:coscu",
+   2,
+   "05:05",
+   "saked"
   ]
  ]
 }
