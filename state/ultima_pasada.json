@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-04T10:05+00:00",
- "clips_ultima_hora": 8,
+ "hora": "2026-12-04T10:10+00:00",
+ "clips_ultima_hora": 5,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   11,
+   18,
    "09:53",
    "pordimos la finaza"
   ],
@@ -19,12 +19,6 @@
   [
    "auronplay",
    1,
-   "09:39",
-   "uy"
-  ],
-  [
-   "auronplay",
-   1,
    "09:57",
    "que"
   ],
@@ -33,6 +27,12 @@
    1,
    "10:00",
    "wow"
+  ],
+  [
+   "kick:davooxeneize",
+   0,
+   "09:46",
+   "tt"
   ]
  ]
 }
