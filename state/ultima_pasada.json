@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-04T23:45+00:00",
- "clips_ultima_hora": 55,
+ "hora": "2026-12-04T23:50+00:00",
+ "clips_ultima_hora": 35,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "peereira7",
-   36,
-   "23:19",
-   "NOOOOO"
-  ],
   [
    "kick:coscu",
    34,
@@ -23,16 +17,22 @@
    "TURBO CHITEADOS"
   ],
   [
+   "kick:goncho",
+   7,
+   "23:45",
+   "la gran duende carlos nt"
+  ],
+  [
    "kick:coscu",
-   4,
+   6,
    "23:42",
    "FERNASUS"
   ],
   [
-   "kick:coker",
+   "peereira7",
    3,
-   "23:38",
-   "QUE POV"
+   "23:20",
+   "castor con arma peligro constante"
   ]
  ]
 }
