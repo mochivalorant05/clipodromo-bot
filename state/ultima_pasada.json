@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-04T07:58+00:00",
- "clips_ultima_hora": 7,
+ "hora": "2026-12-04T08:05+00:00",
+ "clips_ultima_hora": 8,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "auronplay",
-   1,
-   "07:28",
-   "xd"
-  ],
   [
    "rubius",
    1,
@@ -17,22 +11,28 @@
    "la cara de rubius jajsjsjs"
   ],
   [
+   "elxokas",
+   1,
+   "07:58",
+   "yhyhyhy"
+  ],
+  [
+   "aldo_geo",
+   1,
+   "07:56",
+   "JUEVES CON J DE JUANIQUILACOPA BUILD BAT"
+  ],
+  [
+   "aldo_geo",
+   1,
+   "07:59",
+   "XDDD"
+  ],
+  [
    "aldo_geo",
    1,
    "07:34",
    "."
-  ],
-  [
-   "aldo_geo",
-   1,
-   "07:22",
-   "hacha"
-  ],
-  [
-   "aldo_geo",
-   1,
-   "07:53",
-   "a mimir"
   ]
  ]
 }
