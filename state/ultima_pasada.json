@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-04T04:27+00:00",
- "clips_ultima_hora": 61,
+ "hora": "2026-12-04T04:32+00:00",
+ "clips_ultima_hora": 51,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:davooxeneize",
+   3,
+   "04:27",
+   "or o or"
+  ],
   [
    "kick:davooxeneize",
    3,
@@ -27,12 +33,6 @@
    2,
    "04:06",
    "lamine"
-  ],
-  [
-   "auronplay",
-   1,
-   "03:56",
-   "Ar2"
   ]
  ]
 }
