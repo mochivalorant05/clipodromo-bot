@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-04T15:44+00:00",
- "clips_ultima_hora": 38,
+ "hora": "2026-12-04T15:49+00:00",
+ "clips_ultima_hora": 41,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,12 +17,6 @@
    "Andrés habla con ChatGPT"
   ],
   [
-   "kick:duendepablo",
-   2,
-   "15:16",
-   "J.Lopez"
-  ],
-  [
    "kick:coscu",
    2,
    "15:41",
@@ -33,6 +27,12 @@
    2,
    "15:26",
    "TURBOTILT EL XIXA"
+  ],
+  [
+   "illojuan",
+   1,
+   "15:19",
+   "JG"
   ]
  ]
 }
