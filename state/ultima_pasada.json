@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-04T00:55+00:00",
- "clips_ultima_hora": 133,
+ "hora": "2026-12-04T01:00+00:00",
+ "clips_ultima_hora": 118,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:goncho",
-   135,
-   "00:30",
-   "coker pide disculpas"
-  ],
-  [
-   "kick:coker",
-   52,
-   "00:29",
-   "COKER RESPONDE NUEVAMENTE A DAREN"
-  ],
-  [
-   "kick:coker",
-   45,
-   "00:25",
-   "COKER REPONDE A DAREN "
-  ],
-  [
    "kick:bananirou",
-   21,
+   22,
    "00:52",
    "jason>?"
   ],
   [
+   "kick:bananirou",
+   14,
+   "00:52",
+   "wtf jason"
+  ],
+  [
+   "kick:zeko",
+   6,
+   "00:51",
+   "Manito al auri en orto JAJAJSDH"
+  ],
+  [
    "kick:coscu",
-   16,
-   "00:29",
-   "AHORAAA, t la saco?"
+   6,
+   "00:50",
+   "fdswfsd"
+  ],
+  [
+   "kick:duendepablo",
+   4,
+   "00:50",
+   "tuca"
   ]
  ]
 }
