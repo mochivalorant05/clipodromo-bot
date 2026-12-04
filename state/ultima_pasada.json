@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-04T21:48+00:00",
- "clips_ultima_hora": 82,
+ "hora": "2026-12-04T21:53+00:00",
+ "clips_ultima_hora": 68,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "paache_",
-   24,
-   "21:12",
-   "Aura maxima"
-  ],
   [
    "paache_",
    24,
@@ -17,22 +11,28 @@
    "Pache?? Archie??"
   ],
   [
-   "thegrefg",
-   13,
-   "21:14",
-   "ciego del año"
-  ],
-  [
-   "thegrefg",
-   13,
-   "21:13",
-   "Ceguera legendaria"
-  ],
-  [
    "kick:coscu",
    6,
    "21:44",
    "Punto para hector"
+  ],
+  [
+   "peereira7",
+   3,
+   "21:32",
+   "novia de pepe"
+  ],
+  [
+   "kick:spreen",
+   3,
+   "21:46",
+   "---"
+  ],
+  [
+   "peereira7",
+   2,
+   "21:23",
+   "y donde esta la merda?"
   ]
  ]
 }
