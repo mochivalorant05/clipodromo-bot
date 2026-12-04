@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-04T22:18+00:00",
- "clips_ultima_hora": 75,
+ "hora": "2026-12-04T22:23+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   46,
+   62,
    "22:01",
    "W URKO Y OMAR MONTES"
+  ],
+  [
+   "peereira7",
+   22,
+   "22:11",
+   "W EFECTILLO"
   ],
   [
    "peereira7",
@@ -18,21 +24,15 @@
   ],
   [
    "thegrefg",
-   15,
+   16,
    "22:06",
    "Pezonaco"
   ],
   [
-   "kick:spreen",
-   9,
-   "22:03",
-   "--"
-  ],
-  [
-   "paache_",
-   5,
-   "21:56",
-   "CALADA EN STREAM"
+   "peereira7",
+   11,
+   "22:12",
+   "F oidos por culpa de gayola"
   ]
  ]
 }
