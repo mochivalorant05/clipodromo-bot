@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-04T03:22+00:00",
- "clips_ultima_hora": 80,
+ "hora": "2026-12-04T03:27+00:00",
+ "clips_ultima_hora": 86,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,15 +12,9 @@
   ],
   [
    "kick:coscu",
-   4,
+   5,
    "02:59",
    "Gercho Pañalero"
-  ],
-  [
-   "kick:zeko",
-   3,
-   "02:55",
-   "la heladera?"
   ],
   [
    "kick:duendepablo",
@@ -33,6 +27,12 @@
    3,
    "03:12",
    "nestor chanchito"
+  ],
+  [
+   "peereira7",
+   2,
+   "03:08",
+   "culo"
   ]
  ]
 }
