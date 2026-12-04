@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-04T01:40+00:00",
- "clips_ultima_hora": 119,
+ "hora": "2026-12-04T01:45+00:00",
+ "clips_ultima_hora": 131,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   40,
+   41,
    "01:27",
    "POR RYYYM DE NATE"
   ],
   [
    "kick:coscu",
-   30,
+   31,
    "01:38",
    "QUE HACE TU CAMPEON? ESO HACEEEEE"
+  ],
+  [
+   "kick:zeko",
+   18,
+   "01:44",
+   "nono lo que pega wol "
   ],
   [
    "kick:zeko",
@@ -27,12 +33,6 @@
    7,
    "01:16",
    "LMAO"
-  ],
-  [
-   "kick:davooxeneize",
-   4,
-   "01:28",
-   "farmeado aura"
   ]
  ]
 }
