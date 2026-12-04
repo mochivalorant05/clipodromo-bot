@@ -1,9 +1,21 @@
 {
- "hora": "2026-12-04T08:10+00:00",
- "clips_ultima_hora": 12,
+ "hora": "2026-12-04T08:15+00:00",
+ "clips_ultima_hora": 15,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:coscu",
+   3,
+   "08:10",
+   "merespondecoscunashe"
+  ],
+  [
+   "kick:lacobraaa",
+   2,
+   "08:12",
+   "son"
+  ],
   [
    "rubius",
    1,
@@ -19,20 +31,8 @@
   [
    "aldo_geo",
    1,
-   "08:06",
+   "07:56",
    "JUEVES CON J DE JUANIQUILACOPA BUILD BAT"
-  ],
-  [
-   "aldo_geo",
-   1,
-   "07:59",
-   "XDDD"
-  ],
-  [
-   "aldo_geo",
-   1,
-   "07:53",
-   "a mimir"
   ]
  ]
 }
