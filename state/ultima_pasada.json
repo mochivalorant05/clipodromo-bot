@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-04T07:43+00:00",
- "clips_ultima_hora": 7,
+ "hora": "2026-12-04T07:48+00:00",
+ "clips_ultima_hora": 3,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -13,26 +13,14 @@
   [
    "aldo_geo",
    1,
-   "07:22",
-   "hacha"
-  ],
-  [
-   "aldo_geo",
-   1,
    "07:34",
    "."
   ],
   [
-   "kick:davooxeneize",
+   "aldo_geo",
    1,
-   "07:13",
-   "nunca desendieron"
-  ],
-  [
-   "kick:davooxeneize",
-   0,
-   "07:18",
-   "dsada"
+   "07:22",
+   "hacha"
   ]
  ]
 }
