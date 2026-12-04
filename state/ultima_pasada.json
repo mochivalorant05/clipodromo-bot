@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-04T04:02+00:00",
- "clips_ultima_hora": 80,
+ "hora": "2026-12-04T04:07+00:00",
+ "clips_ultima_hora": 83,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,6 +17,12 @@
    "TATO ROMEO AURA"
   ],
   [
+   "rubius",
+   2,
+   "03:44",
+   "ong"
+  ],
+  [
    "thegrefg",
    2,
    "03:44",
@@ -27,12 +33,6 @@
    2,
    "03:33",
    "JUEVES CON J DE JUANIQUILACOPA BUILD BAT"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "03:53",
-   "Djjwhdjdjw"
   ]
  ]
 }
