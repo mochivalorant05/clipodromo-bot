@@ -1,14 +1,26 @@
 {
- "hora": "2026-12-04T13:42+00:00",
- "clips_ultima_hora": 33,
+ "hora": "2026-12-04T13:47+00:00",
+ "clips_ultima_hora": 36,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
+   5,
+   "13:44",
+   "no le hizo nada"
+  ],
+  [
+   "kick:coscu",
    3,
    "13:18",
    "e"
+  ],
+  [
+   "kick:davooxeneize",
+   2,
+   "13:21",
+   "wadwdwdwad"
   ],
   [
    "illojuan",
@@ -19,20 +31,8 @@
   [
    "illojuan",
    1,
-   "13:18",
-   "67"
-  ],
-  [
-   "illojuan",
-   1,
    "13:17",
    "Las voces"
-  ],
-  [
-   "juansguarnizo",
-   1,
-   "13:27",
-   "JUANIQUILACOPA BUILD BATTLE 3 🎅🎄 + GTA V"
   ]
  ]
 }
