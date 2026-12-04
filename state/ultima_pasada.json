@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-04T02:12+00:00",
- "clips_ultima_hora": 93,
+ "hora": "2026-12-04T02:17+00:00",
+ "clips_ultima_hora": 98,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,18 +11,6 @@
    "WOLEADA"
   ],
   [
-   "kick:zeko",
-   19,
-   "01:46",
-   "UNO DE VIDA"
-  ],
-  [
-   "kick:zeko",
-   19,
-   "01:44",
-   "nono lo que pega wol "
-  ],
-  [
    "kick:goncho",
    6,
    "01:58",
@@ -30,9 +18,21 @@
   ],
   [
    "peereira7",
-   3,
+   4,
    "01:49",
    "Miau"
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "02:03",
+   "bbfds"
+  ],
+  [
+   "kick:spreen",
+   3,
+   "01:50",
+   "la carretera"
   ]
  ]
 }
