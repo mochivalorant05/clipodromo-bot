@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-04T02:32+00:00",
- "clips_ultima_hora": 82,
+ "hora": "2026-12-04T02:37+00:00",
+ "clips_ultima_hora": 84,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:zeko",
-   82,
-   "02:06",
-   "WOLEADA"
-  ],
   [
    "kick:zeko",
    17,
@@ -23,16 +17,22 @@
    "A VOLAR"
   ],
   [
-   "kick:davooxeneize",
+   "peereira7",
+   4,
+   "02:23",
+   "los 2 bots"
+  ],
+  [
+   "peereira7",
    3,
-   "02:19",
-   "Jajajaja para Davo "
+   "02:23",
+   "LOS DOS BOTS"
   ],
   [
    "kick:davooxeneize",
    3,
-   "02:03",
-   "bbfds"
+   "02:19",
+   "Jajajaja para Davo "
   ]
  ]
 }
