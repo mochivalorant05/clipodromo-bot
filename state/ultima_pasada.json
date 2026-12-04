@@ -1,18 +1,12 @@
 {
- "hora": "2026-12-04T16:49+00:00",
- "clips_ultima_hora": 60,
+ "hora": "2026-12-04T16:54+00:00",
+ "clips_ultima_hora": 50,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   74,
-   "16:11",
-   "PEDO A CALVO"
-  ],
-  [
-   "peereira7",
-   34,
+   37,
    "16:30",
    "PACHE FASCISTA?"
   ],
@@ -23,16 +17,22 @@
    "W BAILE PANCHET"
   ],
   [
-   "revenant",
-   10,
-   "16:15",
-   "Ttas o Qlo?"
-  ],
-  [
    "peereira7",
    7,
    "16:31",
    "mariachis franquistas 2"
+  ],
+  [
+   "peereira7",
+   4,
+   "16:36",
+   "mama de chate"
+  ],
+  [
+   "peereira7",
+   2,
+   "16:28",
+   "MARIACHIS"
   ]
  ]
 }
