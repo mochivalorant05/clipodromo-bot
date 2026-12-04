@@ -1,26 +1,20 @@
 {
- "hora": "2026-12-04T18:56+00:00",
- "clips_ultima_hora": 30,
+ "hora": "2026-12-04T19:01+00:00",
+ "clips_ultima_hora": 26,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "illojuan",
+   2,
+   "18:46",
+   "respira jajaja no pra de comer"
+  ],
   [
    "kick:westcol",
    2,
    "18:45",
    "5"
-  ],
-  [
-   "illojuan",
-   1,
-   "18:46",
-   "respira jajaja no pra de comer"
-  ],
-  [
-   "rubius",
-   1,
-   "18:21",
-   "Musica"
   ],
   [
    "martinciriook",
@@ -29,10 +23,16 @@
    "."
   ],
   [
-   "knekro",
+   "djmariio",
    1,
-   "18:28",
-   "VIERNES DE VARIEDAD | PROBAMOS NUEVOS JU"
+   "18:56",
+   "Mexicanada"
+  ],
+  [
+   "peereira7",
+   1,
+   "18:52",
+   "rosito"
   ]
  ]
 }
