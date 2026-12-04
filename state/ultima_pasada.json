@@ -1,9 +1,21 @@
 {
- "hora": "2026-12-04T22:53+00:00",
- "clips_ultima_hora": 61,
+ "hora": "2026-12-04T22:58+00:00",
+ "clips_ultima_hora": 65,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "paache_",
+   98,
+   "22:45",
+   "el mejor cambio de plano de la historia"
+  ],
+  [
+   "peereira7",
+   20,
+   "22:38",
+   "ROBOT APARECE DE LA NADA EPICO"
+  ],
   [
    "kick:coscu",
    13,
@@ -17,22 +29,10 @@
    "topg War "
   ],
   [
-   "peereira7",
-   7,
-   "22:38",
-   "ROBOT APARECE DE LA NADA EPICO"
-  ],
-  [
    "kick:coker",
    7,
    "22:39",
    "Tiene un punto"
-  ],
-  [
-   "kick:coker",
-   4,
-   "22:39",
-   "goncho lentes"
   ]
  ]
 }
