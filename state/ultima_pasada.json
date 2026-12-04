@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-04T03:12+00:00",
- "clips_ultima_hora": 81,
+ "hora": "2026-12-04T03:17+00:00",
+ "clips_ultima_hora": 89,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,16 +11,16 @@
    "detonador?"
   ],
   [
-   "kick:davooxeneize",
-   8,
-   "03:09",
-   "English"
-  ],
-  [
    "kick:coscu",
    4,
    "02:59",
    "Gercho Pañalero"
+  ],
+  [
+   "kick:davooxeneize",
+   3,
+   "03:11",
+   "f11"
   ],
   [
    "kick:zeko",
@@ -29,10 +29,10 @@
    "la heladera?"
   ],
   [
-   "kick:coscu",
+   "kick:duendepablo",
    3,
-   "02:43",
-   "la iguana llora así"
+   "03:15",
+   "NESTOR CHANCHITO"
   ]
  ]
 }
