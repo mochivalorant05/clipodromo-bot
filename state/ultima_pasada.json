@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-04T06:23+00:00",
- "clips_ultima_hora": 9,
+ "hora": "2026-12-04T06:28+00:00",
+ "clips_ultima_hora": 27,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -19,6 +19,12 @@
   [
    "juansguarnizo",
    1,
+   "06:25",
+   "jajaj"
+  ],
+  [
+   "juansguarnizo",
+   1,
    "06:22",
    "jajjaja"
   ],
@@ -27,12 +33,6 @@
    1,
    "06:03",
    "."
-  ],
-  [
-   "kick:davooxeneize",
-   1,
-   "06:08",
-   "epa cobrix"
   ]
  ]
 }
