@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-04T03:02+00:00",
- "clips_ultima_hora": 72,
+ "hora": "2026-12-04T03:07+00:00",
+ "clips_ultima_hora": 82,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:goncho",
-   9,
+   10,
    "02:59",
    "detonador?"
   ],
@@ -23,16 +23,16 @@
    "latam "
   ],
   [
+   "kick:zeko",
+   3,
+   "02:55",
+   "la heladera?"
+  ],
+  [
    "kick:coscu",
    3,
    "02:43",
    "la iguana llora así"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "03:01",
-   "vnghnhgnhm"
   ]
  ]
 }
