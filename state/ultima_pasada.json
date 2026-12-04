@@ -1,18 +1,24 @@
 {
- "hora": "2026-12-04T00:30+00:00",
- "clips_ultima_hora": 129,
+ "hora": "2026-12-04T00:35+00:00",
+ "clips_ultima_hora": 144,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "kick:goncho",
+   132,
+   "00:30",
+   "coker pide disculpas"
+  ],
+  [
    "kick:zeko",
-   107,
+   108,
    "00:13",
    "SE RESBALO CON SU PROPIA LENGUA"
   ],
   [
    "kick:coker",
-   46,
+   50,
    "00:29",
    "COKER RESPONDE NUEVAMENTE A DAREN"
   ],
@@ -27,12 +33,6 @@
    5,
    "00:10",
    "ajaj"
-  ],
-  [
-   "illojuan",
-   5,
-   "00:09",
-   "test2"
   ]
  ]
 }
