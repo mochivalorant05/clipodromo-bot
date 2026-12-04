@@ -1,21 +1,9 @@
 {
- "hora": "2026-12-04T05:33+00:00",
- "clips_ultima_hora": 37,
+ "hora": "2026-12-04T05:38+00:00",
+ "clips_ultima_hora": 35,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:davooxeneize",
-   4,
-   "05:14",
-   "gouzijaja"
-  ],
-  [
-   "kick:coscu",
-   3,
-   "05:08",
-   "tatatatata tilt"
-  ],
   [
    "kick:davooxeneize",
    2,
@@ -23,16 +11,28 @@
    "rm"
   ],
   [
-   "kick:davooxeneize",
-   2,
-   "05:16",
-   "barcelona"
-  ],
-  [
    "kick:westcol",
    2,
    "05:10",
    "SILENCIO QUE TENGO TOS"
+  ],
+  [
+   "auronplay",
+   1,
+   "05:07",
+   "puñetazo purificador"
+  ],
+  [
+   "baitybait",
+   1,
+   "05:07",
+   "JAJAJJJJJJJJJJJ que sinverguenzas al men"
+  ],
+  [
+   "alexelcapo",
+   1,
+   "05:05",
+   "awoo 5"
   ]
  ]
 }
