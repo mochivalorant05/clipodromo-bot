@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-04T01:50+00:00",
- "clips_ultima_hora": 117,
+ "hora": "2026-12-04T01:55+00:00",
+ "clips_ultima_hora": 122,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   41,
+   43,
    "01:27",
    "POR RYYYM DE NATE"
   ],
   [
    "kick:coscu",
-   31,
+   32,
    "01:38",
    "QUE HACE TU CAMPEON? ESO HACEEEEE"
+  ],
+  [
+   "kick:zeko",
+   19,
+   "01:46",
+   "UNO DE VIDA"
   ],
   [
    "kick:zeko",
@@ -23,16 +29,10 @@
    "nono lo que pega wol "
   ],
   [
-   "kick:zeko",
-   15,
-   "01:46",
-   "UNO DE VIDA"
-  ],
-  [
-   "kick:zeko",
-   8,
-   "01:23",
-   "W0LEADA HISTORICA SATÁNICA"
+   "kick:coker",
+   4,
+   "01:29",
+   "GONCHO CHETO PARTE 1000"
   ]
  ]
 }
