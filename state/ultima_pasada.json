@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-04T00:50+00:00",
- "clips_ultima_hora": 114,
+ "hora": "2026-12-04T00:55+00:00",
+ "clips_ultima_hora": 133,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:goncho",
-   133,
+   135,
    "00:30",
    "coker pide disculpas"
   ],
@@ -23,16 +23,16 @@
    "COKER REPONDE A DAREN "
   ],
   [
+   "kick:bananirou",
+   21,
+   "00:52",
+   "jason>?"
+  ],
+  [
    "kick:coscu",
    16,
    "00:29",
    "AHORAAA, t la saco?"
-  ],
-  [
-   "kick:davooxeneize",
-   4,
-   "00:26",
-   "ie"
   ]
  ]
 }
