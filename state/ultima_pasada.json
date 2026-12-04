@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-04T23:20+00:00",
- "clips_ultima_hora": 53,
+ "hora": "2026-12-04T23:25+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   47,
+   48,
    "23:03",
    "RYM TLS? AJJAJAJAJ"
   ],
@@ -17,6 +17,12 @@
    "Te la saco??"
   ],
   [
+   "djmariio",
+   2,
+   "22:57",
+   "PRIMER EVENTO DE LA PREMIER (REGALAN 1 J"
+  ],
+  [
    "kick:goncho",
    2,
    "23:06",
@@ -25,14 +31,8 @@
   [
    "kick:coscu",
    2,
-   "23:13",
-   "Baldu: te la saco?"
-  ],
-  [
-   "kick:coscu",
-   2,
-   "23:04",
-   "NAAAAJAKJKSJSK"
+   "23:12",
+   "baldu coach brasilero?"
   ]
  ]
 }
