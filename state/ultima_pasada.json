@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-04T21:43+00:00",
- "clips_ultima_hora": 71,
+ "hora": "2026-12-04T21:48+00:00",
+ "clips_ultima_hora": 82,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "paache_",
-   23,
+   24,
+   "21:12",
+   "Aura maxima"
+  ],
+  [
+   "paache_",
+   24,
    "21:31",
    "Pache?? Archie??"
   ],
   [
-   "paache_",
-   22,
-   "21:12",
-   "Aura maxima"
+   "thegrefg",
+   13,
+   "21:14",
+   "ciego del año"
   ],
   [
    "thegrefg",
@@ -23,16 +29,10 @@
    "Ceguera legendaria"
   ],
   [
-   "thegrefg",
-   11,
-   "21:14",
-   "ciego del año"
-  ],
-  [
    "kick:coscu",
-   5,
-   "21:18",
-   "QUE HACE CON LAS PAPAS BALDU"
+   6,
+   "21:44",
+   "Punto para hector"
   ]
  ]
 }
