@@ -1,26 +1,14 @@
 {
- "hora": "2026-12-04T22:38+00:00",
- "clips_ultima_hora": 65,
+ "hora": "2026-12-04T22:43+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "peereira7",
-   91,
-   "22:01",
-   "W URKO Y OMAR MONTES"
-  ],
-  [
-   "peereira7",
    24,
    "22:11",
    "W EFECTILLO"
-  ],
-  [
-   "thegrefg",
-   16,
-   "22:06",
-   "Pezonaco"
   ],
   [
    "peereira7",
@@ -30,9 +18,21 @@
   ],
   [
    "kick:goncho",
-   5,
+   8,
    "22:37",
    "topg War "
+  ],
+  [
+   "kick:coker",
+   7,
+   "22:39",
+   "Tiene un punto"
+  ],
+  [
+   "peereira7",
+   5,
+   "22:16",
+   "We did it pache"
   ]
  ]
 }
