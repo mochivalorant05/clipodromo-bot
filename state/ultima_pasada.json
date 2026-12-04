@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-04T07:28+00:00",
- "clips_ultima_hora": 13,
+ "hora": "2026-12-04T07:33+00:00",
+ "clips_ultima_hora": 6,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "auronplay",
-   2,
-   "06:56",
-   "lol"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "06:53",
-   "pt3"
-  ],
-  [
-   "auronplay",
    1,
-   "06:58",
-   "uñas"
-  ],
-  [
-   "illojuan",
-   1,
-   "06:59",
-   "s"
+   "07:28",
+   "xd"
   ],
   [
    "aldo_geo",
    1,
    "07:22",
    "hacha"
+  ],
+  [
+   "kick:davooxeneize",
+   1,
+   "07:13",
+   "nunca desendieron"
+  ],
+  [
+   "kick:davooxeneize",
+   0,
+   "07:18",
+   "dsada"
+  ],
+  [
+   "kick:davooxeneize",
+   0,
+   "07:15",
+   "fff"
   ]
  ]
 }
