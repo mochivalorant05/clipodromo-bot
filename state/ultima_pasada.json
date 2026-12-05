@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-05T17:01+00:00",
- "clips_ultima_hora": 29,
+ "hora": "2026-12-05T17:06+00:00",
+ "clips_ultima_hora": 35,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,28 +11,28 @@
    "Folagor"
   ],
   [
+   "kick:westcol",
+   4,
+   "17:04",
+   "Westcol reacciona a los diablos de anuel"
+  ],
+  [
    "rubius",
    3,
    "16:44",
    "creditos rubius"
   ],
   [
+   "kick:westcol",
+   2,
+   "16:53",
+   "west"
+  ],
+  [
    "illojuan",
    1,
    "16:47",
    "."
-  ],
-  [
-   "rubius",
-   1,
-   "16:39",
-   "quien es esete"
-  ],
-  [
-   "rubius",
-   1,
-   "16:49",
-   "mi mochilaaaaa"
   ]
  ]
 }
