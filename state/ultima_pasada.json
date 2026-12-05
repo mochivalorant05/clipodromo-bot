@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-05T02:51+00:00",
- "clips_ultima_hora": 68,
+ "hora": "2026-12-05T02:56+00:00",
+ "clips_ultima_hora": 71,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "rivers_gg",
+   6,
+   "02:32",
+   "jajajaja"
+  ],
   [
    "kick:coscu",
    6,
@@ -12,27 +18,21 @@
   ],
   [
    "rivers_gg",
-   3,
-   "02:32",
-   "jajajaja"
-  ],
-  [
-   "rivers_gg",
-   3,
+   4,
    "02:34",
    "rivari"
   ],
   [
    "rivers_gg",
-   3,
-   "02:27",
-   "r"
-  ],
-  [
-   "rivers_gg",
-   3,
+   4,
    "02:35",
    "awww"
+  ],
+  [
+   "kick:duendepablo",
+   4,
+   "02:50",
+   "SOS VOS?"
   ]
  ]
 }
