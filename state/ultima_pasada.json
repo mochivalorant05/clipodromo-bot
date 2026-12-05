@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-05T02:46+00:00",
- "clips_ultima_hora": 80,
+ "hora": "2026-12-05T02:51+00:00",
+ "clips_ultima_hora": 68,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "thegrefg",
-   7,
-   "02:14",
-   "si mataste a alguien"
-  ],
   [
    "kick:coscu",
    6,
@@ -19,20 +13,26 @@
   [
    "rivers_gg",
    3,
-   "02:35",
-   "awww"
+   "02:32",
+   "jajajaja"
   ],
   [
    "rivers_gg",
    3,
-   "02:30",
-   "cocinando sin saber que voy a cocinar"
+   "02:34",
+   "rivari"
   ],
   [
    "rivers_gg",
-   2,
+   3,
+   "02:27",
+   "r"
+  ],
+  [
+   "rivers_gg",
+   3,
    "02:35",
-   "A"
+   "awww"
   ]
  ]
 }
