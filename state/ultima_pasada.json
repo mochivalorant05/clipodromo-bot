@@ -1,9 +1,21 @@
 {
- "hora": "2026-12-05T15:51+00:00",
- "clips_ultima_hora": 12,
+ "hora": "2026-12-05T15:56+00:00",
+ "clips_ultima_hora": 14,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "ibai",
+   3,
+   "15:43",
+   "dvd"
+  ],
+  [
+   "ibai",
+   2,
+   "15:42",
+   "Karchez Abalos"
+  ],
   [
    "ibai",
    2,
@@ -21,18 +33,6 @@
    1,
    "15:31",
    "lorito"
-  ],
-  [
-   "rubius",
-   1,
-   "15:22",
-   "\"Rubius\""
-  ],
-  [
-   "ibai",
-   1,
-   "15:43",
-   "dvd"
   ]
  ]
 }
