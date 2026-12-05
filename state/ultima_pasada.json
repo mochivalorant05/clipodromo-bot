@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-05T05:37+00:00",
- "clips_ultima_hora": 34,
+ "hora": "2026-12-05T05:42+00:00",
+ "clips_ultima_hora": 29,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -11,28 +11,28 @@
    "el tier?"
   ],
   [
-   "kick:lacobraaa",
+   "aldo_geo",
+   3,
+   "05:24",
+   "gta"
+  ],
+  [
+   "aldo_geo",
+   3,
+   "05:23",
+   "honestidad"
+  ],
+  [
+   "elxokas",
    2,
-   "05:11",
-   "PRIMERA CITA"
+   "05:29",
+   "Xokas Addons Forever"
   ],
   [
    "auronplay",
    1,
    "05:15",
    "y el volo"
-  ],
-  [
-   "elxokas",
-   1,
-   "05:29",
-   "Xokas Addons Forever"
-  ],
-  [
-   "djmariio",
-   1,
-   "05:21",
-   "DJMARIIO REACCIONA A COCOTEO"
   ]
  ]
 }
