@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-05T01:10+00:00",
- "clips_ultima_hora": 43,
+ "hora": "2026-12-05T01:15+00:00",
+ "clips_ultima_hora": 50,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:duendepablo",
+   8,
+   "01:13",
+   "muerte"
+  ],
   [
    "kick:bananirou",
    4,
@@ -17,22 +23,16 @@
    "te amo Rivers"
   ],
   [
-   "kick:westcol",
-   2,
-   "00:41",
-   "ben 10 la gang"
-  ],
-  [
-   "kick:duendepablo",
-   2,
-   "00:43",
-   "dale dale, ahi lo mato XD"
-  ],
-  [
    "rubius",
    1,
    "01:07",
    "🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE A"
+  ],
+  [
+   "rivers_gg",
+   1,
+   "01:01",
+   "11"
   ]
  ]
 }
