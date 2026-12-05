@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-05T05:32+00:00",
- "clips_ultima_hora": 38,
+ "hora": "2026-12-05T05:37+00:00",
+ "clips_ultima_hora": 34,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,12 +17,6 @@
    "PRIMERA CITA"
   ],
   [
-   "kick:westcol",
-   2,
-   "05:05",
-   "clips 2"
-  ],
-  [
    "auronplay",
    1,
    "05:15",
@@ -33,6 +27,12 @@
    1,
    "05:29",
    "Xokas Addons Forever"
+  ],
+  [
+   "djmariio",
+   1,
+   "05:21",
+   "DJMARIIO REACCIONA A COCOTEO"
   ]
  ]
 }
