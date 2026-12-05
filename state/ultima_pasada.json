@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-05T03:01+00:00",
- "clips_ultima_hora": 69,
+ "hora": "2026-12-05T03:06+00:00",
+ "clips_ultima_hora": 76,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:brunenger",
+   21,
+   "03:01",
+   "TULCHE RAYA JDASJKSDAJKSADJLASKDJKLASDAJ"
+  ],
   [
    "rivers_gg",
    6,
@@ -11,28 +17,22 @@
    "jajajaja"
   ],
   [
-   "kick:coscu",
-   6,
-   "02:31",
-   "Cosas bonitas"
-  ],
-  [
    "rivers_gg",
-   4,
-   "02:35",
-   "awww"
-  ],
-  [
-   "rivers_gg",
-   4,
+   5,
    "02:34",
    "rivari"
   ],
   [
-   "kick:duendepablo",
+   "rivers_gg",
+   5,
+   "02:35",
+   "awww"
+  ],
+  [
+   "peereira7",
    4,
-   "02:50",
-   "SOS VOS?"
+   "02:33",
+   "tato y pepe ❤️"
   ]
  ]
 }
