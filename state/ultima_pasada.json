@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-05T21:23+00:00",
- "clips_ultima_hora": 46,
+ "hora": "2026-12-05T21:28+00:00",
+ "clips_ultima_hora": 51,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   97,
+   169,
    "21:19",
    "PARAAA COSCUU"
   ],
   [
    "illojuan",
-   95,
+   96,
    "20:54",
    "carrerón"
-  ],
-  [
-   "kick:coscu",
-   22,
-   "21:07",
-   "10k??? JKASDJAJHDAJK"
-  ],
-  [
-   "kick:coscu",
-   16,
-   "21:06",
-   "EN ORTOOOO"
   ],
   [
    "kick:brunenger",
    13,
    "21:05",
    "minias"
+  ],
+  [
+   "kick:coscu",
+   7,
+   "21:25",
+   "JADE AL EQUIPO DE LATAM?"
+  ],
+  [
+   "kick:coscu",
+   5,
+   "21:14",
+   "v"
   ]
  ]
 }
