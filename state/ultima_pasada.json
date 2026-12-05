@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-05T06:12+00:00",
- "clips_ultima_hora": 21,
+ "hora": "2026-12-05T06:17+00:00",
+ "clips_ultima_hora": 19,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   237,
+   244,
    "05:57",
    "grafooo muy maloo"
   ],
@@ -18,21 +18,21 @@
   ],
   [
    "kick:coscu",
-   3,
+   5,
    "06:05",
    "HJASDKHDJKASHKDLAHD"
+  ],
+  [
+   "kick:lacobraaa",
+   3,
+   "06:13",
+   "ASJDAKJDS"
   ],
   [
    "rivers_gg",
    2,
    "05:40",
    "."
-  ],
-  [
-   "kick:lacobraaa",
-   2,
-   "05:43",
-   "teo delia"
   ]
  ]
 }
