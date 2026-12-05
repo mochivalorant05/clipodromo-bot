@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-05T00:05+00:00",
- "clips_ultima_hora": 27,
+ "hora": "2026-12-05T00:10+00:00",
+ "clips_ultima_hora": 26,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "thegrefg",
-   18,
+   20,
    "23:55",
    "A LA CAMA:"
+  ],
+  [
+   "peereira7",
+   9,
+   "23:56",
+   "Calvo pillada legendaria"
   ],
   [
    "kick:zeko",
@@ -27,12 +33,6 @@
    6,
    "23:42",
    "FERNASUS"
-  ],
-  [
-   "kick:coker",
-   3,
-   "23:38",
-   "QUE POV"
   ]
  ]
 }
