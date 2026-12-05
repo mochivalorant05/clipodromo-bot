@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-05T07:12+00:00",
- "clips_ultima_hora": 19,
+ "hora": "2026-12-05T07:17+00:00",
+ "clips_ultima_hora": 18,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,12 +9,6 @@
    3,
    "06:55",
    "lksjalka"
-  ],
-  [
-   "kick:davooxeneize",
-   2,
-   "06:43",
-   "XDDD"
   ],
   [
    "kick:lacobraaa",
@@ -33,6 +27,12 @@
    1,
    "07:11",
    "Er mítico"
+  ],
+  [
+   "rubius",
+   1,
+   "06:49",
+   "adasdsadf"
   ]
  ]
 }
