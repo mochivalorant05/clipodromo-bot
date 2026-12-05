@@ -1,26 +1,26 @@
 {
- "hora": "2026-12-05T19:52+00:00",
- "clips_ultima_hora": 98,
+ "hora": "2026-12-05T19:57+00:00",
+ "clips_ultima_hora": 103,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   26,
+   34,
    "19:48",
    "ACASAAAA"
   ],
   [
-   "kick:brunenger",
-   12,
-   "19:22",
-   "."
-  ],
-  [
    "kick:coscu",
-   11,
+   12,
    "19:49",
    "jskjaksjajass"
+  ],
+  [
+   "ibai",
+   11,
+   "19:31",
+   "Ibo?"
   ],
   [
    "rubius",
@@ -29,10 +29,10 @@
    "NUEVO LOGO"
   ],
   [
-   "ibai",
-   6,
-   "19:31",
-   "Ibo?"
+   "kick:coscu",
+   7,
+   "19:49",
+   "."
   ]
  ]
 }
