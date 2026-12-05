@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-05T17:32+00:00",
- "clips_ultima_hora": 33,
+ "hora": "2026-12-05T17:37+00:00",
+ "clips_ultima_hora": 35,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:westcol",
-   6,
-   "17:04",
-   "Westcol reacciona a los diablos de anuel"
-  ],
   [
    "kick:westcol",
    4,
@@ -33,6 +27,12 @@
    2,
    "17:10",
    "West Stark"
+  ],
+  [
+   "illojuan",
+   1,
+   "17:29",
+   "illo"
   ]
  ]
 }
