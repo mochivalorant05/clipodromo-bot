@@ -1,12 +1,18 @@
 {
- "hora": "2026-12-05T21:18+00:00",
- "clips_ultima_hora": 56,
+ "hora": "2026-12-05T21:23+00:00",
+ "clips_ultima_hora": 46,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "kick:coscu",
+   97,
+   "21:19",
+   "PARAAA COSCUU"
+  ],
+  [
    "illojuan",
-   94,
+   95,
    "20:54",
    "carrerón"
   ],
@@ -17,22 +23,16 @@
    "10k??? JKASDJAJHDAJK"
   ],
   [
-   "kick:brunenger",
-   9,
-   "21:05",
-   "minias"
-  ],
-  [
    "kick:coscu",
-   7,
+   16,
    "21:06",
    "EN ORTOOOO"
   ],
   [
-   "kick:coscu",
-   5,
-   "20:51",
-   "ultima tf y win"
+   "kick:brunenger",
+   13,
+   "21:05",
+   "minias"
   ]
  ]
 }
