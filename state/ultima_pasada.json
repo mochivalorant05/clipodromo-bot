@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-05T16:51+00:00",
- "clips_ultima_hora": 33,
+ "hora": "2026-12-05T16:56+00:00",
+ "clips_ultima_hora": 39,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    8,
    "16:35",
    "Folagor"
+  ],
+  [
+   "rubius",
+   3,
+   "16:44",
+   "creditos rubius"
   ],
   [
    "rivers_gg",
@@ -25,14 +31,8 @@
   [
    "thegrefg",
    2,
-   "16:21",
+   "16:22",
    "DROPS SKIN DORADA 😱 ME TOCA EL TOKEN PIR"
-  ],
-  [
-   "auronplay",
-   1,
-   "16:23",
-   "chochi"
   ]
  ]
 }
