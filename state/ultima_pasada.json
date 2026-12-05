@@ -1,27 +1,9 @@
 {
- "hora": "2026-12-05T04:26+00:00",
- "clips_ultima_hora": 68,
+ "hora": "2026-12-05T04:31+00:00",
+ "clips_ultima_hora": 58,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "thegrefg",
-   9,
-   "03:57",
-   "Era el de prueba!"
-  ],
-  [
-   "thegrefg",
-   9,
-   "03:57",
-   "Helicoptero de pruebas:"
-  ],
-  [
-   "kick:lacobraaa",
-   8,
-   "04:10",
-   "GH"
-  ],
   [
    "thegrefg",
    7,
@@ -33,6 +15,24 @@
    7,
    "04:18",
    "suelten a micha"
+  ],
+  [
+   "kick:goncho",
+   7,
+   "04:11",
+   "JE "
+  ],
+  [
+   "rivers_gg",
+   5,
+   "04:06",
+   "rivari"
+  ],
+  [
+   "kick:zeko",
+   4,
+   "04:21",
+   "fabizin chupete"
   ]
  ]
 }
