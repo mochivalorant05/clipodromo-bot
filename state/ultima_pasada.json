@@ -1,21 +1,9 @@
 {
- "hora": "2026-12-05T06:22+00:00",
- "clips_ultima_hora": 16,
+ "hora": "2026-12-05T06:27+00:00",
+ "clips_ultima_hora": 14,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coscu",
-   335,
-   "05:57",
-   "grafooo muy maloo"
-  ],
-  [
-   "kick:lacobraaa",
-   5,
-   "05:54",
-   "MENOOOOOOOOOOOOOOOOOOS 🗣🗣🗣"
-  ],
   [
    "kick:coscu",
    5,
@@ -33,6 +21,18 @@
    1,
    "05:55",
    "Jorge lo hace para no irse de riverscorp"
+  ],
+  [
+   "kick:lacobraaa",
+   1,
+   "06:24",
+   "a"
+  ],
+  [
+   "kick:lacobraaa",
+   1,
+   "06:24",
+   "davo"
   ]
  ]
 }
