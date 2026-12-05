@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-05T19:22+00:00",
- "clips_ultima_hora": 69,
+ "hora": "2026-12-05T19:27+00:00",
+ "clips_ultima_hora": 91,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "illojuan",
-   14,
+   15,
    "18:54",
    "huh?"
   ],
@@ -23,16 +23,16 @@
    "yo soy de rosario"
   ],
   [
+   "kick:brunenger",
+   3,
+   "19:22",
+   "."
+  ],
+  [
    "kick:coscu",
    3,
    "19:03",
    "CUSCO COJIDO"
-  ],
-  [
-   "ibai",
-   2,
-   "18:53",
-   "lo de siempre"
   ]
  ]
 }
