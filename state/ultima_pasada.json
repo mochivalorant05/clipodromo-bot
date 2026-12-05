@@ -1,14 +1,26 @@
 {
- "hora": "2026-12-05T18:37+00:00",
+ "hora": "2026-12-05T18:42+00:00",
  "clips_ultima_hora": 56,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "rubius",
-   4,
-   "18:06",
-   "Venezolanooo jajajajaja"
+   2,
+   "18:22",
+   "Problemas en la playa"
+  ],
+  [
+   "rubius",
+   2,
+   "18:27",
+   "a rubius no le carga el evento"
+  ],
+  [
+   "ibai",
+   2,
+   "18:24",
+   "ander teñido de rojo"
   ],
   [
    "ibai",
@@ -17,22 +29,10 @@
    "the ratillas"
   ],
   [
-   "auronplay",
-   1,
-   "18:06",
-   "Mmmhmmmhmmm"
-  ],
-  [
    "illojuan",
    1,
-   "18:30",
-   "La tele engta6 es una locura"
-  ],
-  [
-   "illojuan",
-   1,
-   "18:26",
-   "La tele en gta6"
+   "18:13",
+   "tututututu"
   ]
  ]
 }
