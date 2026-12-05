@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-05T02:31+00:00",
- "clips_ultima_hora": 75,
+ "hora": "2026-12-05T02:36+00:00",
+ "clips_ultima_hora": 78,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coscu",
-   12,
-   "02:04",
-   "mejor el kokassss! "
-  ],
   [
    "thegrefg",
    11,
@@ -23,16 +17,22 @@
    "si mataste a alguien"
   ],
   [
+   "kick:coscu",
+   6,
+   "02:31",
+   "Cosas bonitas"
+  ],
+  [
    "elxokas",
    2,
    "02:05",
    "https://www.twitch.tv/videos/2936251647"
   ],
   [
-   "thegrefg",
+   "rivers_gg",
    2,
-   "02:15",
-   "FINAL GTA 6 😱 EL MEJOR JUEGO DE LA HISTO"
+   "02:01",
+   "lumi?…"
   ]
  ]
 }
