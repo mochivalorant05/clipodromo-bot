@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-05T21:53+00:00",
- "clips_ultima_hora": 57,
+ "hora": "2026-12-05T21:58+00:00",
+ "clips_ultima_hora": 43,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "illojuan",
-   120,
+   123,
    "21:33",
    "LUCÍA"
   ],
@@ -17,22 +17,22 @@
    "Timing timidin?"
   ],
   [
-   "kick:coscu",
-   13,
-   "21:25",
-   "JADE AL EQUIPO DE LATAM?"
-  ],
-  [
    "illojuan",
    4,
    "21:22",
    "Esto es coña ?"
   ],
   [
+   "rubius",
+   3,
+   "21:41",
+   "mejores momentos"
+  ],
+  [
    "kick:coscu",
-   4,
-   "21:26",
-   "Serruchoscu"
+   2,
+   "21:43",
+   "."
   ]
  ]
 }
