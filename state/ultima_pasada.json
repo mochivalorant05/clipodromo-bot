@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-05T13:00+00:00",
+ "hora": "2026-12-05T13:05+00:00",
  "clips_ultima_hora": 9,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coker",
-   2,
-   "12:32",
-   "humildad"
-  ],
   [
    "kick:zeko",
    2,
@@ -27,6 +21,12 @@
    1,
    "12:54",
    "gg"
+  ],
+  [
+   "peereira7",
+   1,
+   "12:39",
+   "tt"
   ],
   [
    "peereira7",
