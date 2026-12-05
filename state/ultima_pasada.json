@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-05T11:03+00:00",
+ "hora": "2026-12-05T11:08+00:00",
  "clips_ultima_hora": 10,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "peereira7",
+   2,
+   "10:55",
+   "Final"
+  ],
   [
    "peereira7",
    2,
@@ -27,12 +33,6 @@
    1,
    "11:02",
    "LE DA UN TIRON HABLANDO CON LA IA"
-  ],
-  [
-   "rubius",
-   1,
-   "10:40",
-   "stream nocturno 🌴 GTA VI a 60fps"
   ]
  ]
 }
