@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-05T00:10+00:00",
- "clips_ultima_hora": 26,
+ "hora": "2026-12-05T00:15+00:00",
+ "clips_ultima_hora": 28,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:coscu",
+   252,
+   "00:08",
+   "Este Drake es Nuestro xD"
+  ],
   [
    "thegrefg",
    20,
@@ -17,22 +23,16 @@
    "Calvo pillada legendaria"
   ],
   [
-   "kick:zeko",
-   9,
-   "23:40",
-   "TURBO CHITEADOS"
-  ],
-  [
-   "kick:goncho",
-   7,
-   "23:45",
-   "la gran duende carlos nt"
-  ],
-  [
    "kick:coscu",
-   6,
-   "23:42",
-   "FERNASUS"
+   5,
+   "00:09",
+   "SE COJEN AL GRAN PATRIARCA"
+  ],
+  [
+   "peereira7",
+   2,
+   "23:58",
+   "XXDDDDDD"
   ]
  ]
 }
