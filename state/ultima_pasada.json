@@ -1,18 +1,24 @@
 {
- "hora": "2026-12-05T07:57+00:00",
+ "hora": "2026-12-05T08:02+00:00",
  "clips_ultima_hora": 12,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:zeko",
-   96,
+   101,
    "07:48",
    "WOLEADA DEL AÑO"
   ],
   [
    "kick:zeko",
-   6,
+   20,
+   "07:59",
+   "EN ESA ES "
+  ],
+  [
+   "kick:zeko",
+   7,
    "07:50",
    "woliada"
   ],
@@ -24,15 +30,9 @@
   ],
   [
    "peereira7",
-   3,
-   "07:20",
-   "encara y vapea"
-  ],
-  [
-   "illojuan",
-   2,
-   "07:34",
-   "Rayman 2"
+   4,
+   "07:47",
+   "conduciendo"
   ]
  ]
 }
