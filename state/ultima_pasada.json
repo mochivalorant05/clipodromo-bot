@@ -1,9 +1,21 @@
 {
- "hora": "2026-12-05T16:41+00:00",
- "clips_ultima_hora": 29,
+ "hora": "2026-12-05T16:46+00:00",
+ "clips_ultima_hora": 32,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "rubius",
+   7,
+   "16:35",
+   "Folagor"
+  ],
+  [
+   "rivers_gg",
+   3,
+   "16:22",
+   "aww"
+  ],
   [
    "kick:lacobraaa",
    3,
@@ -13,26 +25,14 @@
   [
    "ibai",
    2,
-   "16:14",
-   "palazo a skipi"
-  ],
-  [
-   "ibai",
-   2,
    "16:19",
    "bomba hydra"
   ],
   [
-   "rivers_gg",
+   "ibai",
    2,
-   "16:22",
-   "aww"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "16:20",
-   "jsjshsvz"
+   "16:12",
+   "un equipo para hydra"
   ]
  ]
 }
