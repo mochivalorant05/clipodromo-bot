@@ -1,24 +1,12 @@
 {
- "hora": "2026-12-05T20:58+00:00",
- "clips_ultima_hora": 73,
+ "hora": "2026-12-05T21:03+00:00",
+ "clips_ultima_hora": 63,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "illojuan",
-   76,
-   "20:21",
-   "jason nurmagomedov"
-  ],
-  [
    "rubius",
-   40,
-   "20:22",
-   "VIRUS"
-  ],
-  [
-   "rubius",
-   17,
+   18,
    "20:39",
    "🪙DROP SKIN DORADA🪙ANUNCIO MASIVO MADKAT🪙"
   ],
@@ -33,6 +21,18 @@
    13,
    "20:37",
    "🪙DROP SKIN DORADA🪙ANUNCIO MASIVO MADKAT🪙"
+  ],
+  [
+   "kick:coscu",
+   5,
+   "20:51",
+   "ultima tf y win"
+  ],
+  [
+   "kick:coscu",
+   5,
+   "20:51",
+   "gg"
   ]
  ]
 }
