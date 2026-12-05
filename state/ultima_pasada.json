@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-05T21:48+00:00",
- "clips_ultima_hora": 56,
+ "hora": "2026-12-05T21:53+00:00",
+ "clips_ultima_hora": 57,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:coscu",
-   176,
-   "21:19",
-   "PARAAA COSCUU"
-  ],
   [
    "illojuan",
    120,
@@ -18,9 +12,9 @@
   ],
   [
    "illojuan",
-   23,
-   "21:18",
-   "Tremenda Radio"
+   58,
+   "21:34",
+   "Timing timidin?"
   ],
   [
    "kick:coscu",
@@ -33,6 +27,12 @@
    4,
    "21:22",
    "Esto es coña ?"
+  ],
+  [
+   "kick:coscu",
+   4,
+   "21:26",
+   "Serruchoscu"
   ]
  ]
 }
