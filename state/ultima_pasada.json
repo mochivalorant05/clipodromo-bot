@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-05T08:43+00:00",
- "clips_ultima_hora": 13,
+ "hora": "2026-12-05T08:48+00:00",
+ "clips_ultima_hora": 15,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -19,12 +19,6 @@
   [
    "rivers_gg",
    2,
-   "08:31",
-   "j"
-  ],
-  [
-   "rivers_gg",
-   2,
    "08:30",
    "jajajaj"
   ],
@@ -32,6 +26,12 @@
    "rivers_gg",
    2,
    "08:13",
+   "j"
+  ],
+  [
+   "rivers_gg",
+   2,
+   "08:31",
    "j"
   ]
  ]
