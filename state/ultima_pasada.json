@@ -1,12 +1,12 @@
 {
- "hora": "2026-12-05T06:07+00:00",
- "clips_ultima_hora": 22,
+ "hora": "2026-12-05T06:12+00:00",
+ "clips_ultima_hora": 21,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   202,
+   237,
    "05:57",
    "grafooo muy maloo"
   ],
@@ -15,6 +15,12 @@
    5,
    "05:54",
    "MENOOOOOOOOOOOOOOOOOOS 🗣🗣🗣"
+  ],
+  [
+   "kick:coscu",
+   3,
+   "06:05",
+   "HJASDKHDJKASHKDLAHD"
   ],
   [
    "rivers_gg",
@@ -27,12 +33,6 @@
    2,
    "05:43",
    "teo delia"
-  ],
-  [
-   "rivers_gg",
-   1,
-   "05:55",
-   "Jorge lo hace para no irse de riverscorp"
   ]
  ]
 }
