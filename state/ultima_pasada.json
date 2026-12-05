@@ -1,26 +1,20 @@
 {
- "hora": "2026-12-05T19:32+00:00",
- "clips_ultima_hora": 78,
+ "hora": "2026-12-05T19:37+00:00",
+ "clips_ultima_hora": 89,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "rubius",
-   6,
-   "19:13",
-   "jetea siete"
-  ],
-  [
    "kick:brunenger",
-   5,
+   9,
    "19:22",
    "."
   ],
   [
    "rubius",
-   4,
-   "19:10",
-   "Pog graficos"
+   6,
+   "19:13",
+   "jetea siete"
   ],
   [
    "rubius",
@@ -33,6 +27,12 @@
    4,
    "19:21",
    "efe por joup"
+  ],
+  [
+   "rubius",
+   4,
+   "19:10",
+   "Pog graficos"
   ]
  ]
 }
