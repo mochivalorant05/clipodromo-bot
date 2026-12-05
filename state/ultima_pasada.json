@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-05T04:51+00:00",
- "clips_ultima_hora": 46,
+ "hora": "2026-12-05T04:56+00:00",
+ "clips_ultima_hora": 48,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "rivers_gg",
+   5,
+   "04:24",
+   "ena"
+  ],
   [
    "rivers_gg",
    5,
@@ -12,15 +18,9 @@
   ],
   [
    "rivers_gg",
-   5,
-   "04:24",
-   "ena"
-  ],
-  [
-   "kick:lacobraaa",
    3,
-   "04:29",
-   "ñpñpñ"
+   "04:22",
+   "Bailecito"
   ],
   [
    "thegrefg",
@@ -29,10 +29,10 @@
    "."
   ],
   [
-   "kick:davooxeneize",
+   "kick:lacobraaa",
    2,
-   "04:23",
-   "davito"
+   "04:52",
+   "SC"
   ]
  ]
 }
