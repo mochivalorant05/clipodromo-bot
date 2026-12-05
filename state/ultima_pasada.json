@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-05T08:18+00:00",
- "clips_ultima_hora": 12,
+ "hora": "2026-12-05T08:23+00:00",
+ "clips_ultima_hora": 9,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:zeko",
-   101,
-   "07:48",
-   "WOLEADA DEL AÑO"
-  ],
   [
    "kick:zeko",
    20,
@@ -17,22 +11,28 @@
    "EN ESA ES "
   ],
   [
-   "kick:zeko",
-   11,
-   "07:50",
-   "woliada"
-  ],
-  [
-   "peereira7",
-   5,
-   "07:47",
-   "conduciendo"
-  ],
-  [
    "peereira7",
    4,
    "07:56",
    "balon de oro calvo"
+  ],
+  [
+   "rivers_gg",
+   2,
+   "07:56",
+   "ra"
+  ],
+  [
+   "auronplay",
+   1,
+   "07:52",
+   "CABEZAA"
+  ],
+  [
+   "rivers_gg",
+   1,
+   "08:13",
+   "j"
   ]
  ]
 }
