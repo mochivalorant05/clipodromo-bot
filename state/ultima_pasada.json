@@ -1,21 +1,9 @@
 {
- "hora": "2026-12-05T22:38+00:00",
- "clips_ultima_hora": 53,
+ "hora": "2026-12-05T22:43+00:00",
+ "clips_ultima_hora": 43,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:brunenger",
-   9,
-   "22:12",
-   "JAKJAKJAKAJAJ"
-  ],
-  [
-   "rubius",
-   8,
-   "22:08",
-   "sus rubius"
-  ],
   [
    "kick:coker",
    5,
@@ -23,16 +11,28 @@
    "BUENA JUGADA"
   ],
   [
-   "illojuan",
-   2,
-   "22:09",
-   "gafas"
+   "kick:brunenger",
+   3,
+   "22:39",
+   "PARA ALFON"
   ],
   [
    "illojuan",
    2,
    "22:28",
    "JASOOOON"
+  ],
+  [
+   "ibai",
+   2,
+   "22:26",
+   "asd"
+  ],
+  [
+   "kick:coscu",
+   2,
+   "22:25",
+   "BRUH"
   ]
  ]
 }
