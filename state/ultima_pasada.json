@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-06T15:12+00:00",
- "clips_ultima_hora": 7,
+ "hora": "2026-12-06T15:17+00:00",
+ "clips_ultima_hora": 10,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:westcol",
-   2,
-   "15:09",
-   "westcol pide perdon a su comunidad "
+   4,
+   "15:01",
+   "GFDGDF"
   ],
   [
    "kick:westcol",
    2,
-   "15:01",
-   "GFDGDF"
+   "15:11",
+   "RELOJ"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "15:09",
+   "westcol pide perdon a su comunidad "
   ],
   [
    "illojuan",
@@ -25,14 +31,8 @@
   [
    "illojuan",
    1,
-   "15:11",
-   "39% DE PROGRESO 🔥 CON DOS COJONAZOS 🦍 LO"
-  ],
-  [
-   "zeling",
-   1,
-   "15:10",
-   "MASTER EN 20 DIAS, YA SUBI AL LVL 60 EN "
+   "15:15",
+   "conspiranoico"
   ]
  ]
 }
