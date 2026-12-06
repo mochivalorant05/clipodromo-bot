@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-06T15:57+00:00",
- "clips_ultima_hora": 30,
+ "hora": "2026-12-06T16:02+00:00",
+ "clips_ultima_hora": 28,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "knekro",
-   10,
+   11,
    "15:41",
    "zanahoria"
   ],
   [
    "kick:brunenger",
-   7,
+   9,
    "15:47",
    "dsa"
+  ],
+  [
+   "kick:coscu",
+   8,
+   "15:32",
+   "JDSAJKDSAJDAS TE AMO"
+  ],
+  [
+   "kick:brunenger",
+   7,
+   "15:55",
+   "ddd"
   ],
   [
    "kick:westcol",
    5,
    "15:48",
    "clip #2 "
-  ],
-  [
-   "kick:coscu",
-   5,
-   "15:32",
-   "JDSAJKDSAJDAS TE AMO"
-  ],
-  [
-   "kick:lacobraaa",
-   4,
-   "15:39",
-   "yo cuando mi carro no arranca"
   ]
  ]
 }
