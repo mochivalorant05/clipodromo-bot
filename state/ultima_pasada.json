@@ -1,37 +1,37 @@
 {
- "hora": "2026-12-06T05:16+00:00",
- "clips_ultima_hora": 31,
+ "hora": "2026-12-06T05:21+00:00",
+ "clips_ultima_hora": 24,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   6,
+   9,
    "04:59",
    "EEEEE JAJAJA"
   ],
   [
-   "kick:westcol",
-   3,
-   "04:55",
-   "🇨🇴"
-  ],
-  [
    "kick:brunenger",
-   3,
-   "05:03",
-   "JB TIRO LA HERMANA"
-  ],
-  [
-   "kick:brunenger",
-   3,
+   5,
    "05:02",
    "XD"
   ],
   [
    "kick:westcol",
-   2,
-   "05:09",
+   4,
+   "04:55",
+   "🇨🇴"
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "05:03",
+   "JB TIRO LA HERMANA"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "05:05",
    "jj"
   ]
  ]
