@@ -1,14 +1,26 @@
 {
- "hora": "2026-12-06T02:51+00:00",
- "clips_ultima_hora": 68,
+ "hora": "2026-12-06T02:56+00:00",
+ "clips_ultima_hora": 72,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:brunenger",
+   8,
+   "02:50",
+   "brnenger"
+  ],
   [
    "aldo_geo",
    4,
    "02:26",
    "Que decían jajaj"
+  ],
+  [
+   "kick:lacobraaa",
+   3,
+   "02:46",
+   "fermin"
   ],
   [
    "illojuan",
@@ -21,18 +33,6 @@
    2,
    "02:40",
    "el rubius me lee lol"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "02:33",
-   "STING ENERGY FAN RACE 🏎️ ¿QUÉ STREAMER G"
-  ],
-  [
-   "kick:lacobraaa",
-   2,
-   "02:46",
-   "fermin"
   ]
  ]
 }
