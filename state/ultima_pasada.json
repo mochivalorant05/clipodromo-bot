@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-06T06:43+00:00",
- "clips_ultima_hora": 12,
+ "hora": "2026-12-06T06:48+00:00",
+ "clips_ultima_hora": 11,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:bananirou",
-   2,
-   "06:15",
-   "MIAU"
-  ],
   [
    "auronplay",
    1,
@@ -19,8 +13,8 @@
   [
    "illojuan",
    1,
-   "06:38",
-   "cocodrilo"
+   "06:30",
+   "JASON RESUELVE"
   ],
   [
    "illojuan",
@@ -31,8 +25,14 @@
   [
    "illojuan",
    1,
-   "06:30",
-   "JASON RESUELVE"
+   "06:44",
+   "te pasas"
+  ],
+  [
+   "illojuan",
+   1,
+   "06:38",
+   "cocodrilo"
   ]
  ]
 }
