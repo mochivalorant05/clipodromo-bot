@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T09:55+00:00",
- "clips_ultima_hora": 9,
+ "hora": "2026-12-06T10:00+00:00",
+ "clips_ultima_hora": 7,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -19,12 +19,6 @@
   [
    "peereira7",
    1,
-   "09:25",
-   "GORDO PRESENTACION"
-  ],
-  [
-   "peereira7",
-   1,
    "09:35",
    "MORO PRESENTACION"
   ],
@@ -33,6 +27,12 @@
    1,
    "09:35",
    "chate presentacion"
+  ],
+  [
+   "peereira7",
+   1,
+   "09:42",
+   "CENIZA PRESENTACION"
   ]
  ]
 }
