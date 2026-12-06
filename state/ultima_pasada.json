@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-06T15:52+00:00",
- "clips_ultima_hora": 29,
+ "hora": "2026-12-06T15:57+00:00",
+ "clips_ultima_hora": 30,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "knekro",
+   10,
+   "15:41",
+   "zanahoria"
+  ],
+  [
    "kick:brunenger",
-   9,
-   "15:25",
-   "saa"
+   7,
+   "15:47",
+   "dsa"
   ],
   [
    "kick:westcol",
@@ -27,12 +33,6 @@
    4,
    "15:39",
    "yo cuando mi carro no arranca"
-  ],
-  [
-   "kick:lacobraaa",
-   4,
-   "15:31",
-   "dame hombro?"
   ]
  ]
 }
