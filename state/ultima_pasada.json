@@ -1,18 +1,12 @@
 {
- "hora": "2026-12-06T13:23+00:00",
- "clips_ultima_hora": 11,
+ "hora": "2026-12-06T13:28+00:00",
+ "clips_ultima_hora": 12,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:westcol",
    3,
-   "12:56",
-   "v"
-  ],
-  [
-   "kick:westcol",
-   2,
    "13:11",
    "trauma"
   ],
@@ -25,14 +19,20 @@
   [
    "illojuan",
    1,
-   "13:21",
-   "enviar directo a lorena"
+   "13:22",
+   "Juan el Nurmagomedov"
   ],
   [
    "illojuan",
    1,
-   "13:22",
-   "Juan el Nurmagomedov"
+   "13:21",
+   "enviar directo a lorena"
+  ],
+  [
+   "rubius",
+   1,
+   "12:57",
+   "rocco"
   ]
  ]
 }
