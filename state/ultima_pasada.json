@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T05:11+00:00",
- "clips_ultima_hora": 30,
+ "hora": "2026-12-06T05:16+00:00",
+ "clips_ultima_hora": 31,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,27 +12,27 @@
   ],
   [
    "kick:westcol",
-   4,
-   "04:43",
-   "🐐"
-  ],
-  [
-   "kick:westcol",
    3,
    "04:55",
    "🇨🇴"
   ],
   [
-   "kick:westcol",
+   "kick:brunenger",
    3,
-   "04:41",
-   "U"
+   "05:03",
+   "JB TIRO LA HERMANA"
   ],
   [
    "kick:brunenger",
    3,
    "05:02",
    "XD"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "05:09",
+   "jj"
   ]
  ]
 }
