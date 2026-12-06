@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-06T03:01+00:00",
- "clips_ultima_hora": 72,
+ "hora": "2026-12-06T03:06+00:00",
+ "clips_ultima_hora": 79,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   17,
+   21,
    "02:50",
    "brnenger"
+  ],
+  [
+   "kick:lacobraaa",
+   3,
+   "02:57",
+   "beloli"
   ],
   [
    "kick:lacobraaa",
@@ -17,22 +23,16 @@
    "fermin"
   ],
   [
-   "rubius",
-   2,
-   "02:40",
-   "el rubius me lee lol"
+   "kick:brunenger",
+   3,
+   "03:03",
+   "ssd"
   ],
   [
-   "juansguarnizo",
+   "auronplay",
    2,
-   "02:34",
-   "Botellas 3"
-  ],
-  [
-   "juansguarnizo",
-   2,
-   "02:33",
-   "STING ENERGY FAN RACE 🏎️ ¿QUÉ STREAMER G"
+   "02:46",
+   "El mejor conduciendo"
   ]
  ]
 }
