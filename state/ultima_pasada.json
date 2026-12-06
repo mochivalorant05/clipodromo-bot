@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-06T13:38+00:00",
- "clips_ultima_hora": 16,
+ "hora": "2026-12-06T13:43+00:00",
+ "clips_ultima_hora": 14,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "kick:westcol",
-   3,
-   "13:11",
-   "trauma"
+   "illojuan",
+   2,
+   "13:30",
+   "la risa"
+  ],
+  [
+   "illojuan",
+   1,
+   "13:35",
+   "Eto, yo soy de Rosario"
   ],
   [
    "illojuan",
@@ -19,20 +25,14 @@
   [
    "illojuan",
    1,
-   "13:28",
-   "Luciaaaaa"
-  ],
-  [
-   "illojuan",
-   1,
-   "13:30",
-   "la risa"
-  ],
-  [
-   "illojuan",
-   1,
    "13:21",
    "enviar directo a lorena"
+  ],
+  [
+   "illojuan",
+   1,
+   "13:22",
+   "Juan el Nurmagomedov"
   ]
  ]
 }
