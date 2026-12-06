@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-06T00:25+00:00",
- "clips_ultima_hora": 63,
+ "hora": "2026-12-06T00:30+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "rubius",
-   27,
-   "23:58",
-   "????"
-  ],
   [
    "aldo_geo",
    4,
@@ -23,16 +17,22 @@
    "papu"
   ],
   [
-   "ibai",
-   3,
-   "23:50",
-   "asd"
+   "juansguarnizo",
+   2,
+   "00:09",
+   "5"
   ],
   [
-   "kick:lacobraaa",
-   3,
-   "23:57",
-   "gavi"
+   "juansguarnizo",
+   2,
+   "00:12",
+   "desafio 1"
+  ],
+  [
+   "juansguarnizo",
+   2,
+   "00:14",
+   "desafio 3"
   ]
  ]
 }
