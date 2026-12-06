@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-06T02:00+00:00",
- "clips_ultima_hora": 50,
+ "hora": "2026-12-06T02:05+00:00",
+ "clips_ultima_hora": 52,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   94,
+   150,
    "01:57",
    "estoy con vossss preciosa!!!!"
+  ],
+  [
+   "kick:coscu",
+   62,
+   "02:00",
+   "manolitooooo donde vasssssssss"
   ],
   [
    "kick:zeko",
@@ -17,22 +23,16 @@
    "mosquito gede"
   ],
   [
-   "kick:zeko",
-   9,
-   "01:53",
-   "como se va a poner asi por un mosquito "
-  ],
-  [
-   "illojuan",
-   3,
-   "01:32",
-   "rusheadón"
-  ],
-  [
    "kick:lacobraaa",
-   3,
-   "01:56",
-   "gavi"
+   34,
+   "02:00",
+   "QUE HACENNN???"
+  ],
+  [
+   "kick:coscu",
+   16,
+   "01:58",
+   "EEE ATREVIDO"
   ]
  ]
 }
