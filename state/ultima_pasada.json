@@ -1,20 +1,20 @@
 {
- "hora": "2026-12-06T05:06+00:00",
- "clips_ultima_hora": 29,
+ "hora": "2026-12-06T05:11+00:00",
+ "clips_ultima_hora": 30,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:brunenger",
+   6,
+   "04:59",
+   "EEEEE JAJAJA"
+  ],
   [
    "kick:westcol",
    4,
    "04:43",
    "🐐"
-  ],
-  [
-   "kick:brunenger",
-   4,
-   "04:59",
-   "EEEEE JAJAJA"
   ],
   [
    "kick:westcol",
@@ -29,10 +29,10 @@
    "U"
   ],
   [
-   "kick:coscu",
+   "kick:brunenger",
    3,
-   "04:41",
-   "op"
+   "05:02",
+   "XD"
   ]
  ]
 }
