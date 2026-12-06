@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-06T07:18+00:00",
- "clips_ultima_hora": 14,
+ "hora": "2026-12-06T07:23+00:00",
+ "clips_ultima_hora": 13,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:brunenger",
-   6,
-   "06:50",
-   "Asi entrenan los boxeadores del deportiv"
-  ],
   [
    "thegrefg",
    2,
@@ -19,20 +13,26 @@
   [
    "illojuan",
    1,
-   "06:59",
+   "06:52",
+   "illooo"
+  ],
+  [
+   "illojuan",
+   1,
+   "07:01",
    "tapia"
   ],
   [
-   "illojuan",
+   "thegrefg",
    1,
-   "06:49",
-   "movil"
+   "07:20",
+   "CLASH ROYALE EN HORIZONTAL"
   ],
   [
-   "illojuan",
+   "peereira7",
    1,
-   "06:52",
-   "illooo"
+   "07:09",
+   "No se repetirá hasta dentro de un año"
   ]
  ]
 }
