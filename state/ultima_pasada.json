@@ -1,26 +1,20 @@
 {
- "hora": "2026-12-06T09:50+00:00",
+ "hora": "2026-12-06T09:55+00:00",
  "clips_ultima_hora": 9,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
+   "kick:westcol",
+   2,
+   "09:35",
+   "tt"
+  ],
+  [
    "illojuan",
    1,
    "09:40",
    "aaaaa"
-  ],
-  [
-   "peereira7",
-   1,
-   "09:42",
-   "CENIZA PRESENTACION"
-  ],
-  [
-   "peereira7",
-   1,
-   "09:22",
-   "presentacion CALVO"
   ],
   [
    "peereira7",
@@ -33,6 +27,12 @@
    1,
    "09:35",
    "MORO PRESENTACION"
+  ],
+  [
+   "peereira7",
+   1,
+   "09:35",
+   "chate presentacion"
   ]
  ]
 }
