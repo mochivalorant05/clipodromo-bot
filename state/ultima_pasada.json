@@ -1,14 +1,20 @@
 {
- "hora": "2026-12-06T03:21+00:00",
- "clips_ultima_hora": 66,
+ "hora": "2026-12-06T03:26+00:00",
+ "clips_ultima_hora": 63,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   38,
+   39,
    "03:17",
    "ah hola jade"
+  ],
+  [
+   "kick:brunenger",
+   11,
+   "03:03",
+   "ssd"
   ],
   [
    "ibai",
@@ -19,20 +25,14 @@
   [
    "kick:brunenger",
    10,
-   "03:03",
-   "ssd"
-  ],
-  [
-   "kick:brunenger",
-   6,
    "03:14",
    "aad"
   ],
   [
-   "kick:westcol",
+   "kick:lacobraaa",
    4,
-   "03:18",
-   "TATUAJES WESTCOL"
+   "02:57",
+   "beloli"
   ]
  ]
 }
