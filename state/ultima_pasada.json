@@ -1,18 +1,12 @@
 {
- "hora": "2026-12-06T14:08+00:00",
- "clips_ultima_hora": 33,
+ "hora": "2026-12-06T14:13+00:00",
+ "clips_ultima_hora": 29,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "illojuan",
-   2,
-   "13:30",
-   "la risa"
-  ],
-  [
    "zeling",
-   2,
+   3,
    "13:51",
    "MASTER EN 20 DIAS, YA SUBI AL LVL 60 EN "
   ],
@@ -23,6 +17,12 @@
    "MASTER EN 20 DIAS, YA SUBI AL LVL 60 EN "
   ],
   [
+   "kick:westcol",
+   2,
+   "13:56",
+   "manos"
+  ],
+  [
    "kick:coscu",
    2,
    "13:59",
@@ -31,8 +31,8 @@
   [
    "illojuan",
    1,
-   "13:40",
-   "Casi se le muer3 Lucia a Illojuan en GTA"
+   "13:58",
+   "NPC de GTA6 casi atropella a Lucía"
   ]
  ]
 }
