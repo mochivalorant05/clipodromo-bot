@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T03:26+00:00",
- "clips_ultima_hora": 63,
+ "hora": "2026-12-06T03:31+00:00",
+ "clips_ultima_hora": 60,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,27 +12,27 @@
   ],
   [
    "kick:brunenger",
-   11,
-   "03:03",
-   "ssd"
-  ],
-  [
-   "ibai",
-   10,
-   "02:54",
-   "skoin tarta y felicitacion"
-  ],
-  [
-   "kick:brunenger",
-   10,
+   15,
    "03:14",
    "aad"
   ],
   [
-   "kick:lacobraaa",
+   "kick:brunenger",
+   13,
+   "03:03",
+   "ssd"
+  ],
+  [
+   "kick:coscu",
    4,
-   "02:57",
-   "beloli"
+   "03:11",
+   "fldkdkg"
+  ],
+  [
+   "kick:westcol",
+   2,
+   "03:29",
+   "WDAADADADADAA"
   ]
  ]
 }
