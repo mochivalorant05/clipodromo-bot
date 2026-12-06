@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T02:20+00:00",
- "clips_ultima_hora": 57,
+ "hora": "2026-12-06T02:26+00:00",
+ "clips_ultima_hora": 63,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,15 +12,9 @@
   ],
   [
    "kick:coscu",
-   62,
+   63,
    "02:00",
    "manolitooooo donde vasssssssss"
-  ],
-  [
-   "kick:zeko",
-   43,
-   "01:54",
-   "mosquito gede"
   ],
   [
    "kick:lacobraaa",
@@ -30,9 +24,15 @@
   ],
   [
    "kick:coscu",
-   16,
+   17,
    "01:58",
    "EEE ATREVIDO"
+  ],
+  [
+   "kick:lacobraaa",
+   13,
+   "02:03",
+   "A ese chupete se le ve el chicle"
   ]
  ]
 }
