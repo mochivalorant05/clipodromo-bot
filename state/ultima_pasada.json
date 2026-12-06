@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-05T23:55+00:00",
- "clips_ultima_hora": 73,
+ "hora": "2026-12-06T00:00+00:00",
+ "clips_ultima_hora": 65,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,6 +17,12 @@
    "que vengan LOL"
   ],
   [
+   "kick:lacobraaa",
+   4,
+   "23:46",
+   "dawdawdawdawdawcdaw"
+  ],
+  [
    "kick:zeko",
    4,
    "23:44",
@@ -27,12 +33,6 @@
    4,
    "23:42",
    "Le cae un rappi"
-  ],
-  [
-   "peereira7",
-   3,
-   "23:32",
-   "dasdasd"
   ]
  ]
 }
