@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-06T03:41+00:00",
- "clips_ultima_hora": 50,
+ "hora": "2026-12-06T03:46+00:00",
+ "clips_ultima_hora": 55,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   43,
+   44,
    "03:17",
    "ah hola jade"
   ],
   [
    "kick:brunenger",
-   23,
-   "03:14",
-   "aad"
-  ],
-  [
-   "kick:brunenger",
-   11,
+   18,
    "03:34",
    "jssj"
   ],
   [
-   "kick:coscu",
-   6,
-   "03:11",
-   "fldkdkg"
+   "kick:westcol",
+   4,
+   "03:41",
+   "machine of war"
   ],
   [
-   "alexelcapo",
-   2,
-   "03:15",
-   "neckfest"
+   "kick:westcol",
+   3,
+   "03:42",
+   "jaja"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "03:40",
+   "569"
   ]
  ]
 }
