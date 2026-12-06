@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-06T05:48+00:00",
+ "hora": "2026-12-06T05:53+00:00",
  "clips_ultima_hora": 24,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   100,
+   102,
    "05:36",
    "EPICOOOOO! "
   ],
   [
-   "kick:brunenger",
-   14,
-   "05:19",
-   "corono el colo "
+   "kick:coscu",
+   97,
+   "05:51",
+   "Como espantar minusas parte mil FT coscu"
+  ],
+  [
+   "kick:westcol",
+   4,
+   "05:44",
+   "west"
   ],
   [
    "kick:westcol",
@@ -26,12 +32,6 @@
    "kick:westcol",
    2,
    "05:29",
-   "🐐"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "05:25",
    "🐐"
   ]
  ]
