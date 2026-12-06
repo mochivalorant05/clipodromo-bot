@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T04:51+00:00",
- "clips_ultima_hora": 39,
+ "hora": "2026-12-06T04:56+00:00",
+ "clips_ultima_hora": 38,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,6 +9,12 @@
    3,
    "04:43",
    "🐐"
+  ],
+  [
+   "kick:coscu",
+   3,
+   "04:41",
+   "op"
   ],
   [
    "kick:lacobraaa",
@@ -27,12 +33,6 @@
    2,
    "04:34",
    "west aclara todo"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "04:25",
-   "🐐"
   ]
  ]
 }
