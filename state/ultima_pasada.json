@@ -1,14 +1,26 @@
 {
- "hora": "2026-12-06T03:06+00:00",
- "clips_ultima_hora": 79,
+ "hora": "2026-12-06T03:11+00:00",
+ "clips_ultima_hora": 70,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:brunenger",
-   21,
+   25,
    "02:50",
    "brnenger"
+  ],
+  [
+   "ibai",
+   10,
+   "02:54",
+   "skoin tarta y felicitacion"
+  ],
+  [
+   "kick:brunenger",
+   6,
+   "03:03",
+   "ssd"
   ],
   [
    "kick:lacobraaa",
@@ -21,18 +33,6 @@
    3,
    "02:46",
    "fermin"
-  ],
-  [
-   "kick:brunenger",
-   3,
-   "03:03",
-   "ssd"
-  ],
-  [
-   "auronplay",
-   2,
-   "02:46",
-   "El mejor conduciendo"
   ]
  ]
 }
