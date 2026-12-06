@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-06T02:36+00:00",
- "clips_ultima_hora": 66,
+ "hora": "2026-12-06T02:41+00:00",
+ "clips_ultima_hora": 61,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "illojuan",
-   11,
-   "02:00",
-   "."
-  ],
   [
    "aldo_geo",
    4,
@@ -18,9 +12,9 @@
   ],
   [
    "kick:westcol",
-   4,
-   "02:32",
-   "ASDADAS"
+   3,
+   "02:39",
+   "d"
   ],
   [
    "illojuan",
@@ -29,10 +23,16 @@
    "que cxño te pasA"
   ],
   [
-   "juansguarnizo",
+   "kick:lacobraaa",
    2,
-   "02:07",
-   "STING ENERGY FAN RACE 🏎️ ¿QUÉ STREAMER G"
+   "02:19",
+   "rapha"
+  ],
+  [
+   "kick:lacobraaa",
+   2,
+   "02:15",
+   "raphinha"
   ]
  ]
 }
