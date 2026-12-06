@@ -1,38 +1,38 @@
 {
- "hora": "2026-12-06T05:01+00:00",
- "clips_ultima_hora": 33,
+ "hora": "2026-12-06T05:06+00:00",
+ "clips_ultima_hora": 29,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:westcol",
-   3,
+   4,
    "04:43",
    "🐐"
+  ],
+  [
+   "kick:brunenger",
+   4,
+   "04:59",
+   "EEEEE JAJAJA"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "04:55",
+   "🇨🇴"
+  ],
+  [
+   "kick:westcol",
+   3,
+   "04:41",
+   "U"
   ],
   [
    "kick:coscu",
    3,
    "04:41",
    "op"
-  ],
-  [
-   "kick:lacobraaa",
-   2,
-   "04:35",
-   "NEXO"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "04:55",
-   "🇨🇴"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "04:41",
-   "U"
   ]
  ]
 }
