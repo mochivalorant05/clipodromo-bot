@@ -1,21 +1,9 @@
 {
- "hora": "2026-12-06T00:35+00:00",
- "clips_ultima_hora": 72,
+ "hora": "2026-12-06T00:40+00:00",
+ "clips_ultima_hora": 59,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "aldo_geo",
-   4,
-   "00:03",
-   "aldo"
-  ],
-  [
-   "aldo_geo",
-   4,
-   "00:04",
-   "papu"
-  ],
   [
    "illojuan",
    2,
@@ -25,14 +13,26 @@
   [
    "juansguarnizo",
    2,
-   "00:09",
-   "5"
+   "00:15",
+   "STING ENERGY FAN RACE 🏎️ ¿QUÉ STREAMER G"
   ],
   [
    "juansguarnizo",
    2,
    "00:12",
    "desafio 1"
+  ],
+  [
+   "juansguarnizo",
+   2,
+   "00:14",
+   "desafio 3"
+  ],
+  [
+   "kick:lacobraaa",
+   2,
+   "00:39",
+   "gnfgngfnhm"
   ]
  ]
 }
