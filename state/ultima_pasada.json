@@ -1,9 +1,15 @@
 {
- "hora": "2026-12-06T00:05+00:00",
- "clips_ultima_hora": 72,
+ "hora": "2026-12-06T00:10+00:00",
+ "clips_ultima_hora": 64,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "rubius",
+   26,
+   "23:58",
+   "????"
+  ],
   [
    "kick:lacobraaa",
    15,
@@ -27,12 +33,6 @@
    4,
    "23:44",
    "full chupete"
-  ],
-  [
-   "kick:zeko",
-   4,
-   "23:42",
-   "Le cae un rappi"
   ]
  ]
 }
