@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T07:43+00:00",
- "clips_ultima_hora": 11,
+ "hora": "2026-12-06T07:48+00:00",
+ "clips_ultima_hora": 10,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -19,12 +19,6 @@
   [
    "peereira7",
    1,
-   "07:38",
-   "CENIZA ULTRA PRIME CHOCOLATE"
-  ],
-  [
-   "peereira7",
-   1,
    "07:31",
    "CENIZA LLEGA A LA CIMA DEL CASTILLO HELA"
   ],
@@ -33,6 +27,12 @@
    1,
    "07:14",
    "GORDO SUERTE HISTORICA"
+  ],
+  [
+   "peereira7",
+   1,
+   "07:20",
+   "MORO SALE DEL VOLCAN"
   ]
  ]
 }
