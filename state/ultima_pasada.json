@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T02:46+00:00",
- "clips_ultima_hora": 65,
+ "hora": "2026-12-06T02:51+00:00",
+ "clips_ultima_hora": 68,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -17,6 +17,12 @@
    "que cxño te pasA"
   ],
   [
+   "rubius",
+   2,
+   "02:40",
+   "el rubius me lee lol"
+  ],
+  [
    "juansguarnizo",
    2,
    "02:33",
@@ -25,14 +31,8 @@
   [
    "kick:lacobraaa",
    2,
-   "02:19",
-   "rapha"
-  ],
-  [
-   "kick:westcol",
-   2,
-   "02:44",
-   "W"
+   "02:46",
+   "fermin"
   ]
  ]
 }
