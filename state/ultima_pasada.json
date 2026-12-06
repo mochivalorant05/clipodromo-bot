@@ -1,15 +1,9 @@
 {
- "hora": "2026-12-06T01:20+00:00",
+ "hora": "2026-12-06T01:25+00:00",
  "clips_ultima_hora": 65,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
-  [
-   "kick:zeko",
-   6,
-   "00:52",
-   "STUPID"
-  ],
   [
    "illojuan",
    5,
@@ -17,10 +11,16 @@
    "­"
   ],
   [
-   "kick:zeko",
-   5,
-   "00:50",
-   "na es una banda"
+   "kick:brunenger",
+   4,
+   "01:23",
+   "zambullida"
+  ],
+  [
+   "illojuan",
+   3,
+   "01:03",
+   "XDDD"
   ],
   [
    "illojuan",
@@ -29,10 +29,10 @@
    "low iq"
   ],
   [
-   "illojuan",
-   3,
-   "01:03",
-   "XDDD"
+   "aldo_geo",
+   2,
+   "00:59",
+   "tido llanta"
   ]
  ]
 }
