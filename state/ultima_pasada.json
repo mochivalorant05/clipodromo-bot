@@ -1,26 +1,14 @@
 {
- "hora": "2026-12-06T06:18+00:00",
- "clips_ultima_hora": 23,
+ "hora": "2026-12-06T06:23+00:00",
+ "clips_ultima_hora": 17,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
    "kick:coscu",
-   111,
-   "05:51",
-   "Como espantar minusas parte mil FT coscu"
-  ],
-  [
-   "kick:coscu",
-   8,
+   9,
    "05:56",
    "que escuchaba"
-  ],
-  [
-   "kick:coscu",
-   7,
-   "05:52",
-   "JKASKJADSJKAKJ no se había ido del disco"
   ],
   [
    "kick:coscu",
@@ -29,10 +17,22 @@
    "Sabes porque Pavarotti no toma mate?"
   ],
   [
+   "kick:coscu",
+   4,
+   "05:53",
+   "TK ADC"
+  ],
+  [
    "juansguarnizo",
    3,
    "06:02",
    "no dispares jasonn"
+  ],
+  [
+   "rubius",
+   2,
+   "05:58",
+   "ñam"
   ]
  ]
 }
