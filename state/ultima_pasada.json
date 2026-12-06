@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T05:58+00:00",
- "clips_ultima_hora": 28,
+ "hora": "2026-12-06T06:03+00:00",
+ "clips_ultima_hora": 24,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -12,27 +12,27 @@
   ],
   [
    "kick:coscu",
-   100,
+   103,
    "05:51",
    "Como espantar minusas parte mil FT coscu"
+  ],
+  [
+   "kick:coscu",
+   6,
+   "05:56",
+   "que escuchaba"
+  ],
+  [
+   "kick:coscu",
+   5,
+   "05:35",
+   "aaaajajaj adios idiotaaa"
   ],
   [
    "kick:westcol",
    4,
    "05:44",
    "west"
-  ],
-  [
-   "kick:coscu",
-   4,
-   "05:35",
-   "aaaajajaj adios idiotaaa"
-  ],
-  [
-   "kick:coscu",
-   3,
-   "05:56",
-   "que escuchaba"
   ]
  ]
 }
