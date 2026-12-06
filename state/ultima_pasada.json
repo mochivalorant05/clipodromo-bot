@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-06T01:25+00:00",
- "clips_ultima_hora": 65,
+ "hora": "2026-12-06T01:30+00:00",
+ "clips_ultima_hora": 56,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
+  [
+   "kick:coscu",
+   66,
+   "01:26",
+   "te pones loca y empezas a gritar"
+  ],
+  [
+   "kick:brunenger",
+   8,
+   "01:23",
+   "zambullida"
+  ],
   [
    "illojuan",
    5,
    "01:03",
    "­"
-  ],
-  [
-   "kick:brunenger",
-   4,
-   "01:23",
-   "zambullida"
   ],
   [
    "illojuan",
@@ -23,16 +29,10 @@
    "XDDD"
   ],
   [
-   "illojuan",
-   3,
-   "00:56",
-   "low iq"
-  ],
-  [
-   "aldo_geo",
+   "kick:lacobraaa",
    2,
-   "00:59",
-   "tido llanta"
+   "01:27",
+   "jodaaa"
   ]
  ]
 }
