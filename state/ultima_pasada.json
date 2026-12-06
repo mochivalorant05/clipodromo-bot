@@ -1,20 +1,26 @@
 {
- "hora": "2026-12-06T08:35+00:00",
- "clips_ultima_hora": 5,
+ "hora": "2026-12-06T08:40+00:00",
+ "clips_ultima_hora": 6,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
   [
-   "illojuan",
+   "auronplay",
    1,
-   "08:15",
-   "DOMINGOS DOMÍNGUEZ 🔥 DÍA 4/450 DE JUEGO "
+   "08:36",
+   "!drop !voces ✨️ ÚLTIMO DÍA EN EL SANATOR"
   ],
   [
    "illojuan",
    1,
    "08:25",
    "como lo disfruta más"
+  ],
+  [
+   "illojuan",
+   1,
+   "08:15",
+   "DOMINGOS DOMÍNGUEZ 🔥 DÍA 4/450 DE JUEGO "
   ],
   [
    "illojuan",
@@ -27,12 +33,6 @@
    1,
    "08:30",
    "hhhh"
-  ],
-  [
-   "kick:coscu",
-   1,
-   "08:21",
-   "CACIQUE DOMADO "
   ]
  ]
 }
