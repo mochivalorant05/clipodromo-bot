@@ -1,6 +1,6 @@
 {
- "hora": "2026-12-06T08:45+00:00",
- "clips_ultima_hora": 7,
+ "hora": "2026-12-06T08:50+00:00",
+ "clips_ultima_hora": 6,
  "virales_nuevos": 0,
  "errores": [],
  "mas_vistos": [
@@ -9,12 +9,6 @@
    1,
    "08:36",
    "!drop !voces ✨️ ÚLTIMO DÍA EN EL SANATOR"
-  ],
-  [
-   "illojuan",
-   1,
-   "08:15",
-   "DOMINGOS DOMÍNGUEZ 🔥 DÍA 4/450 DE JUEGO "
   ],
   [
    "illojuan",
@@ -33,6 +27,12 @@
    1,
    "08:27",
    "1%"
+  ],
+  [
+   "kick:westcol",
+   1,
+   "08:30",
+   "hhhh"
   ]
  ]
 }
